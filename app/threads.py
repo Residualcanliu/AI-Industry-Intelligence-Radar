@@ -50,3 +50,46 @@ def thread_key_of(entities: list[str], topic: str = "") -> str | None:
         if len(key) >= 2 and key not in _GENERIC:
             return key[:40]
     return None
+
+
+# 中英文同一主体的别名。不做它就会出现"查 google 查不到谷歌的报道"。
+# 只收确定等价的，宁可少收：错误合并比漏合并更难发现。
+_ALIAS: dict[str, str] = {
+    "谷歌": "google",
+    "google": "google",
+    "谷歌 deepmind": "google",
+    "google deepmind": "google",
+    "deepmind": "google",
+    "微软": "microsoft",
+    "microsoft": "microsoft",
+    "微软研究院": "microsoft",
+    "msra": "microsoft",
+    "苹果": "apple",
+    "apple": "apple",
+    "字节跳动": "bytedance",
+    "bytedance": "bytedance",
+    "阿里": "alibaba",
+    "阿里巴巴": "alibaba",
+    "alibaba": "alibaba",
+    "腾讯": "tencent",
+    "tencent": "tencent",
+    "百度": "baidu",
+    "baidu": "baidu",
+    "英伟达": "nvidia",
+    "nvidia": "nvidia",
+}
+
+
+def alias_group(key: str) -> list[str]:
+    """返回同一主体的所有写法。查线索时要一起查，否则会漏掉另一半。
+
+    例：alias_group("google") -> ["谷歌", "google", "google deepmind", "deepmind"]
+    未知主体原样返回，不影响调用方。
+    """
+    k = (key or "").strip().lower()
+    if not k:
+        return []
+    canonical = _ALIAS.get(k)
+    if canonical is None:
+        return [k]
+    return [k2 for k2, v in _ALIAS.items() if v == canonical]
