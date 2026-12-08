@@ -17,14 +17,13 @@
 
 from __future__ import annotations
 
-import json
 import sqlite3
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import numpy as np
 
-from . import db, embed, llm, prompts
+from . import embed, llm, prompts
 
 RECALL_THRESHOLD = 0.70   # 低于它不进入候选；来自 384 条的最近邻分布
 MAX_CANDIDATES = 2        # 每个种子最多判几次，控制成本
@@ -148,7 +147,7 @@ def apply_merge(conn: sqlite3.Connection, seed, decision: Decision) -> None:
     eid = decision.event_id
     if eid is None:
         return
-    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    now = datetime.now(UTC).isoformat(timespec="seconds")
     conn.execute(
         "INSERT OR IGNORE INTO event_item (event_id, raw_id) VALUES (?,?)",
         (eid, seed["raw_id"]),

@@ -1,0 +1,67 @@
+name: frontend-ci
+
+# ─────────────────────────────────────────────────────────────
+# 这是给前端协作者的模板，前端目录建好后基本不用改。
+#
+# 自动跳过：frontend/package.json 还不存在时，整个 job 会跳过而不是失败。
+# 所以现在放进来不会让 CI 变红，等前端一开始写就自动生效。
+#
+# 需要按你们的实际技术栈调整的地方只有三处，都标了「改这里」：
+#   1. Node 版本（默认 22 LTS）
+#   2. 包管理器（默认 npm；用 pnpm 就把 npm ci 换成 pnpm install --frozen-lockfile）
+#   3. 构建脚本名（默认 build；Vite/Next 都是 build，一般不用改）
+# ─────────────────────────────────────────────────────────────
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "frontend/**"
+      - ".github/workflows/frontend-ci.yml"
+  pull_request:
+    paths:
+      - "frontend/**"
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: typecheck + build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # 没有前端代码时自动跳过，避免误报红
+    if: ${{ hashFiles('frontend/package.json') != '' }}
+
+    defaults:
+      run:
+        working-directory: frontend
+
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 准备 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"          # 改这里：Node 版本
+          cache: npm                 # 改这里：换 pnpm / yarn 时同步改
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: 安装依赖
+        # 用 ci 而不是 install：按 lockfile 精确安装，能复现本地环境
+        run: npm ci
+
+      - name: 类型检查
+        # 没有 typecheck 脚本时静默跳过，不报错
+        run: npm run typecheck --if-present
+
+      - name: 构建
+        run: npm run build
+
+      - name: 检查产物
+        # 防止"构建成功但产出为空"这种静默失败
+        run: |
+          if [ ! -d dist ] && [ ! -d build ] && [ ! -d .next ]; then
+            echo "::error::构建成功但找不到产物目录（dist / build / .next）"
+            exit 1
+          fi
+          echo "产物目录存在，构建有效"

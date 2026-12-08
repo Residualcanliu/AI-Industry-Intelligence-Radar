@@ -7,7 +7,7 @@
 from __future__ import annotations
 
 import re
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from email.utils import parsedate_to_datetime
 from hashlib import md5
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
@@ -116,8 +116,8 @@ def _ensure_utc(dt: datetime | None) -> datetime | None:
     if dt is None:
         return None
     if dt.tzinfo is None:
-        dt = dt.replace(tzinfo=timezone.utc)
-    return dt.astimezone(timezone.utc)
+        dt = dt.replace(tzinfo=UTC)
+    return dt.astimezone(UTC)
 
 
 def parse_rfc822(s: str | None) -> datetime | None:
@@ -144,7 +144,7 @@ def from_unix(v: float | int | None) -> datetime | None:
     if v is None:
         return None
     try:
-        return datetime.fromtimestamp(float(v), tz=timezone.utc)
+        return datetime.fromtimestamp(float(v), tz=UTC)
     except (TypeError, ValueError, OSError):
         return None
 
@@ -160,7 +160,7 @@ def fix_timestamp(
       fixed  —— 明显是时区标错（D1 实测 InfoQ 把北京时间标成 GMT，超前 8 小时）
       reject —— 太旧，说明是历史数据混进来了（全量 feed 首灌的典型问题）
     """
-    now = now or datetime.now(timezone.utc)
+    now = now or datetime.now(UTC)
     now = _ensure_utc(now)
     if dt is None:
         return None, False, "keep"

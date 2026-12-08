@@ -13,7 +13,7 @@ from __future__ import annotations
 import argparse
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
@@ -58,8 +58,8 @@ def main() -> None:
         dim = mat.shape[1]
         print(f"完成：{mat.shape[0]} 条 × {dim} 维，耗时 {elapsed:.1f}s")
 
-        now = datetime.now(timezone.utc).isoformat(timespec="seconds")
-        for row, vec in zip(rows, mat):
+        now = datetime.now(UTC).isoformat(timespec="seconds")
+        for row, vec in zip(rows, mat, strict=True):
             conn.execute(
                 "UPDATE extracted SET embedding = ?, extracted_at = ? WHERE raw_id = ?",
                 (embed.to_blob(vec), now, row["raw_id"]),
@@ -69,7 +69,7 @@ def main() -> None:
         # 向量化不按 token 计费（免费额度），仍然记一笔，让调用次数可审计
         ledger.record(
             stage="embed",
-            model=f"@cf/baai/bge-m3",
+            model="@cf/baai/bge-m3",
             tokens_in=0,
             tokens_out=0,
             note=f"{len(texts)} 条 / {dim} 维 / {elapsed:.1f}s",

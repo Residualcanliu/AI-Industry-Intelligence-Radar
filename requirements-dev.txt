@@ -1,0 +1,5 @@
+# 开发与 CI 依赖
+-r requirements.txt
+
+# 静态检查。测试用标准库 unittest，因此不需要 pytest。
+ruff>=0.8,<1

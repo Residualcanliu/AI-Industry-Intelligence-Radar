@@ -1,13 +1,19 @@
-# D2 运行所需（采集层）
+# 运行时依赖（后端管线）
+# 版本策略：直接依赖锁死，间接依赖放宽，避免 CI 因下游小版本漂移而变红。
+
+# 采集层
 httpx==0.29.0
-feedparser>=6.0
-trafilatura>=1.8
-pydantic>=2.5
+feedparser>=6.0,<7
+trafilatura>=1.8,<2
 
-# D3 起使用（LLM 抽取）
-# openai>=1.40
+# 数据校验与模型调用
+pydantic>=2.5,<3
+openai>=1.40,<3
 
-# 后续使用
-# apscheduler>=3.10
-# fastapi>=0.110
-# uvicorn[standard]>=0.30
+# 向量与数值计算（bge-m3 走 Cloudflare API，不需要本地推理库）
+numpy>=1.26,<3
+
+# 说明：
+# - fastembed / onnxruntime 只在 scripts/probe_embedding.py 的本地兜底路径用到，
+#   属于可选依赖，不写进这里，否则 CI 要多装约 100MB。
+# - 时区统一用标准库 datetime.UTC，不引 pytz。

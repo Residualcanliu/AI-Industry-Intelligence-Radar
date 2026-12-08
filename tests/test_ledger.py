@@ -9,7 +9,7 @@ from __future__ import annotations
 import sys
 import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -24,13 +24,13 @@ class TestPricing(unittest.TestCase):
             "deepseek-flash",
             miss_tokens=1_000_000,
             out_tokens=1_000_000,
-            at=datetime(2026, 12, 7, 12, 0, tzinfo=timezone.utc),  # UTC 12 点 = 北京 20 点，空闲
+            at=datetime(2026, 12, 7, 12, 0, tzinfo=UTC),  # UTC 12 点 = 北京 20 点，空闲
         )
         self.assertAlmostEqual(cost, 5.0, places=4)
 
     def test_peak_doubles(self):
-        peak = datetime(2026, 12, 7, 2, 0, tzinfo=timezone.utc)   # 周一 02:00 属高峰
-        normal = datetime(2026, 12, 7, 12, 0, tzinfo=timezone.utc)
+        peak = datetime(2026, 12, 7, 2, 0, tzinfo=UTC)   # 周一 02:00 属高峰
+        normal = datetime(2026, 12, 7, 12, 0, tzinfo=UTC)
         self.assertTrue(ledger.is_peak(peak))
         self.assertFalse(ledger.is_peak(normal))
         a = ledger.estimate_cost("deepseek-flash", miss_tokens=1_000_000, at=peak)
@@ -39,11 +39,11 @@ class TestPricing(unittest.TestCase):
 
     def test_weekend_never_peak(self):
         self.assertFalse(
-            ledger.is_peak(datetime(2026, 12, 12, 2, 0, tzinfo=timezone.utc))  # 周六
+            ledger.is_peak(datetime(2026, 12, 12, 2, 0, tzinfo=UTC))  # 周六
         )
 
     def test_cache_hit_is_cheaper(self):
-        at = datetime(2026, 12, 7, 12, 0, tzinfo=timezone.utc)
+        at = datetime(2026, 12, 7, 12, 0, tzinfo=UTC)
         miss = ledger.estimate_cost("deepseek-flash", miss_tokens=1_000_000, at=at)
         hit = ledger.estimate_cost("deepseek-flash", hit_tokens=1_000_000, at=at)
         self.assertLess(hit, miss / 10)
@@ -69,7 +69,7 @@ class TestRecord(unittest.TestCase):
             tokens_in=1832, tokens_out=241, cache_hit_tokens=128, ref_id=12,
             prompt="请抽取以下条目的主题与关键论断……" * 20,
             response='{"topic":"模型发布"}',
-            at=datetime(2026, 12, 7, 12, 0, tzinfo=timezone.utc),
+            at=datetime(2026, 12, 7, 12, 0, tzinfo=UTC),
             db_path=self.db_path, log_path=self.log_path,
         )
         self.assertGreater(cost, 0)

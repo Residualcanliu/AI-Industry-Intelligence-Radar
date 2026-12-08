@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import sys
 import unittest
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -75,7 +75,7 @@ class TestSimhash(unittest.TestCase):
 
 class TestFixTimestamp(unittest.TestCase):
     def setUp(self):
-        self.now = datetime(2026, 12, 7, 4, 32, tzinfo=timezone.utc)
+        self.now = datetime(2026, 12, 7, 4, 32, tzinfo=UTC)
 
     def test_normal_kept(self):
         dt = self.now - timedelta(hours=1)
@@ -86,14 +86,14 @@ class TestFixTimestamp(unittest.TestCase):
 
     def test_infoq_offset_corrected(self):
         # 真实情况：InfoQ 把北京时间 12:32 标成 GMT，超前 8 小时
-        dt = datetime(2026, 12, 7, 12, 32, tzinfo=timezone.utc)
+        dt = datetime(2026, 12, 7, 12, 32, tzinfo=UTC)
         fixed_dt, fixed, action = fix_timestamp(dt, self.now)
         self.assertTrue(fixed)
         self.assertEqual(action, "fixed")
-        self.assertEqual(fixed_dt, datetime(2026, 12, 7, 4, 32, tzinfo=timezone.utc))
+        self.assertEqual(fixed_dt, datetime(2026, 12, 7, 4, 32, tzinfo=UTC))
 
     def test_too_old_rejected(self):
-        dt = datetime(2020, 2, 14, tzinfo=timezone.utc)
+        dt = datetime(2020, 2, 14, tzinfo=UTC)
         _, _, action = fix_timestamp(dt, self.now)
         self.assertEqual(action, "reject")
 

@@ -13,7 +13,7 @@ import argparse
 import asyncio
 import json
 import sys
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
@@ -119,7 +119,7 @@ def _insert(conn, item: FetchedItem, stats: dict[str, int]) -> None:
                 len(v.content or ""), item.content_quality,
                 ts.isoformat(timespec="seconds") if ts else None,
                 1 if fixed else 0,
-                datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                datetime.now(UTC).isoformat(timespec="seconds"),
                 to_signed64(fingerprint),
                 json.dumps(item.extra, ensure_ascii=False) if item.extra else None,
                 dup_of,

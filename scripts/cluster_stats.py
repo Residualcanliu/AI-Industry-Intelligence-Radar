@@ -66,7 +66,7 @@ def main() -> None:
     top1 = sims.max(axis=1)
     print("\n最近邻相似度分布（每条取最像的那一条）")
     edges = [0.70, 0.75, 0.78, 0.80, 0.82, 0.85, 0.88, 0.90, 0.95, 1.01]
-    for lo, hi in zip(edges, edges[1:]):
+    for lo, hi in zip(edges, edges[1:], strict=False):
         c = int(((top1 >= lo) & (top1 < hi)).sum())
         bar = "█" * int(c / max(n, 1) * 60)
         print(f"  {lo:.2f}-{hi if hi <= 1 else 1.0:.2f}  {c:>4}  {bar}")

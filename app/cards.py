@@ -14,9 +14,9 @@ from __future__ import annotations
 import json
 import re
 import sqlite3
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
-from . import config, llm, prompts, sites
+from . import llm, prompts, sites
 
 
 def load_items(conn: sqlite3.Connection, event_id: int) -> list[dict]:
@@ -211,5 +211,5 @@ def card_to_dict(conn: sqlite3.Connection, event_id: int) -> dict | None:
             }
             for it in items
         ],
-        "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "generated_at": datetime.now(UTC).isoformat(timespec="seconds"),
     }

@@ -37,7 +37,7 @@ class Fetcher:
         self._last_hit: dict[str, float] = {}
         self.stats = {"requests": 0, "retries": 0, "failed": 0}
 
-    async def __aenter__(self) -> "Fetcher":
+    async def __aenter__(self) -> Fetcher:
         return self
 
     async def __aexit__(self, *exc) -> None:

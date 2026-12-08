@@ -24,11 +24,11 @@ import asyncio
 import json
 import sys
 import time
-from dataclasses import dataclass, field, asdict
-from datetime import datetime, timezone
+import xml.etree.ElementTree as ET
+from dataclasses import asdict, dataclass, field
+from datetime import UTC, datetime
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-import xml.etree.ElementTree as ET
 
 import httpx
 
@@ -86,8 +86,8 @@ def to_iso(dt: datetime | None) -> str | None:
     if dt is None:
         return None
     if dt.tzinfo is None:
-        dt = dt.replace(tzinfo=timezone.utc)
-    return dt.astimezone(timezone.utc).isoformat(timespec="seconds")
+        dt = dt.replace(tzinfo=UTC)
+    return dt.astimezone(UTC).isoformat(timespec="seconds")
 
 
 def parse_rfc822(s: str | None) -> str | None:
@@ -114,7 +114,7 @@ def parse_unix(v) -> str | None:
     if v is None:
         return None
     try:
-        return to_iso(datetime.fromtimestamp(float(v), tz=timezone.utc))
+        return to_iso(datetime.fromtimestamp(float(v), tz=UTC))
     except (TypeError, ValueError, OSError):
         return None
 
@@ -236,7 +236,7 @@ async def probe_arxiv(client: httpx.AsyncClient, limit: int) -> ProbeResult:
     url = (
         "http://export.arxiv.org/api/query?"
         "search_query=cat:cs.AI+OR+cat:cs.CL+OR+cat:cs.LG"
-        "&sortBy=submittedDate&sortOrder=descending&max_results=%d" % limit
+        f"&sortBy=submittedDate&sortOrder=descending&max_results={limit}"
     )
     r = await client.get(url)
     xml_bytes = r.content
@@ -392,7 +392,7 @@ async def main() -> None:
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     payload = {
-        "probed_at": to_iso(datetime.now(timezone.utc)),
+        "probed_at": to_iso(datetime.now(UTC)),
         "elapsed_s": round(time.perf_counter() - t0, 2),
         "results": [
             {

@@ -15,7 +15,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
@@ -60,7 +60,7 @@ def _save(conn, raw_id: int, res: ExtractResult, model: str, tin: int, tout: int
         (
             raw_id, res.topic, json.dumps(res.entities, ensure_ascii=False),
             res.key_claim, res.event_type, res.importance, res.relevance,
-            model, tin, tout, datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            model, tin, tout, datetime.now(UTC).isoformat(timespec="seconds"),
         ),
     )
     conn.execute("UPDATE raw_item SET status='extracted' WHERE id=?", (raw_id,))

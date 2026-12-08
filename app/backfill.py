@@ -22,11 +22,11 @@ from __future__ import annotations
 import json
 import sqlite3
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import httpx
 
-from . import config, db, embed, ledger, llm, prompts, threads
+from . import config, embed, ledger, llm, prompts, threads
 from . import deepseek_tools as tools
 from .normalize import normalize_url, simhash64, to_signed64
 
@@ -268,7 +268,7 @@ def backfill_one(conn: sqlite3.Connection, seed, stats: BackfillStats, max_candi
     if not bucket:
         return
 
-    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    now = datetime.now(UTC).isoformat(timespec="seconds")
     event_id: int | None = None
     if any(rel == "same_event" for _, _, rel in bucket):
         cur = conn.execute(
@@ -313,7 +313,7 @@ def backfill_one(conn: sqlite3.Connection, seed, stats: BackfillStats, max_candi
     if pending_embed:
         texts = [f"{r['title']}。{r['topic']}。{r['key_claim']}"[:600] for r in pending_embed]
         mat = embed.embed_texts(texts)
-        for r, vec in zip(pending_embed, mat):
+        for r, vec in zip(pending_embed, mat, strict=True):
             conn.execute(
                 "UPDATE extracted SET embedding=? WHERE raw_id=?",
                 (embed.to_blob(vec), r["raw_id"]),

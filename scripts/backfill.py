@@ -14,7 +14,7 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE))
 
-from app import backfill, db, ledger  # noqa: E402
+from app import backfill, db  # noqa: E402
 
 
 def main() -> None:

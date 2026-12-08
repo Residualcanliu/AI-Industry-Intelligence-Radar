@@ -6,8 +6,8 @@
 
 from __future__ import annotations
 
-from datetime import datetime, timedelta, timezone
-from typing import Callable
+from collections.abc import Callable
+from datetime import UTC, datetime, timedelta
 
 import feedparser
 
@@ -65,7 +65,7 @@ class FeedAdapter:
         if parsed.bozo and not parsed.entries:
             raise RuntimeError(f"{self.name} feed 解析失败: {parsed.get('bozo_exception')}")
 
-        now = datetime.now(timezone.utc)
+        now = datetime.now(UTC)
         # 没有游标时（首灌）用时间窗兜底，防止全量 feed 把 2015 年的数据灌进来
         cutoff = parse_iso(cursor) if cursor else None
         if cutoff is None:
@@ -119,7 +119,7 @@ class FeedAdapter:
         for key in ("published_parsed", "updated_parsed"):
             t = entry.get(key)
             if t:
-                raw = datetime(*t[:6], tzinfo=timezone.utc)
+                raw = datetime(*t[:6], tzinfo=UTC)
                 break
         if raw is None:
             raw = parse_iso(entry.get("published") or entry.get("updated"))

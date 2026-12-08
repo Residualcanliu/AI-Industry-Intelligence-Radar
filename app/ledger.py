@@ -12,7 +12,7 @@
 from __future__ import annotations
 
 import sqlite3
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 from . import config, db
@@ -35,10 +35,10 @@ PLACEHOLDER = "（尚无调用记录，D3 起由代码自动写入）"
 
 
 def is_peak(at: datetime | None = None) -> bool:
-    at = at or datetime.now(timezone.utc)
+    at = at or datetime.now(UTC)
     if at.tzinfo is None:
-        at = at.replace(tzinfo=timezone.utc)
-    at = at.astimezone(timezone.utc)
+        at = at.replace(tzinfo=UTC)
+    at = at.astimezone(UTC)
     if at.weekday() >= 5:  # 5=周六 6=周日
         return False
     return any(start <= at.hour < end for start, end in PEAK_WINDOWS)
@@ -89,7 +89,7 @@ def record(
     `conn`：调用方已有事务时传进来复用。SQLite 同一时刻只允许一个写者，
     这里如果自己再开一个连接，就会和外层事务撞成 `database is locked`。
     """
-    at = at or datetime.now(timezone.utc)
+    at = at or datetime.now(UTC)
     miss_tokens = max(0, tokens_in - cache_hit_tokens)
     if cost_override is not None:
         # Search / Fetch 这类按"次"计费、与 token 无关的接口，用显式费用覆盖
@@ -111,7 +111,7 @@ def record(
             VALUES (?,?,?,?,?,?,?,?)
             """,
             (
-                at.astimezone(timezone.utc).isoformat(timespec="seconds"),
+                at.astimezone(UTC).isoformat(timespec="seconds"),
                 stage, model, tokens_in, tokens_out,
                 # 存命中缓存的 token 数，而不是布尔值——布尔存下来就再也算不出命中率了
                 cache_hit_tokens, cost, ref_id,
@@ -160,7 +160,7 @@ def _append_markdown(
     if PLACEHOLDER in text:
         text = text.replace(PLACEHOLDER, "")
 
-    stamp = at.astimezone(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
+    stamp = at.astimezone(UTC).strftime("%Y-%m-%d %H:%M:%S UTC")
     period = "高峰" if is_peak(at) else "标准"
     lines = [
         "",

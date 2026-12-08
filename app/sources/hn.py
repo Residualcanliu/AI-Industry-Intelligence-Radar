@@ -19,8 +19,8 @@
 from __future__ import annotations
 
 import asyncio
-from datetime import datetime, timedelta, timezone
-from typing import Callable
+from collections.abc import Callable
+from datetime import UTC, datetime, timedelta
 
 from .. import config
 from ..fetcher import Fetcher
@@ -52,7 +52,7 @@ class HNAdapter:
         if not pending:
             return [], None
 
-        now = datetime.now(timezone.utc)
+        now = datetime.now(UTC)
         cutoff = now - timedelta(days=config.FIRST_RUN_WINDOW_DAYS)
         sem = asyncio.Semaphore(config.PER_DOMAIN_CONCURRENCY)
 
