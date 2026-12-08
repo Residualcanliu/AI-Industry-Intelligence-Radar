@@ -189,6 +189,21 @@ def card_to_dict(conn: sqlite3.Connection, event_id: int) -> dict | None:
         except json.JSONDecodeError:
             return []
 
+    def _recent_first(nodes: list[dict]) -> list[dict]:
+        """时间轴统一按"最近在前"输出。
+
+        为什么在读取时排而不是只靠生成时排：
+        已经入库的卡片是按旧规则（正序）生成的，改 prompt 不会改写它们。
+        在出口处统一排序，历史卡片也能立刻变成新口径，不用花一分钱重建。
+        """
+        def key(n: dict) -> str:
+            return str(n.get("ts") or "")
+
+        try:
+            return sorted(nodes, key=key, reverse=True)
+        except (TypeError, ValueError):
+            return nodes
+
     return {
         "id": row["id"],
         "title": row["title"],
@@ -199,7 +214,7 @@ def card_to_dict(conn: sqlite3.Connection, event_id: int) -> dict | None:
         "last_updated": row["last_updated"],
         "source_count": row["source_count"],
         "thread_key": thread_key,
-        "timeline": _json(row["timeline"]),
+        "timeline": _recent_first(_json(row["timeline"])),
         "disagreements": _json(row["disagreements"]),
         "sources": [
             {

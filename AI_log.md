@@ -6645,3 +6645,48 @@
 - 关联：无
 - 备注：probe
 - 提示词：MaxText context parallelism site:cloud.google.com
+
+### 2026-12-08 11:46:00 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:46:00
+- tokens：输入 5441（缓存命中 0）/ 输出 741
+- 费用：¥0.008405（标准时段）
+- 关联：raw_id=1
+- 备注：event 1 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：InfiX.ai 时间：2026-11-29T16:00:00+00:00 链接：https://infix.io/model?utm_source=Minds#1 标题：InfiX - Decentralized GenAI 正文： Less Compute.More Intelligence.Built to Grow.Less Compute. More Intelligence. Built to Grow. Nov 30, 2026InfiX Team InfiX-V1 is a mixture-of-experts (MoE) model …
+- 回答：{"title":"InfiX发布209B开源MoE模型InfiX-V1","summary":"InfiX发布InfiX-V1，总参数209B、激活参数14B的MoE模型，采用PACE渐进式训练范式，官方称从零预训练算力成本约100万美元，基座权重以MIT协议在Hugging Face开源。","why_it_matters":"若百万美元级成本可复现，将把一线基座模型的从零训练门槛从数千万美元下探一个数量级，并首次把完整训练路径（而非仅推理权重）纳入开源计划，可能改变中小团队自研基座模型的可行性判断。","importance":4,"timeline":[{"ts":"2026-12-0 …
+
+### 2026-12-08 11:46:05 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:46:05
+- tokens：输入 6061（缓存命中 384）/ 输出 1188
+- 费用：¥0.010437（标准时段）
+- 关联：raw_id=2
+- 备注：event 2 / 7 篇
+- 提示词：【报道 1】 来源：backfill 站点：Ars Technica 时间：2026-11-09T16:00:00+00:00 链接：https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/?lang=it#1 标题：DeepMind reveals Gemini Robotics 2.5 and open safety benchmark "ASIMOV-jailbreak" 正文： Skip to conten …
+- 回答：{"title":"DeepMind发布Gemini Robotics 2.5并开源安全基准","summary":"谷歌DeepMind发布视觉-语言-动作模型Gemini Robotics 2.5，在200多项任务评测中成功率较上代提升30%至100%、速度快20%至30%；与Apptronik、奔驰合作在汽车产线试点零件分拣，成功率达96%。","why_it_matters":"这是VLA模型首次在真实汽车产线上给出可量化的成功率，并同步开源针对机器人越狱攻击的安全基准，把具身智能的评测从实验室推向工业现场与安全对抗两个新维度。","importance":4,"timeline":[ …
+
+### 2026-12-08 11:46:10 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:46:10
+- tokens：输入 6807（缓存命中 384）/ 输出 746
+- 费用：¥0.009415（标准时段）
+- 关联：raw_id=3
+- 备注：event 3 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：Microsoft Open Source 时间：未知 链接：https://microsoft.github.io/FreeHand/#1 标题：Freehand: The Bitter Lesson Comes to Agent Harnesses 正文： Freehand: The Bitter Lesson Comes to Agent Harnesses Zezi Zeng1,*,† · Yuke Zhao2,*,† · Muzhao Tian3,† · Yifan Yang4,‡ · Qi Dai4 Bei Liu4 · Kai Qiu4 …
+- 回答：{"title":"微软研究院团队开源极简Agent框架Freehand","summary":"微软研究院联合多所高校提出Freehand，仅向模型提供约200词提示、单一bash接口和可编辑记忆文件，作者自报在11个前沿模型设置上平均得分超各官方框架5.1分、成本低49%。","why_it_matters":"它把\"苦涩的教训\"从模型训练推到Agent框架层：首次系统性地移除策略、工具、上下文压缩三类预设，并用11组对照实验量化收益，若结论成立，主流框架的\"重脚手架\"路线将面临重新评估。","importance":4,"timeline":[{"ts":"2026-12-06" …
+
+### 2026-12-08 11:46:12 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:46:12
+- tokens：输入 4721（缓存命中 384）/ 输出 546
+- 费用：¥0.006529（标准时段）
+- 关联：raw_id=4
+- 备注：event 4 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：Microsoft Azure 时间：2026-11-16T16:00:00+00:00 链接：https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/#1 标题：Continuous improvement comes to Microsoft Foundry 正文： New models ship every few weeks, and your customers ask questions no one planned  …
+- 回答：{"title":"微软升级Foundry平台并发布自研MAI模型系列","summary":"微软在Ignite大会上宣布升级企业级AI开发平台Foundry，新增智能体持续改进闭环、企业知识图谱和人工评审功能，同时发布Decision-1.1决策模型及MAI-Code-2、MAI-Image-2.7、MAI-Cyber-2-Flash等多款自研模型。","why_it_matters":"这是微软首次把智能体自我评估、专家标注和强化学习串成一条可审批的持续改进闭环，并下放到企业开发平台；同时扩充自研MAI模型线，减少对第三方模型的单一依赖。","importance":4,"timelin …
+
+### 2026-12-08 11:46:16 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:46:16
+- tokens：输入 2416（缓存命中 384）/ 输出 635
+- 费用：¥0.004580（标准时段）
+- 关联：raw_id=5
+- 备注：event 5 / 3 篇
+- 提示词：【报道 1】 来源：backfill 站点：InfoQ 时间：2026-11-27T16:00:00+00:00 链接：https://www.infoq.com/news/2026/11/google-long-context-training/?topicPageSponsorship=b0e30aac-0bff-4989-94d2-7025546a78ff#1 标题：Google Enhances its Open-Source MaxText Training Framework for Long-Context Training 正文： Live Webinar and Q&A: G …
+- 回答：{"title":"谷歌为MaxText加入四种上下文并行策略","summary":"谷歌在开源JAX训练框架MaxText中集成All-Gather、All-to-All、P2P和A2A+P2P四种上下文并行策略，称可在云端TPU上支持最长1400万令牌的上下文训练。","why_it_matters":"长上下文此前多停留在推理侧或单点优化，这次把序列切分、通信与显存管理做成框架层可复用实现，并公开了MFU数据，对使用开源框架训练长序列模型的团队有直接参考价值。","importance":4,"timeline":[{"ts":"2026-12-07","text":"InfoQ中文版 …
