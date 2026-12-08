@@ -1,7 +1,12 @@
 """源注册表。
 
-七个源、两种适配器实现。新增一个 RSS 源只需要在列表里加一行，
+十一个源、两种适配器实现。新增一个 RSS 源只需要在列表里加一行，
 不需要动任何管线代码 —— 这就是 SourceAdapter 契约的价值。
+
+扩源原则（2026-12-08 探测后的结论）：
+  · 只收"能拿到结构化 feed"的站点。HTML 列表页要写专用解析器，改版即失效，
+    而官方博文的一手口径可以靠 `app/official.py` 的 `site:` 定向搜索兜底。
+  · 不加更多中文快讯源：同一件事会被重复报道，抽取费翻倍而信息量不增。
 """
 
 from __future__ import annotations
@@ -59,5 +64,33 @@ def build_adapters() -> list[SourceAdapter]:
             needs_body=False,
             max_items=50,
             note="官方一手口径",
+        ),
+        # ---- 2026-12-08 探测后新增：4 个纯 feed 源 ----
+        FeedAdapter(
+            "gblog_ai",
+            "https://blog.google/technology/ai/rss/",
+            needs_body=False,
+            max_items=40,
+            note="谷歌 AI 官方，含 DeepMind 动态（deepmind.google 直连被 TLS 阻断）",
+        ),
+        FeedAdapter(
+            "msr",
+            "https://www.microsoft.com/en-us/research/feed/",
+            needs_body=False,
+            max_items=30,
+            note="微软研究院，研究到工程的桥，更新慢但质量高",
+        ),
+        FeedAdapter(
+            "nvidia",
+            "https://blogs.nvidia.com/feed/",
+            needs_body=False,
+            max_items=40,
+            note="硬件与推理栈的一手信息",
+        ),
+        FeedAdapter(
+            "lobsters",
+            "https://lobste.rs/rss",
+            needs_body=True,
+            note="技术社区，工程师实操讨论，与 HN 互补",
         ),
     ]

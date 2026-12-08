@@ -6780,3 +6780,3429 @@
 - 备注：event 5 / 3 篇
 - 提示词：【报道 1】 来源：backfill 站点：InfoQ 时间：2026-11-27T16:00:00+00:00 链接：https://www.infoq.com/news/2026/11/google-long-context-training/?topicPageSponsorship=b0e30aac-0bff-4989-94d2-7025546a78ff#1 标题：Google Enhances its Open-Source MaxText Training Framework for Long-Context Training 正文： Live Webinar and Q&A: G …
 - 回答：{"title":"谷歌为MaxText加入四种上下文并行策略","summary":"谷歌在开源JAX训练框架MaxText中集成All-Gather、All-to-All、P2P、A2A+P2P四种上下文并行策略，官方称在Cloud TPU上支持最长1400万token的上下文训练。","why_it_matters":"长上下文训练从单点优化变成框架层可复用实现，序列切分、KV传输和显存管理有了公开代码路径；MaxText 0.2.4可通过PyPI、DockerHub和GitHub获取，工程团队可直接接入验证。","importance":4,"timeline":[{"ts":"202 …
+
+### 2026-12-08 12:18:37 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:37
+- tokens：输入 1120（缓存命中 0）/ 输出 88
+- 费用：¥0.001472（标准时段）
+- 关联：raw_id=682
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业 正文： 亚马逊云科技的 Strands 团队开源了 Strands Factory——一个基于 Strands Harness 和 Harness SDK 构建的软件工厂参考架构。Arron Bailiss 和 Murat Kaan Meral 将其描述为一个自主智能体系统，可处理日常工程工作，例如问题分诊、复现漏洞、编写修复代码、审查拉取请求，以及定期维护代码库。 Strands Factory 部署在客户自己的 AWS 账户中，运行在 Amazon Bedrock AgentCore …
+- 回答：{"topic":"AWS开源Strands Factory智能体","entities":["亚马逊云科技","Strands Factory","Strands Harness","Amazon Bedrock AgentCore","GitHub"],"key_claim":"亚马逊云科技Strands团队开源Strands Factory参考架构，可自主处理问题分诊、修复漏洞和审查PR等工程任务。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:18:38 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:38
+- tokens：输入 1464（缓存命中 256）/ 输出 105
+- 费用：¥0.001633（标准时段）
+- 关联：raw_id=683
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型 正文： Hugging Face 发布了一份可复现的 Harness 适配器训练方案：这些小型 LoRA 适配器是在特定的代理框架（agent harness）内通过强化学习训练而成，而基础模型则保持冻结状态。这次发布包含适用于 Pi、OpenCode 和 Hermes Agent 的 Qwen3.8-27B 适配器，以及一个合并后的超级适配器、GGUF 构建版本、训练任务和一个 safeagents 插件，所有内容均收录在 Hugging Face 资源库中。 据  …
+- 回答：{"topic":"Hugging Face 发布代理运行时 LoRA 适配器","entities":["Hugging Face","Qwen3.8-27B","Pi","OpenCode","Hermes Agent"],"key_claim":"Hugging Face 开源在真实代理框架内用强化学习训练的 LoRA 适配器，Pi 下 Terminal-Bench 通过率从 39% 升至 55%。","event_type":"模型发布","importance":4,"relevance":0.95}
+
+### 2026-12-08 12:18:39 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:39
+- tokens：输入 429（缓存命中 256）/ 输出 62
+- 费用：¥0.000426（标准时段）
+- 关联：raw_id=595
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Germany's AfD becomes first far-right party to lead a state since WWII 正文：（无，只有标题）
+- 回答：{"topic":"德国AfD首次领导州级政府","entities":["AfD","德国"],"key_claim":"标题所陈述的内容：德国AfD成为二战后首个领导州政府的极右翼政党。","event_type":"其他","importance":1,"relevance":0.05}
+
+### 2026-12-08 12:18:40 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:40
+- tokens：输入 426（缓存命中 256）/ 输出 59
+- 费用：¥0.000411（标准时段）
+- 关联：raw_id=597
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Germany elects first far-right state premier since second world war 正文：（无，只有标题）
+- 回答：{"topic":"德国选择党首次赢得州长职位","entities":["德国","选择党"],"key_claim":"标题所陈述的内容：德国自二战以来首次选出极右翼州长。","event_type":"其他","importance":1,"relevance":0.05}
+
+### 2026-12-08 12:18:40 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:40
+- tokens：输入 1907（缓存命中 384）/ 输出 78
+- 费用：¥0.001843（标准时段）
+- 关联：raw_id=684
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京 正文： AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险。 12 月 18 日-19 日，2026 年 AICon 人工智能开发与应用大会 · 北京站将在北京新云南皇冠假日酒店举办。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Agent 工程、知识工程 …
+- 回答：{"topic":"快手分享智能客服评测治理实践","entities":["快手","丁湘","AICon","LLM","Agent"],"key_claim":"快手测试开发专家丁湘将在AICon北京分享广告私信智能客服从评测到生产的质量治理双闭环实践。","event_type":"观点评论","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:18:41 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:41
+- tokens：输入 1318（缓存命中 384）/ 输出 79
+- 费用：¥0.001258（标准时段）
+- 关联：raw_id=685
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动 正文： 云原生计算基金会（CNCF）已接纳 KubeRay 为沙箱项目。借助这个 Kubernetes Operator，运行 Ray 工作负载的团队可以通过 Kubernetes 资源管理分布式集群和作业。此次加入也意味着 KubeRay 正式纳入 CNCF 治理体系。 CNCF 项目页面显示，KubeRay 于 2026 年 9 月 28 日获准进入沙箱阶段。KubeRay 维护者于 11 月 10 日宣布捐赠该项目。他们表示，此举旨在推动由 PyTorch、 …
+- 回答：{"topic":"KubeRay 加入 CNCF 沙箱项目","entities":["KubeRay","CNCF","Kubernetes","Ray","Kubeflow Trainer"],"key_claim":"CNCF 已接纳 KubeRay 为沙箱项目，将其纳入基金会治理体系。","event_type":"其他","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:18:43 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:43
+- tokens：输入 420（缓存命中 256）/ 输出 51
+- 费用：¥0.000373（标准时段）
+- 关联：raw_id=584
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Local LLM Development is here? 正文：（无，只有标题）
+- 回答：{"topic":"本地大模型开发可行性讨论","entities":["Local LLM"],"key_claim":"标题提出本地大模型开发是否已经到来这一问题。","event_type":"观点评论","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:18:44 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:44
+- tokens：输入 1535（缓存命中 384）/ 输出 79
+- 费用：¥0.001475（标准时段）
+- 关联：raw_id=668
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎” 正文： 戴上 PICO Space Pro，AI 生成视频不再只是屏幕里的一段画面。 借助 Seedance Space，内容可以以 180° 双目立体空间视频的形式展开，用户不只是观看视频，而是能够转头环顾，进入由 AI 生成的沉浸世界。PICO 也把这种体验概括为从 “观看故事” 走向 “走进故事、参与故事、亲历故事”。 但在 VR 里，生成只是第一步。 当视频从手机、电视、电脑屏幕进入头显，画质要求会被重新定义。更大的视场、更近的观看距离、更敏感的空间感知，让许多在平面屏幕上不明显的 …
+- 回答：{"topic":"火山引擎推出VR AI画质增强方案","entities":["火山引擎","PICO","Seedance Space","PICO Space Pro"],"key_claim":"火山引擎视频云推出面向VR的AI画质增强方案，支持将4K内容提升至8K级。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:18:44 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:44
+- tokens：输入 1484（缓存命中 384）/ 输出 84
+- 费用：¥0.001444（标准时段）
+- 关联：raw_id=669
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南 正文： 通用型 Agent 能够处理各种各样的任务，但在企业实际应用中，我们仍然需要 Agent 遵循支撑业务运转的各项流程，例如合规检查、文档处理工作流、问题升级处理机制，以及工程开发规范等。 如果将所有这些要求都写入一个系统提示词（System Prompt）或应用程序逻辑中，后续的维护和更新将变得越来越困难。 Skills 提供了一种模块化的解决方案。 Skill 是一组可复用的指令，通常存储在 SKILL.md 文件中，用于 …
+- 回答：{"topic":"Strands与AgentCore新增Skills评估器","entities":["Strands Evals","Amazon Bedrock AgentCore","AgentCore Evaluations","Skills","Agent Skills"],"key_claim":"Strands Evals SDK与Amazon Bedrock AgentCore新增技能选择准确性、指令遵循度等Skills评估器。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:18:45 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:45
+- tokens：输入 649（缓存命中 384）/ 输出 70
+- 费用：¥0.000553（标准时段）
+- 关联：raw_id=662
+- 备注：qbitai | full
+- 提示词：来源：qbitai 标题：倒计时1天！明天一起MEET2027！ 正文： 倒计时1天！明天一起MEET2027！ 就在明天，不见不散！ 家人们，明天量子位MEET2027智能未来大会喊你来参会啦！ 记好时间和地点，与1500+科技从业者一起共话AI新篇 大会时间：2026年12月9日（周三）08:30签到 / 09:15正式开场 大会地址：北京金茂万丽酒店 现在观众报名通道还可以报名！期待明天与你线下见面啦~ 观众电子手册也奉上，带你快速了解大会完整信息，也欢迎加入现场群，互换资源、组队面基，即刻开飙 MEET系列大会作为业界最具代表性的年度智能商业峰会之一，每年获数千万媒体曝光，千余位线下观 …
+- 回答：{"topic":"量子位MEET2027大会预告","entities":["量子位","MEET2027"],"key_claim":"量子位MEET2027智能未来大会将于2026年12月9日在北京金茂万丽酒店举办。","event_type":"其他","importance":1,"relevance":0.2}
+
+### 2026-12-08 12:18:46 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:46
+- tokens：输入 1792（缓存命中 384）/ 输出 90
+- 费用：¥0.001776（标准时段）
+- 关联：raw_id=670
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写 正文： 编译｜林绮蓓 策划｜Tina 从前端到后端，从应用开发到底层硬件算子，AI 正在逐一拿下软件开发的各个阵地。如今，游戏开发似乎也不在话下：代码能写，美术素材能画，音乐和音效能生成，甚至只需要一句提示词，就能做出一款支持多人联机的游戏。但当游戏开发所需的各项技能逐渐被 AI 掌握，游戏开发本身，真的也被 AI 拿下了吗？ AI 游戏创作平台 Spawn 提供了一个颇具反差的案例：这家仅有 10 名员工的公司，依靠 Agent 撑起了约 700 万行游戏引擎代码，甚至取消了人 …
+- 回答：{"topic":"Spawn用Agent重写游戏引擎","entities":["Spawn","Jacob Sansbury","a16z","Fable 5.2","Spawn 7"],"key_claim":"Spawn团队用Agent维护约700万行引擎代码，几周内重写五次，新引擎速度达上一代900倍。","event_type":"观点评论","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:18:47 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:47
+- tokens：输入 1625（缓存命中 384）/ 输出 92
+- 费用：¥0.001617（标准时段）
+- 关联：raw_id=671
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：HashiCorp 遭大规模供应链攻击，官方签名凭证疑似失窃！恶意软件恐获有效签名 正文： 作者｜林绮蓓 编辑｜蔡芳芳 从官方渠道下载软件、核对校验值、验证数字签名，是开发者防范软件供应链攻击的常规操作。但如果连软件厂商自己的签名凭证都落入攻击者手中呢？ 全球知名基础设施软件厂商 HashiCorp，正在面临这样一场信任危机。 当地时间 12 月 7 日，软件供应链安全公司 Aikido Security 披露，攻击者利用 HashiCorp 的两个 GitHub 机器人账号（Bot Account），向旗下 12 个代码仓库推送了包含恶意代码的分支，此次攻击涉及 Va …
+- 回答：{"topic":"HashiCorp 遭供应链攻击，签名凭证疑泄露","entities":["HashiCorp","Terraform","Vault","Aikido Security","GitHub"],"key_claim":"攻击者利用HashiCorp两个GitHub机器人账号向12个仓库推送恶意代码，至少6个仓库CI/CD凭证外泄。","event_type":"其他","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:18:48 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:48
+- tokens：输入 685（缓存命中 384）/ 输出 70
+- 费用：¥0.000589（标准时段）
+- 关联：raw_id=686
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：Roman 望远镜发布首批图像 正文： 消息 				本文已被查看 957 次 			 Roman 望远镜发布首批图像 					NASA 公布了 Nancy Grace Roman 太空望远镜发回的首批七张照片。Roman 望远镜耗资 43 亿美元，于 8 月 30 日使用 SpaceX 重型火箭 Falcon Heavy 成功发射，之后花了三个月时间飞抵日地之间的 L2 拉格朗日点。L2 点位于地球背向太阳一侧约 150 万公里处，是一个引力稳定的位置。望远镜预计将于 1 月初正式开始科学观测。Roman 望远镜核心任务包括探测暗能量、发现系外行星及验证广义相对 …
+- 回答：{"topic":"Roman望远镜发布首批图像","entities":["NASA","Nancy Grace Roman太空望远镜","SpaceX","Falcon Heavy","WFI"],"key_claim":"NASA公布Roman太空望远镜首批七张照片，预计1月初开始科学观测。","event_type":"其他","importance":2,"relevance":0.15}
+
+### 2026-12-08 12:18:49 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:49
+- tokens：输入 772（缓存命中 384）/ 输出 69
+- 费用：¥0.000672（标准时段）
+- 关联：raw_id=687
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：调查显示八成科技从业者认为 AI 增加了工作量和工作压力 正文： 消息 				本文已被查看 1513 次 			 调查显示八成科技从业者认为 AI 增加了工作量和工作压力 					非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。TechEquity 调查了 373 名科技行业从业者，半数在职，三分之一经历过裁员。调查显示，AI 在科技行业已广泛使用，64% 的受访者表示 AI 显著改变了其所在职场的工作方式。在职受访逾半数（54%）表示雇主会追踪他们对 AI 工具的使用情况。59% 的在职受访者表示 AI 增 …
+- 回答：{"topic":"调查显示AI加重科技从业者负担","entities":["TechEquity","AI"],"key_claim":"TechEquity调查373名科技从业者，78%认为AI增加了工作压力，59%称工作负担加重。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:18:50 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:50
+- tokens：输入 957（缓存命中 384）/ 输出 80
+- 费用：¥0.000901（标准时段）
+- 关联：raw_id=728
+- 备注：lobsters | full
+- 提示词：来源：lobsters 标题：How is ARM so cheap?? 正文： One of the earliest pieces of advice for saving money in the cloud is to switch to Arm. Before prices got out of hand, Arm-based single-board computers such as the Raspberry Pi were extreme value for money, and still are if you’re willing to look into differe …
+- 回答：{"topic":"ARM 架构低成本的历史成因","entities":["ARM","Acorn Computers","Sophie Wilson","Steve Furber","Raspberry Pi"],"key_claim":"文章回顾 ARM 从 Acorn 自研处理器到授权模式的起源，解释其低成本与低功耗设计由来。","event_type":"观点评论","importance":2,"relevance":0.35}
+
+### 2026-12-08 12:18:51 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:51
+- tokens：输入 431（缓存命中 256）/ 输出 61
+- 费用：¥0.000424（标准时段）
+- 关联：raw_id=603
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Britain's social media ban for under-16s to begin in May 2027 正文：（无，只有标题）
+- 回答：{"topic":"英国将实施16岁以下社媒禁令","entities":["英国政府"],"key_claim":"标题所陈述的内容：英国针对16岁以下用户的社交媒体禁令将于2027年5月开始实施。","event_type":"政策监管","importance":2,"relevance":0.4}
+
+### 2026-12-08 12:18:52 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:52
+- tokens：输入 424（缓存命中 256）/ 输出 59
+- 费用：¥0.000409（标准时段）
+- 关联：raw_id=604
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Modern cryptography is fast; stop using C and Assembly 正文：（无，只有标题）
+- 回答：{"topic":"密码学实现语言性能讨论","entities":["Modern cryptography","C","Assembly"],"key_claim":"标题主张现代密码学已足够快，不应再用C和汇编实现。","event_type":"观点评论","importance":1,"relevance":0.2}
+
+### 2026-12-08 12:18:53 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:53
+- tokens：输入 621（缓存命中 384）/ 输出 70
+- 费用：¥0.000525（标准时段）
+- 关联：raw_id=688
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：微软允许用户通过 Google 或苹果账号登陆 Xbox 正文： 消息 				本文已被查看 1185 次 			 微软允许用户通过 Google 或苹果账号登陆 Xbox 					微软正允许用户通过 Google 或苹果账号登陆 Xbox，而不像以前只能用微软账号注册。微软 Xbox 业务 CEO  Asha Sharma 公布的视频显示，以前的注册方法繁琐，还需要证明注册者是否是真人，整个过程耗时 26.9 秒，新的注册方法只需要 14.4 秒。Xbox CTO Scott Van Vliet 表示他们希望给予用户更轻松的体验。通过 Google 或苹果账号登 …
+- 回答：{"topic":"微软 Xbox 支持第三方账号登录","entities":["微软","Xbox","Google","苹果","Asha Sharma"],"key_claim":"微软允许用户用 Google 或苹果账号登录 Xbox，本周起向符合条件的成年用户开放。","event_type":"产品上线","importance":2,"relevance":0.25}
+
+### 2026-12-08 12:18:54 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:54
+- tokens：输入 1846（缓存命中 384）/ 输出 109
+- 费用：¥0.001906（标准时段）
+- 关联：raw_id=672
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？ 正文： 现在不少企业每天都要处理大量语音素材。 媒体机构的采访与发布会录音、客服中心的来电录音、制造与医疗的会议与培训视频。 比如一家每天要处理几十段采访和活动视频的内容团队，通常要先把音频转成文字，再逐一核对人名、产品名和专业术语，最后整理成采访稿、字幕或内部资料。 语音转写只是第一步，后面的校对和整理往往更花时间。 尤其是遇到中英文混合表达、地方口音、多人交谈，或者录音环境比较嘈杂的情况，识别结果就容易出现偏差。 英文产品名可能被识别成中文同音词，行业术语可能出现错字，多人同时说话时，也很难准 …
+- 回答：{"topic":"讯飞发布语音大模型及听写模型","entities":["讯飞","Spark-Audio-1.0","语音听写大模型V2.0","Spark-ASR-2.0","昇腾910B"],"key_claim":"讯飞推出Spark-Audio-1.0音频理解模型和语音听写大模型V2.0，支持99种语言、202种方言识别。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:18:55 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:55
+- tokens：输入 1746（缓存命中 384）/ 输出 89
+- 费用：¥0.001726（标准时段）
+- 关联：raw_id=673
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯” 正文： 过去，各家实验室比拼的是谁能更快训练出更强的模型；如今，越来越多的掌舵者开始讨论，模型继续变强之后，人类还能不能控制它们。 当地时间 12 月 7 日，一直冲在前沿的 Anthropic CEO Dario Amodei 在 X 上公开回怼 AI 政策研究员 Charlie Bullock，否认外界关于 Anthropic 一边高喊 AI 安全、一边在实际游说中阻挠监管的指控。他不仅承诺公司将支持此前提出的五项 AI 监管措施，还罕见地承认，自己此前参与推动的一份联邦 …
+- 回答：{"topic":"Amodei与Altman就AI监管与安全发声","entities":["Anthropic","Dario Amodei","Sam Altman","OpenAI","Charlie Bullock"],"key_claim":"Amodei否认Anthropic言行不一并承诺支持五项监管措施，Altman则呼吁为AI智能设限。","event_type":"观点评论","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:18:57 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:57
+- tokens：输入 1741（缓存命中 384）/ 输出 81
+- 费用：¥0.001689（标准时段）
+- 关联：raw_id=674
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents 正文： 文旅行业存在大量需要精准抽取的文本内容，且近似文本占比极高。以酒店合同报价为例，它是 OTA（在线旅游代理）平台的核心运营环节之一。OTA 需要对接数以万计的酒店，但是绝大多数酒店不提供标准化的在线接口，报价信息通常以 Word、Excel、PDF 等非结构附件形式提供，包含房型说明、基础价格、促销政策、附加条款等多元内容。OTA 收到后需要人工解析、校验后录入业务系统。然而，大型酒店集团的合同及报价单附件往往长达数十页，文本体量庞大且信息密度不均。不同酒店的文本还存在表述近似，但细节差 …
+- 回答：{"topic":"AgentCore构建文旅自学习信息抽取Agent","entities":["Amazon Bedrock AgentCore","AWS","OTA","LLM","Agent"],"key_claim":"文章介绍基于Amazon Bedrock AgentCore构建自学习、可进化的多Agent系统，用于文旅行业近似文本信息抽取。","event_type":"观点评论","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:18:58 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:58
+- tokens：输入 1036（缓存命中 384）/ 输出 66
+- 费用：¥0.000924（标准时段）
+- 关联：raw_id=583
+- 备注：hn | full
+- 提示词：来源：hn 标题：Ten years ago I asked HN for help 正文： 2016: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=13134183<p>2018: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=17745688<p>10 years ago today, I posted on here because I didn&#x27;t know what else to do. I graduated with a software engine …
+- 回答：{"topic":"十年求职经历与AI对初级开发的影响","entities":["Hacker News","AI"],"key_claim":"作者回顾十年前在HN求助求职，如今成为资深工程师并讨论AI对初级开发者招聘的影响。","event_type":"观点评论","importance":2,"relevance":0.35}
+
+### 2026-12-08 12:18:59 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:18:59
+- tokens：输入 1003（缓存命中 384）/ 输出 95
+- 费用：¥0.001007（标准时段）
+- 关联：raw_id=724
+- 备注：lobsters | full
+- 提示词：来源：lobsters 标题：Playing Whack-a-Mole with Syslinux 正文： Recently we implemented a new boot setup for an embedded Linux system based on Debian. The target was a bit uncommon. It was x86-based and had no UEFI support, so we had to implement classic BIOS boot. The build system had to produce a ready-to-f …
+- 回答：{"topic":"Syslinux 无根构建与 boot-once 实现","entities":["Syslinux","Debian","extlinux","mtools","ldlinux.sys"],"key_claim":"在无 root 权限下用 syslinux 向 FAT 镜像安装引导器可行，但 Debian 6.04 快照的 --once 选项未实现。","event_type":"其他","importance":2,"relevance":0.4}
+
+### 2026-12-08 12:19:00 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:00
+- tokens：输入 616（缓存命中 384）/ 输出 73
+- 费用：¥0.000532（标准时段）
+- 关联：raw_id=689
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：韩国支付服务 PAYCO 570 万用户信息泄露 正文： 消息 				本文已被查看 1387 次 			 韩国支付服务 PAYCO 570 万用户信息泄露 					韩国快捷支付服务 PAYCO 提供商 NHN PAYCO 在网络攻击后约 570 万名用户信息及 36 万个加盟商信息泄露。NHN PAYCO 于 6 日检测到网络攻击。攻击方从 11 月 29 日上午 5 时 25 分许对公司使用的算力基础设施服务系统发动攻击，之后在服务器管理平台安装恶意程序，在此过程中发生用户信息泄露，具体时间为 5 日下午 2 时至 6 时。泄信息包括用户姓名、地址、手机号码、 …
+- 回答：{"topic":"韩国支付服务PAYCO用户信息泄露","entities":["PAYCO","NHN PAYCO","韩国"],"key_claim":"韩国快捷支付服务PAYCO遭网络攻击，约570万用户信息及36万加盟商信息泄露。","event_type":"其他","importance":2,"relevance":0.15}
+
+### 2026-12-08 12:19:01 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:01
+- tokens：输入 1191（缓存命中 384）/ 输出 100
+- 费用：¥0.001215（标准时段）
+- 关联：raw_id=663
+- 备注：qbitai | full
+- 提示词：来源：qbitai 标题：芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件 正文： 芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件 守护从终端到边缘的核心数据资产 允中 发自 凹非寺 量子位 | 公众号QbitAI 就在几天前，科技圈出现了罕见的一幕。 12月2日，Amazon、Anthropic、Apple、Google、Microsoft、OpenAI等多家科技巨头发布联合声明，呼吁各类组织尽快完成向后量子密码（PQC）的迁移，加速现有密码体系升级。 声明的措辞很克制，但释放的信号却不容忽视：留给现有公钥密码体系升级的时间，可能没有想象 …
+- 回答：{"topic":"伊世智能实现芯片级抗量子密码固件","entities":["伊世智能","SecIC-HSM","NIST","Kyber","Dilithium"],"key_claim":"伊世智能SecIC-HSM固件将Kyber、Dilithium等NIST标准后量子算法集成到MCU硬件安全模块，并通过NIST CAVP认证。","event_type":"产品上线","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:19:02 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:02
+- tokens：输入 1782（缓存命中 384）/ 输出 92
+- 费用：¥0.001774（标准时段）
+- 关联：raw_id=675
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济” 正文： “AI 是 7×24 小时、365 天不停歇地工作。现在有很多类似场景，给 Agent 下达指令后，人去休息了，Agent 还在继续工作。”HPE 中国区（含香港及澳门）智能计算，高性能计算与人工智能事业部总经理杨文胜表示，这种变化正在提高企业对服务器持续运行能力的要求。客户不能只关注瞬间性能，还需要评估设备在未来 3 至 5 年生命周期内的稳定性、处理能力和综合成本。 11 月 19 日，HPE 正式推出两款搭载第六代 AMD EPYC 处理器的 HP …
+- 回答：{"topic":"HPE发布Gen13 AI服务器","entities":["HPE","ProLiant DL585a Gen13","ProLiant DL525 Gen13","AMD EPYC","杨文胜"],"key_claim":"HPE推出两款搭载第六代AMD EPYC处理器的ProLiant Gen13服务器，面向AI推理与智能体负载。","event_type":"产品上线","importance":3,"relevance":0.75}
+
+### 2026-12-08 12:19:03 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:03
+- tokens：输入 422（缓存命中 256）/ 输出 59
+- 费用：¥0.000407（标准时段）
+- 关联：raw_id=605
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Google doubles API prices for Gemini coding models 正文：（无，只有标题）
+- 回答：{"topic":"Google上调Gemini编程模型API价格","entities":["Google","Gemini"],"key_claim":"标题所陈述的内容：Google将Gemini编程模型的API价格翻倍。","event_type":"产品上线","importance":4,"relevance":0.8}
+
+### 2026-12-08 12:19:04 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:04
+- tokens：输入 432（缓存命中 256）/ 输出 79
+- 费用：¥0.000497（标准时段）
+- 关联：raw_id=601
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++ 正文：（无，只有标题）
+- 回答：{"topic":"4B提示注入分类器性能超越Opus","entities":["Prompt Injection Classifier","Opus 5.5","Browsersafe++"],"key_claim":"标题称4B提示注入分类器在Browsersafe++上击败Opus 5.5","event_type":"其他","importance":3,"relevance":0.6}
+
+### 2026-12-08 12:19:05 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:05
+- tokens：输入 432（缓存命中 256）/ 输出 68
+- 费用：¥0.000453（标准时段）
+- 关联：raw_id=585
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Jeveration: A frozen vision-language model –> 512 px image as one decision 正文：（无，只有标题）
+- 回答：{"topic":"Jeveration 冻结视觉语言模型","entities":["Jeveration"],"key_claim":"标题所陈述的内容：Jeveration 是一个冻结的视觉语言模型，将 512 像素图像作为一次决策处理。","event_type":"其他","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:19:06 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:06
+- tokens：输入 704（缓存命中 384）/ 输出 73
+- 费用：¥0.000620（标准时段）
+- 关联：raw_id=690
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：英国禁止 16 岁以下青少年访问社媒禁令将于 2027 年 5 月生效 正文： 消息 				本文已被查看 1427 次 			 英国禁止 16 岁以下青少年访问社媒禁令将于 2027 年 5 月生效 					英国政府周一宣布，针对 16 岁以下未成年人的社媒禁令将于 2027 年 5 月生效。该禁令可能成为全世界覆盖范围最广的禁令之一，针对的是有无限滚动信息流或使用旨在增加用户粘性算法的平台。该禁令将涵盖 Meta 旗下的 Facebook、Instagram 和 Threads，Google 的 YouTube，Snapchat、TikTok、Reddit 和 …
+- 回答：{"topic":"英国立法禁止16岁以下使用社媒","entities":["英国政府","Ofcom","Meta","TikTok","YouTube"],"key_claim":"英国宣布16岁以下社媒禁令于2027年5月生效，平台须实施年龄验证。","event_type":"政策监管","importance":3,"relevance":0.55}
+
+### 2026-12-08 12:19:07 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:07
+- tokens：输入 427（缓存命中 256）/ 输出 54
+- 费用：¥0.000392（标准时段）
+- 关联：raw_id=592
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Asked coding agents to record the problems while working, they recorded nothing 正文：（无，只有标题）
+- 回答：{"topic":"编码智能体问题记录失效","entities":["coding agents"],"key_claim":"用户要求编码智能体在工作时记录问题，但它们什么也没记录。","event_type":"观点评论","importance":1,"relevance":0.4}
+
+### 2026-12-08 12:19:08 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:08
+- tokens：输入 1724（缓存命中 384）/ 输出 87
+- 费用：¥0.001696（标准时段）
+- 关联：raw_id=676
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构 正文： “为什么当时我们的 M3 做得非常不好？为什么 M4 又能重新做到国内开源模型的前沿？我们到底经历了什么？” 12 月 6 日，在上海举行的 MiniMax 伙伴日活动上，MiniMax 创始人兼 CEO 闫俊杰没有急着展示新模型的成绩，而是先讲起了过去一年的研发失利。 他甚至把一位海外网友在 X 上总结 MiniMax 过去一年经历的帖子放到了演讲 PPT 的第一页。这位网友用近乎短剧的叙事方式，串起了 MiniMax 年初上市、创始人身价飙升、股价暴跌、模型发布遇冷、应用被 …
+- 回答：{"topic":"MiniMax复盘M3失利并发布M4","entities":["MiniMax","闫俊杰","M3","M4","MOPD"],"key_claim":"闫俊杰复盘M3研发失利，称M4为国内最好模型但内部仅打50分，并重构组织与研发体系。","event_type":"观点评论","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:19:09 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:09
+- tokens：输入 644（缓存命中 384）/ 输出 61
+- 费用：¥0.000512（标准时段）
+- 关联：raw_id=691
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：美国可再生能源新增发电量十倍于化石燃料和核能 正文： 消息 				本文已被查看 1509 次 			 美国可再生能源新增发电量十倍于化石燃料和核能 					据美国能源信息署的最新数据，今年前九个月美国天然气、核能和煤炭发电量增长了 9,561 GWh，仅为可再生能源发电增长量的十分之一。可再生能源发电量比 2025 年同期增长了近 11%，占总发电量的 27.6%，而一年前是  25.7%。可再生能源新增逾 62.3 GW 装机容量，是化石燃料和核能增长量的 20 多倍。能源信息署预计，未来不会有新增核能装机容量，而化石燃料装机容量将净减少 1,980.5 MW …
+- 回答：{"topic":"美国可再生能源新增发电量远超化石能源","entities":["美国能源信息署"],"key_claim":"今年前九个月美国可再生能源发电增长量是化石燃料和核能增长量的十倍。","event_type":"其他","importance":1,"relevance":0.05}
+
+### 2026-12-08 12:19:10 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:10
+- tokens：输入 1398（缓存命中 384）/ 输出 85
+- 费用：¥0.001362（标准时段）
+- 关联：raw_id=677
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：BBC、Zoom、宜家同时受波及？访客只打开网页，浏览器就可能加载恶意代码 正文： 攻击者篡改了通过 Optimizely Web Experimentation 平台分发的 JavaScript，导致全球一些大型机构在不知情的情况下向网站访客传播恶意软件。这轮攻击波及至少 178 家机构，包括 BBC、CNN、Zoom、Salesforce、GitLab、宜家和 Equifax。一项广受信任的网站实验服务，就这样成了窃取加密货币、盗刷银行卡和收集浏览器数据的渠道。研究人员还发现了可利用苹果设备漏洞的恶意载荷。 这是一起尤其值得警惕的软件供应链攻击，因为攻击者无须逐一攻 …
+- 回答：{"topic":"Optimizely 遭入侵致第三方脚本投毒","entities":["Optimizely","BBC","Zoom","宜家","Mandiant"],"key_claim":"攻击者利用 Optimizely 注册流程漏洞篡改其分发的 JavaScript，向至少 178 家机构网站访客传播恶意代码。","event_type":"其他","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:19:10 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:10
+- tokens：输入 1443（缓存命中 384）/ 输出 84
+- 费用：¥0.001403（标准时段）
+- 关联：raw_id=678
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京 正文： AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险。 12 月 18 日-19 日，2026 年 AICon 人工智能开发与应用大会 · 北京站将在北京新云南皇冠假日酒店举办。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Ag …
+- 回答：{"topic":"阿里分享AgentLoop评估优化实践","entities":["阿里巴巴","易星尘","AgentLoop","AICon","阿里云"],"key_claim":"阿里巴巴资深架构师易星尘将在AICon北京站分享AgentLoop实践，介绍用观测、评估与实验驱动Agent持续优化的方法。","event_type":"观点评论","importance":2,"relevance":0.55}
+
+### 2026-12-08 12:19:11 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:11
+- tokens：输入 1645（缓存命中 384）/ 输出 78
+- 费用：¥0.001581（标准时段）
+- 关联：raw_id=679
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：使用Amazon Bedrock AgentCore可观察性优化生产代理 正文： 随着您的人工智能代理从原型转向生产，挑战从让他们工作转变为保持快速和高效。在本系列的第1部分中，我们经历了两个常见的代理故障的调试：无限循环和工具调用错误。这些场景涉及的是坏掉的代理。在这篇文章中，我们解决了一个不同的挑战：工作正确但表现不佳的代理。响应缓慢和无限内存增长是解决初始调试问题后出现的最常见的操作问题。它们不会触发错误警报，但随着时间的推移，它们会侵蚀用户信任并增加成本。 使用 Amazon Bedrock AgentCore 和Amazon CloudWatch的 Agent …
+- 回答：{"topic":"Amazon Bedrock 代理可观测性优化生产性能","entities":["Amazon Bedrock AgentCore","Amazon CloudWatch","AWS","OpenTelemetry"],"key_claim":"使用 AgentCore 可观测性可识别代理执行路径的性能瓶颈并诊断长会话内存问题。","event_type":"观点评论","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:19:12 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:12
+- tokens：输入 1340（缓存命中 384）/ 输出 87
+- 费用：¥0.001312（标准时段）
+- 关联：raw_id=680
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：AGENTCOST02-BP02 通过高效的提示工程优化成本令牌消耗 正文： 系统提示中的每个令牌都会在每次调用时付费，因此提示膨胀会随着流量线性而增加。压缩系统提示、工具描述和输出格式使每个代理呼叫的固定成本与其必须做出的决定成正比，而不是与其指令的冗长程度成正比。 期望的结果： - 您将代理系统提示压缩到准确完成任务所需的最小令牌。 - 您根据当前任务动态呈现的工具描述，而不是在每次通话中完整传输。 - 您明确限制输出长度，这样冗长的响应就不会在多转推理中复合。 - 您的版本提示并跟踪每个版本的每个任务的成本，以便随着时间的推移可以衡量效率的变化。 常见的反模式：  …
+- 回答：{"topic":"AWS 发布 AgentCore 提示成本优化最佳实践","entities":["Amazon Bedrock AgentCore","AWS","AgentCore Observability","AgentCore Gateway","AgentCore Memory"],"key_claim":"AWS 提出通过压缩系统提示、动态加载工具描述和限制输出长度来降低代理每次调用的令牌成本。","event_type":"观点评论","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:19:13 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:13
+- tokens：输入 658（缓存命中 384）/ 输出 70
+- 费用：¥0.000562（标准时段）
+- 关联：raw_id=692
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：纽约时报收购 Letterboxd，承诺保持免费 正文： 消息 				本文已被查看 1723 次 			 纽约时报收购 Letterboxd，承诺保持免费 					纽约时报以 3.3 亿美元从加拿大科技控股公司 Tiny 收购了电影社交目录应用 Letterboxd。Letterboxd 成立于 2011 年总部位于新西兰，拥有逾 3500 万会员，会员可以对电影进行评分和评论，追踪过去看过的电影和时间，创建电影列表，展示自己最喜欢的电影，使用文字关键字标记电影，并与其他影迷互动。Tiny 此前持有 Letterboxd 六成股权，Letterboxd 最近一直 …
+- 回答：{"topic":"纽约时报收购Letterboxd","entities":["纽约时报","Letterboxd","Tiny"],"key_claim":"纽约时报以3.3亿美元从Tiny收购Letterboxd，承诺保持其独立运营和免费模式。","event_type":"融资并购","importance":2,"relevance":0.25}
+
+### 2026-12-08 12:19:14 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:14
+- tokens：输入 1684（缓存命中 384）/ 输出 93
+- 费用：¥0.001680（标准时段）
+- 关联：raw_id=681
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？ 正文： 一个开发者，现在通常指挥几个 Agent 干活？答案是 5 个。 根据 Temporal 发布的《2026 年开发者状态报告》，受访工程师同时运行的 Agent 中位数是 5 个。过去是一个人干活，现在变成了一个人带着一群 Agent 干活。这些 Agent 同时工作，要调用不同工具、读写文件、占用算力，还可能长时间运行。如何为它们提供运行环境，如何分配资源、管理权限，以及在出现异常时及时干预，成了操作系统需要面对的新课题。 12 月 5 日，2026 OpenCloudOS  …
+- 回答：{"topic":"OpenCloudOS 发布 Agent 运行环境与 AI 操作系统规划","entities":["OpenCloudOS","AgentSpace","OCManager","OCAI","PkgAgent"],"key_claim":"OpenCloudOS 社区发布 AgentSpace 云端工作站，并从内核优化、智能运维和 Agent 运行环境三方向推进 AI 时代操作系统探索。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:19:15 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:15
+- tokens：输入 1878（缓存命中 384）/ 输出 96
+- 费用：¥0.001886（标准时段）
+- 关联：raw_id=664
+- 备注：qbitai | full
+- 提示词：来源：qbitai 标题：GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了 正文： GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了 87美元搓出复杂3D大作 听雨 发自 凹非寺 量子位|公众号QbitAI 2026年只剩最后不到一个月了，本以为新模型都发得差不多了… 谁曾想「年终大戏」才刚拉开帷幕！ 就在这两天，OpenAI与Anthropic的新一代王牌模型几乎在同一时间点被曝出灰度路由。 先是有眼尖的网友发现，OpenAI开发者官方账号转发了一段GPT-6.3 Astra实测视频，随后又火速删除。 效果be like： 第一人称视角下，巨浪迎面压来，镜头沉 …
+- 回答：{"topic":"OpenAI与Anthropic新模型灰度曝光","entities":["OpenAI","Anthropic","GPT-6.3 Astra","Sonnet 5.6","Opus 5.6"],"key_claim":"网友发现GPT-6.3 Astra与Sonnet 5.6疑似灰度路由，并晒出3D生成实测视频。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:19:16 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:16
+- tokens：输入 878（缓存命中 384）/ 输出 101
+- 费用：¥0.000906（标准时段）
+- 关联：raw_id=693
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：算得快不如不要算 - SonicBoom-0.1.0 发布 正文： 消息 				本文已被查看 2053 次 			 算得快不如不要算 - SonicBoom-0.1.0 发布 					Nala Ginrut  写道：SonicBoom 是 HardenedLinux 社区开源的基于 AI 编译器的 Pytorch 平替，目标是完全去除 Pytorch 以减轻部署的痛苦以及冗长的SBOM攻击链，同时提供更好的 AI 训练和推理性能。更重要的是，它同时还提供可复现的输出，也就是在相同release版本，相同系统，相同prompt，相同的随机种子，结果永远不变。这种可 …
+- 回答：{"topic":"HardenedLinux 开源 PyTorch 平替 SonicBoom","entities":["SonicBoom","HardenedLinux","PyTorch","llama.cpp","MLIR"],"key_claim":"HardenedLinux 开源 SonicBoom 0.1.0，作为 PyTorch 平替，在 RTX3050 上推理性能多项超越 llama.cpp。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:19:17 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:17
+- tokens：输入 422（缓存命中 256）/ 输出 52
+- 费用：¥0.000379（标准时段）
+- 关联：raw_id=600
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Mutual Consent Email Protocol (MCEP) 正文：（无，只有标题）
+- 回答：{"topic":"MCEP 邮件协议发布","entities":["MCEP"],"key_claim":"标题所陈述的内容：Mutual Consent Email Protocol (MCEP)。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:19:17 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:17
+- tokens：输入 1003（缓存命中 384）/ 输出 95
+- 费用：¥0.001007（标准时段）
+- 关联：raw_id=721
+- 备注：lobsters | full
+- 提示词：来源：lobsters 标题：Practical recommendations from the NSA cryptography advisory 正文： Trying to read practical security advice out of the recent NSA announcement on cryptography is like trying to read tea leaves. Filippo Valsorda wrote an analysis. A group of large companies made an inscrutable announceme …
+- 回答：{"topic":"NSA 密码学建议的实践解读","entities":["NSA","Filippo Valsorda","Anthropic","OpenSSH","ML-KEM"],"key_claim":"NSA 建议立即停用 256 位 ECC 密钥（含 ECDSA P-256 与 ED25519），尽快迁移到 PQC 算法。","event_type":"政策监管","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:19:18 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:18
+- tokens：输入 429（缓存命中 256）/ 输出 67
+- 费用：¥0.000446（标准时段）
+- 关联：raw_id=606
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Woolworths Australia shuts down online shopping due to another cyber attack 正文：（无，只有标题）
+- 回答：{"topic":"Woolworths 遭网络攻击关停网购","entities":["Woolworths Australia"],"key_claim":"标题所陈述的内容：Woolworths Australia 因另一起网络攻击关停线上购物。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:19:19 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:19
+- tokens：输入 501（缓存命中 256）/ 输出 64
+- 费用：¥0.000506（标准时段）
+- 关联：raw_id=714
+- 备注：lobsters | abstract
+- 提示词：来源：lobsters 标题：Gödel’s letter to von Neumann 正文： “Namely, it would obviously mean that in spite of the undecidability of the Entscheidungsproblem, the mental work of a mathematician concerning Yes-or-No questions could be completely replaced by a machine. After all, one would simply have to choose t …
+- 回答：{"topic":"哥德尔致冯诺依曼信件讨论","entities":["Gödel","von Neumann","Entscheidungsproblem"],"key_claim":"哥德尔在信中讨论机器能否替代数学家回答是非问题。","event_type":"其他","importance":1,"relevance":0.2}
+
+### 2026-12-08 12:19:20 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:20
+- tokens：输入 1907（缓存命中 384）/ 输出 81
+- 费用：¥0.001855（标准时段）
+- 关联：raw_id=665
+- 备注：qbitai | full
+- 提示词：来源：qbitai 标题：当算力狂奔，谁来调度数据中心的”算电热冷”？ 正文： 当算力狂奔，谁来调度数据中心的”算电热冷”？ 光合智能物理 AI 引擎，重构算力基础设施“确定性” 当一座 1GW 的 AI 工厂全速运转，它的电力都去了哪里？ 在算力需求狂飙的今天，真正的问题不仅仅是机房“太热”。随着单机柜功率飙升至 200KW乃至更高，新建算力中心PUE 审批红线低至 1.19，存量项目改造要求越来越高。高能耗、低能效、高折旧率，成为了悬在所有算力中心头顶的“三条红线”。 “算、电、热、冷”割裂的算力中心 需要一个“顶层运营大脑” 过去，很多运维团队面临着一个两难的困局：如果单纯为了“降温”而 …
+- 回答：{"topic":"光合智能发布数据中心物理AI引擎","entities":["光合智能","西门子Xcelerator","物理AI引擎","付强"],"key_claim":"光合智能推出物理AI引擎，协同算力、电力、热力、冷力，并在两个数据中心落地验证节能效果。","event_type":"产品上线","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:19:21 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:21
+- tokens：输入 1912（缓存命中 384）/ 输出 93
+- 费用：¥0.001908（标准时段）
+- 关联：raw_id=666
+- 备注：qbitai | full
+- 提示词：来源：qbitai 标题：阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发 正文： 阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发 45秒直出、70个全模态参考 量子位 | 公众号 QbitAI 泪奔啊……你告诉我阿里两大头部视频模型团队居然强强合体了！？ 没错，说的就是HappyHorse和Wan～ 两支团队合并后的首份答卷，刚刚在LibTV联合首发，模型的名字起得也相当有宿命感： HappyWan。（好一个简单粗暴.jpg） 模型能力这波直接干到SOTA水准，细腻的表演、高燃的动作大片、超绝商业广告，全都信手拈来～ 更亏贼的是， …
+- 回答：{"topic":"阿里合并团队发布HappyWan视频模型","entities":["HappyWan","HappyHorse","Wan","LibTV","阿里"],"key_claim":"阿里HappyHorse与Wan团队合并后发布HappyWan模型，支持45秒直出和70个全模态参考，刊例价0.6元/秒。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:19:22 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:22
+- tokens：输入 1546（缓存命中 384）/ 输出 87
+- 费用：¥0.001518（标准时段）
+- 关联：raw_id=667
+- 备注：qbitai | full
+- 提示词：来源：qbitai 标题：OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座 正文： OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座 OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide 当前，AI的演进正从内容生成与理解，大步迈向结构化的判断与任务决策。 而在真实的物理世界中，环境连续动态且算力资源受限，它不会因为模型正在推理而停止变化。机器人、无人机等智能设备面临的判断窗口往往只有几百毫秒，这让AI不仅要“看懂”环境，更必须具备高频、快速、低成本的判断能力。这意味着，物理世界的快速决策，高度依赖高效的实时 …
+- 回答：{"topic":"OmAI发布端侧决策模型VLX-Decide","entities":["OmAI","VLX-Decide","VLX","Gemini","Hugging Face"],"key_claim":"OmAI发布端侧多模态决策模型VLX-Decide，决策延迟降至97毫秒，27B版本已开源。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:19:23 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:23
+- tokens：输入 1876（缓存命中 384）/ 输出 85
+- 费用：¥0.001840（标准时段）
+- 关联：raw_id=553
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京 正文： AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险。 12 月 18 日-19 日，2026 年 AICon 人工智能开发与应用大会 · 北京站将在北京新云南皇冠假日酒店举办。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Agent  …
+- 回答：{"topic":"AICon北京站推理基础设施演讲","entities":["AICon","范式智能","卢冕","ModelSphere","SGLang"],"key_claim":"范式智能卢冕将在AICon北京站分享企业私有化推理基础设施的部署适配、质量感知限流与自动调优实践。","event_type":"观点评论","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:19:23 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:23
+- tokens：输入 431（缓存命中 256）/ 输出 70
+- 费用：¥0.000460（标准时段）
+- 关联：raw_id=399
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows 正文：（无，只有标题）
+- 回答：{"topic":"Postbird 发布跨平台 Postgres GUI","entities":["Postbird","Postgres"],"key_claim":"标题所陈述的内容：Postbird 是一款面向 Mac、Linux 和 Windows 的轻量级 Postgres GUI。","event_type":"产品上线","importance":2,"relevance":0.2}
+
+### 2026-12-08 12:19:24 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:24
+- tokens：输入 430（缓存命中 256）/ 输出 61
+- 费用：¥0.000423（标准时段）
+- 关联：raw_id=387
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally' 正文：（无，只有标题）
+- 回答：{"topic":"Allstate CEO 称技术中断系有意为之","entities":["Allstate"],"key_claim":"标题称 Allstate CEO 表示大范围技术中断是必要的且是有意为之。","event_type":"观点评论","importance":1,"relevance":0.2}
+
+### 2026-12-08 12:19:25 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:25
+- tokens：输入 430（缓存命中 256）/ 输出 61
+- 费用：¥0.000423（标准时段）
+- 关联：raw_id=441
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Europe's Decrease in Cold Deaths Larger Than Its Increase in Heat Deaths 正文：（无，只有标题）
+- 回答：{"topic":"欧洲寒冷死亡降幅大于高温死亡增幅","entities":["Europe"],"key_claim":"标题所陈述的内容：欧洲寒冷相关死亡人数的下降幅度大于高温相关死亡人数的上升幅度。","event_type":"研究论文","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:19:26 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:26
+- tokens：输入 427（缓存命中 256）/ 输出 61
+- 费用：¥0.000420（标准时段）
+- 关联：raw_id=403
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Finding a zero-day RCE in Zoom's custom video codec 正文：（无，只有标题）
+- 回答：{"topic":"Zoom自定义视频编解码器零日RCE漏洞","entities":["Zoom"],"key_claim":"标题所陈述的内容：在Zoom的自定义视频编解码器中发现零日RCE漏洞","event_type":"其他","importance":3,"relevance":0.5}
+
+### 2026-12-08 12:19:27 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:27
+- tokens：输入 1930（缓存命中 384）/ 输出 83
+- 费用：¥0.001886（标准时段）
+- 关联：raw_id=543
+- 备注：qbitai | full
+- 提示词：来源：qbitai 标题：1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank 正文： 1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank 做出“影像云平台+大模型”长期运营新模式 克雷西 发自 凹非寺 量子位 | 公众号QbitAI 一个中国模型，把来自微软、谷歌和斯坦福一水儿的医学影像模型，全部甩在了身后。 来者何人？ 就在这周，哈佛医学院发起的国际医学影像AI评测榜单ReXrank更新了排名，科大讯飞旗下讯飞医疗科技研发的医学影像大模型XONE，在胸部X光影像所见生成任务的四大数据集上均位列第一。 大家可能对这个榜单不太熟悉，它用的是从美国67个医疗站点收来 …
+- 回答：{"topic":"讯飞医疗影像大模型登顶ReXrank","entities":["科大讯飞","讯飞医疗","XONE","星火医疗大模型","ReXrank"],"key_claim":"讯飞医疗XONE在哈佛ReXrank胸部X光报告生成四大数据集均列第一。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:19:28 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:28
+- tokens：输入 1789（缓存命中 384）/ 输出 93
+- 费用：¥0.001785（标准时段）
+- 关联：raw_id=544
+- 备注：qbitai | full
+- 提示词：来源：qbitai 标题：KV Cache成本狂降99.4%！MiniMax源神启动 正文： KV Cache成本狂降99.4%！MiniMax源神启动 MiniMax M4还在发力 鱼羊 发自 凹非寺 量子位 | 公众号 QbitAI MiniMax M4还在发力。 深夜，MiniMax官宣开源M4背后核心基础设施组件：MFlashKV。 一出手，直接把AI推理对昂贵显存的依赖，又撕开一道口子： 把长上下文推理的KV Cache存储成本砍掉了约99.4%。 简单来说，MFlashKV干了这么一件事： 把原本需要存放在GPU高带宽显存（HBM）中的KV Cache，大规模转移到便宜的固态硬盘（ …
+- 回答：{"topic":"MiniMax开源MFlashKV降低KV Cache成本","entities":["MiniMax","MFlashKV","MiniMax M4","华为昇腾950DT","SSD"],"key_claim":"MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。","event_type":"产品上线","importance":5,"relevance":0.95}
+
+### 2026-12-08 12:19:28 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:28
+- tokens：输入 429（缓存命中 256）/ 输出 54
+- 费用：¥0.000394（标准时段）
+- 关联：raw_id=466
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Heart attack and stroke risk can be detected up to 30 years in advance 正文：（无，只有标题）
+- 回答：{"topic":"心脏病与中风风险可提前30年检测","entities":[],"key_claim":"标题所陈述的内容：心脏病发作和中风风险可提前30年检测。","event_type":"其他","importance":2,"relevance":0.2}
+
+### 2026-12-08 12:19:29 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:29
+- tokens：输入 427（缓存命中 256）/ 输出 59
+- 费用：¥0.000412（标准时段）
+- 关联：raw_id=408
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Sidewalk Archive: How has ordinary life changed since the earliest films? 正文：（无，只有标题）
+- 回答：{"topic":"早期电影记录下的日常生活变迁","entities":["Sidewalk Archive"],"key_claim":"标题所陈述的内容：Sidewalk Archive 探讨自最早的电影以来普通人的生活发生了怎样的变化。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:19:30 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:30
+- tokens：输入 491（缓存命中 256）/ 输出 71
+- 费用：¥0.000524（标准时段）
+- 关联：raw_id=398
+- 备注：hn | full
+- 提示词：来源：hn 标题：Building a theorem prover in pure TypeScript Types and proving Riemann with it 正文： All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.<p>The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about …
+- 回答：{"topic":"用 TypeScript 类型构建定理证明器","entities":["TypeScript","Riemann Hypothesis"],"key_claim":"作者用纯 TypeScript 类型实现定理证明器，并声称通过 tsc -b 验证了黎曼猜想。","event_type":"其他","importance":2,"relevance":0.4}
+
+### 2026-12-08 12:19:32 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:32
+- tokens：输入 425（缓存命中 256）/ 输出 57
+- 费用：¥0.000402（标准时段）
+- 关联：raw_id=460
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：AI circular financing, mapped: is there an AI bubble? 正文：（无，只有标题）
+- 回答：{"topic":"AI循环融资与泡沫讨论","entities":["AI行业"],"key_claim":"标题所陈述的内容：AI循环融资被梳理成图，讨论是否存在AI泡沫。","event_type":"观点评论","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:19:32 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:32
+- tokens：输入 425（缓存命中 256）/ 输出 64
+- 费用：¥0.000430（标准时段）
+- 关联：raw_id=694
+- 备注：hf_mirror | title_only
+- 提示词：来源：hf_mirror 标题：Post-quantum SSH on the Hub 正文：（无，只有标题）
+- 回答：{"topic":"Hugging Face Hub 支持后量子 SSH","entities":["Hugging Face","SSH"],"key_claim":"标题所陈述的内容：Hugging Face Hub 支持后量子 SSH。","event_type":"产品上线","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:19:33 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:33
+- tokens：输入 572（缓存命中 384）/ 输出 61
+- 费用：¥0.000440（标准时段）
+- 关联：raw_id=393
+- 备注：hn | full
+- 提示词：来源：hn 标题：Beyond the Theorem Economy 正文： Previous writing by David Bessis includes his article “The fall of the theorem economy” (https:&#x2F;&#x2F;davidbessis.substack.com&#x2F;p&#x2F;the-fall-of-the-theorem-economy) which was widely shared in mathematical circles.<p>In this time of upheaval in math …
+- 回答：{"topic":"数学家讨论AI对数学研究的影响","entities":["David Bessis","数学","AI"],"key_claim":"David Bessis的文章在数学圈广泛传播，讨论AI对数学的影响。","event_type":"观点评论","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:19:34 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:34
+- tokens：输入 422（缓存命中 256）/ 输出 55
+- 费用：¥0.000391（标准时段）
+- 关联：raw_id=444
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Formally detecting logical errors in US law 正文：（无，只有标题）
+- 回答：{"topic":"美国法律逻辑错误形式化检测","entities":["美国法律"],"key_claim":"标题所陈述的内容：对美国法律中的逻辑错误进行形式化检测。","event_type":"研究论文","importance":2,"relevance":0.4}
+
+### 2026-12-08 12:19:35 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:35
+- tokens：输入 427（缓存命中 256）/ 输出 65
+- 费用：¥0.000436（标准时段）
+- 关联：raw_id=594
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：The life and times of "Colorless green ideas sleep furiously" 正文：（无，只有标题）
+- 回答：{"topic":"乔姆斯基名句的历史回顾","entities":["Noam Chomsky"],"key_claim":"标题所陈述的内容：文章回顾了“Colorless green ideas sleep furiously”这句话的来龙去脉。","event_type":"其他","importance":1,"relevance":0.15}
+
+### 2026-12-08 12:19:36 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:36
+- tokens：输入 432（缓存命中 256）/ 输出 72
+- 费用：¥0.000469（标准时段）
+- 关联：raw_id=445
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Amiga Books: All models are covered from the A1000 to the A4000 正文：（无，只有标题）
+- 回答：{"topic":"Amiga 电脑书籍覆盖全系列机型","entities":["Amiga","A1000","A4000"],"key_claim":"标题所陈述的内容：Amiga Books 覆盖从 A1000 到 A4000 的所有机型。","event_type":"其他","importance":1,"relevance":0.05}
+
+### 2026-12-08 12:19:37 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:37
+- tokens：输入 420（缓存命中 256）/ 输出 49
+- 费用：¥0.000365（标准时段）
+- 关联：raw_id=406
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Let's Make a Theremin 正文：（无，只有标题）
+- 回答：{"topic":"Theremin 制作教程分享","entities":["Theremin"],"key_claim":"标题所陈述的内容：Let's Make a Theremin","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:19:37 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:37
+- tokens：输入 429（缓存命中 256）/ 输出 54
+- 费用：¥0.000394（标准时段）
+- 关联：raw_id=472
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：A.I. May Threaten Vital Tool for Digital Security, NSA Fears 正文：（无，只有标题）
+- 回答：{"topic":"NSA担忧AI威胁数字安全工具","entities":["NSA"],"key_claim":"标题所陈述的内容：NSA担忧AI可能威胁关键数字安全工具。","event_type":"观点评论","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:19:38 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:38
+- tokens：输入 1018（缓存命中 384）/ 输出 88
+- 费用：¥0.000994（标准时段）
+- 关联：raw_id=598
+- 备注：hn | full
+- 提示词：来源：hn 标题：Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code 正文： Hi HN! I&#x27;m Thomas.<p>I&#x27;ve been triyng to build and plan apps since I was 13 (I&#x27;m 22 now). I&#x27;ve tried using Trello, Notion, Linear and a few other tools, but none of them have really helped  …
+- 回答：{"topic":"Frostbyte 推出面向 AI 编码代理的项目管理工具","entities":["Frostbyte","Claude Code","Codex","Cursor","MCP"],"key_claim":"Frostbyte 是一款轻量级 Linear 替代品，通过 MCP 让 AI 代理读取并管理产品计划与任务。","event_type":"产品上线","importance":2,"relevance":0.6}
+
+### 2026-12-08 12:19:39 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:39
+- tokens：输入 434（缓存命中 256）/ 输出 76
+- 费用：¥0.000487（标准时段）
+- 关联：raw_id=424
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures 正文：（无，只有标题）
+- 回答：{"topic":"Alpöge 宣称证明数论猜想","entities":["Alpöge","ABC 猜想","Vojta 猜想"],"key_claim":"标题称 Alpöge 宣称证明了 ABC、Vojta 等重大数论猜想。","event_type":"研究论文","importance":2,"relevance":0.35}
+
+### 2026-12-08 12:19:40 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:40
+- tokens：输入 432（缓存命中 256）/ 输出 73
+- 费用：¥0.000473（标准时段）
+- 关联：raw_id=458
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault 正文：（无，只有标题）
+- 回答：{"topic":"HashiCorp CI 泄露签名密钥","entities":["HashiCorp","Terraform","Vault"],"key_claim":"标题称 HashiCorp 的 CI 泄露了 Terraform 和 Vault 的签名密钥。","event_type":"其他","importance":3,"relevance":0.5}
+
+### 2026-12-08 12:19:41 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:41
+- tokens：输入 923（缓存命中 384）/ 输出 78
+- 费用：¥0.000859（标准时段）
+- 关联：raw_id=699
+- 备注：nvidia | abstract
+- 提示词：来源：nvidia 标题：American Manufacturing Needs You, NVIDIA’s Suppliers Say 正文： In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics work …
+- 回答：{"topic":"英伟达供应商讨论美国再工业化","entities":["NVIDIA","Amkor","Corning","Micron Technology","Rockwell Automation"],"key_claim":"英伟达高管与四家供应商在GTC华盛顿讨论利用加速计算和自动化推动美国制造业回流。","event_type":"观点评论","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:19:42 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:42
+- tokens：输入 429（缓存命中 256）/ 输出 54
+- 费用：¥0.000394（标准时段）
+- 关联：raw_id=448
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：US State Department Hit by Major Cyberattack Forcing Shutdown of Payments System 正文：（无，只有标题）
+- 回答：{"topic":"美国国务院支付系统遭网络攻击","entities":["US State Department"],"key_claim":"标题称美国国务院遭重大网络攻击，支付系统被迫关闭。","event_type":"其他","importance":2,"relevance":0.2}
+
+### 2026-12-08 12:19:42 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:42
+- tokens：输入 429（缓存命中 256）/ 输出 58
+- 费用：¥0.000410（标准时段）
+- 关联：raw_id=602
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：'Winning' AI Arms Races: Then What? (2024) 正文：（无，只有标题）
+- 回答：{"topic":"探讨AI军备竞赛的后续影响","entities":["AI Arms Races"],"key_claim":"标题所陈述的内容：探讨赢得AI军备竞赛之后会怎样。","event_type":"观点评论","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:19:43 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:43
+- tokens：输入 921（缓存命中 384）/ 输出 97
+- 费用：¥0.000933（标准时段）
+- 关联：raw_id=700
+- 备注：nvidia | abstract
+- 提示词：来源：nvidia 标题：NVIDIA Open Models Invite Researchers to Break Ground Across Fields 正文： Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own …
+- 回答：{"topic":"NVIDIA在NeurIPS发布开源模型与工具","entities":["NVIDIA","Nemotron-Cascade","Nemotron-Labs-Sigma","NeMo User Sim","STRATA"],"key_claim":"NVIDIA在NeurIPS展示Nemotron-Labs-Sigma、Nemotron-Cascade等开源模型与工具，Nemotron-Cascade获最佳论文奖。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:19:44 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:44
+- tokens：输入 423（缓存命中 256）/ 输出 58
+- 费用：¥0.000404（标准时段）
+- 关联：raw_id=449
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Is Amazon's writing culture collapsing because of AI? 正文：（无，只有标题）
+- 回答：{"topic":"亚马逊写作文化是否因AI崩塌","entities":["Amazon","AI"],"key_claim":"标题所陈述的内容：质疑亚马逊的写作文化是否正因AI而崩塌。","event_type":"观点评论","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:19:45 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:45
+- tokens：输入 1139（缓存命中 384）/ 输出 81
+- 费用：¥0.001087（标准时段）
+- 关联：raw_id=718
+- 备注：lobsters | full
+- 提示词：来源：lobsters 标题：Unprivileged Linux TCP port hijack (CVE-2026-143532) 正文： ← Vulnerabilities Linux · net/ipv4 · TCP TCP: hijacking another user's port through a bind shortcut A performance shortcut in the kernel's TCP bind code skips the conflict check, letting any unprivileged user take over a port an …
+- 回答：{"topic":"Linux内核TCP端口劫持漏洞披露","entities":["Linux","TCP","CVE-2026-143532","SO_REUSEPORT"],"key_claim":"Linux内核TCP bind快捷路径跳过冲突检查，非特权用户可劫持他人监听端口并接收其新连接。","event_type":"其他","importance":4,"relevance":0.55}
+
+### 2026-12-08 12:19:46 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:46
+- tokens：输入 428（缓存命中 256）/ 输出 60
+- 费用：¥0.000417（标准时段）
+- 关联：raw_id=389
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets 正文：（无，只有标题）
+- 回答：{"topic":"Linux内核IPv6防火墙绕过漏洞","entities":["Linux kernel","IPv6"],"key_claim":"标题称一个存在21年的Linux内核漏洞可通过构造IPv6数据包绕过防火墙。","event_type":"其他","importance":2,"relevance":0.15}
+
+### 2026-12-08 12:19:47 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:47
+- tokens：输入 436（缓存命中 256）/ 输出 74
+- 费用：¥0.000481（标准时段）
+- 关联：raw_id=453
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：The Magic of Lisp, the Speed of C: How ChrysaLisp Delivers Malleability 正文：（无，只有标题）
+- 回答：{"topic":"ChrysaLisp 兼顾 Lisp 灵活性与 C 性能","entities":["ChrysaLisp","Lisp","C"],"key_claim":"标题称 ChrysaLisp 兼具 Lisp 的灵活性与 C 的速度。","event_type":"其他","importance":2,"relevance":0.4}
+
+### 2026-12-08 12:19:48 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:48
+- tokens：输入 511（缓存命中 256）/ 输出 61
+- 费用：¥0.000504（标准时段）
+- 关联：raw_id=385
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Unprivileged users can hijack TCP ports on Linux kernels since 4.11 正文： <a href="https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;" rel="nofollow">https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;</a>
+- 回答：{"topic":"Linux内核TCP端口劫持漏洞","entities":["Linux","TCP"],"key_claim":"自4.11版本起，Linux内核存在允许非特权用户劫持TCP端口的漏洞。","event_type":"其他","importance":3,"relevance":0.2}
+
+### 2026-12-08 12:19:49 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:49
+- tokens：输入 421（缓存命中 256）/ 输出 53
+- 费用：¥0.000382（标准时段）
+- 关联：raw_id=473
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：NAZA – Full Documentary [video] 正文：（无，只有标题）
+- 回答：{"topic":"NAZA 纪录片视频发布","entities":["NAZA"],"key_claim":"标题所陈述的内容：NAZA 发布了一部完整纪录片视频。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:19:50 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:50
+- tokens：输入 672（缓存命中 384）/ 输出 65
+- 费用：¥0.000556（标准时段）
+- 关联：raw_id=456
+- 备注：hn | full
+- 提示词：来源：hn 标题：Show HN: The missing search feature for Messages that Apple refuses to build 正文： We all know searching the messages app on macOS is a frustrating experience. Looking for a link that was sent 3 months ago? Or wish you could bookmark a message? Impossible.<p>Messages is 14 years old and is ce …
+- 回答：{"topic":"开发者推出本地消息搜索工具Tedu","entities":["Tedu","Apple","Messages","macOS"],"key_claim":"开发者构建本地搜索工具Tedu，解决macOS Messages搜索不可用问题。","event_type":"产品上线","importance":2,"relevance":0.2}
+
+### 2026-12-08 12:19:50 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:50
+- tokens：输入 422（缓存命中 256）/ 输出 57
+- 费用：¥0.000399（标准时段）
+- 关联：raw_id=463
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：NASA publishes first images from Roman Space Telescope 正文：（无，只有标题）
+- 回答：{"topic":"NASA公布罗曼望远镜首批图像","entities":["NASA","Roman Space Telescope"],"key_claim":"标题所陈述的内容：NASA公布了罗曼空间望远镜的首批图像。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:19:51 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:51
+- tokens：输入 420（缓存命中 256）/ 输出 45
+- 费用：¥0.000349（标准时段）
+- 关联：raw_id=469
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Interoperability Requires No Permission 正文：（无，只有标题）
+- 回答：{"topic":"互操作性无需许可的观点","entities":[],"key_claim":"标题所陈述的内容：互操作性无需许可。","event_type":"观点评论","importance":1,"relevance":0.2}
+
+### 2026-12-08 12:19:52 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:52
+- tokens：输入 1004（缓存命中 384）/ 输出 75
+- 费用：¥0.000928（标准时段）
+- 关联：raw_id=723
+- 备注：lobsters | full
+- 提示词：来源：lobsters 标题：How to Stop Generic Type Explosion in Rust 正文： How to Stop Generic Type Explosion in Rust There is a popular tendency in the Rust ecosystem, often treated as a mark of clever design: stuffing all state and syntax structure into generic type parameters. Many type-heavy designs get carr …
+- 回答：{"topic":"Rust泛型类型膨胀问题与治理","entities":["Rust","ToVal","Compatible","Field","Rule"],"key_claim":"文章讨论Rust中泛型参数沿调用链传染导致类型膨胀，并提出需明确类型安全边界。","event_type":"观点评论","importance":2,"relevance":0.25}
+
+### 2026-12-08 12:19:53 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:53
+- tokens：输入 426（缓存命中 256）/ 输出 49
+- 费用：¥0.000371（标准时段）
+- 关联：raw_id=459
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Show HN: How to Master Sales in the Shortest Time? 正文：（无，只有标题）
+- 回答：{"topic":"销售技巧学习资源分享","entities":["Show HN"],"key_claim":"标题所陈述的内容：如何在最短时间内掌握销售技巧。","event_type":"其他","importance":1,"relevance":0.05}
+
+### 2026-12-08 12:19:54 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:54
+- tokens：输入 426（缓存命中 256）/ 输出 67
+- 费用：¥0.000443（标准时段）
+- 关联：raw_id=391
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Cohere Transcribe 2: Open-Weight Speech Recognition 正文：（无，只有标题）
+- 回答：{"topic":"Cohere发布开源语音识别模型","entities":["Cohere","Cohere Transcribe 2"],"key_claim":"标题所陈述的内容：Cohere Transcribe 2 是一款开放权重的语音识别模型。","event_type":"模型发布","importance":4,"relevance":0.8}
+
+### 2026-12-08 12:19:55 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:55
+- tokens：输入 419（缓存命中 256）/ 输出 55
+- 费用：¥0.000388（标准时段）
+- 关联：raw_id=420
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Disruption with GitHub Actions 正文：（无，只有标题）
+- 回答：{"topic":"GitHub Actions 服务中断","entities":["GitHub Actions","GitHub"],"key_claim":"标题所陈述的内容：GitHub Actions 出现服务中断。","event_type":"其他","importance":2,"relevance":0.4}
+
+### 2026-12-08 12:19:56 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:56
+- tokens：输入 421（缓存命中 256）/ 输出 49
+- 费用：¥0.000366（标准时段）
+- 关联：raw_id=435
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Nasdaq 23/5 Trading 正文：（无，只有标题）
+- 回答：{"topic":"纳斯达克交易信息","entities":["Nasdaq"],"key_claim":"标题所陈述的内容：Nasdaq 23/5 Trading","event_type":"其他","importance":1,"relevance":0.05}
+
+### 2026-12-08 12:19:56 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:56
+- tokens：输入 431（缓存命中 256）/ 输出 60
+- 费用：¥0.000420（标准时段）
+- 关联：raw_id=401
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Show HN: I found a dead Microsoft URL on a $3 shirt and registered it 正文：（无，只有标题）
+- 回答：{"topic":"开发者注册微软失效URL","entities":["Microsoft"],"key_claim":"标题所陈述的内容：一位开发者在售价3美元的T恤上发现一个失效的微软URL，并将其注册。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:19:57 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:57
+- tokens：输入 1407（缓存命中 384）/ 输出 99
+- 费用：¥0.001427（标准时段）
+- 关联：raw_id=554
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证 正文： 2026 年 12 月 5 日，在 2026 OpenCloudOS 生态大会上，Arm 分享了智能体 AI 基础设施的发展趋势，并宣布 Arm AGI CPU 与 OpenCloudOS 9 完成相互兼容性测试认证。该合作进一步将 Arm 与 OpenCloudOS 的开源生态合作延伸至面向智能体 AI 的新一代计算平台。通过软硬件创新、开源投入与生态协作，双方正携手广大开发者，共同构建面向云计算与智能体 AI 的开放计算基础。 从“生成答案”到“完成任务”，AI 基础设 …
+- 回答：{"topic":"Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证","entities":["Arm","OpenCloudOS","Arm AGI CPU","OpenCloudOS 9","Arm Neoverse"],"key_claim":"Arm AGI CPU 与 OpenCloudOS 9 完成相互兼容性测试认证，兼容信息已收录于 OpenCloudOS 硬件兼容性列表。","event_type":"其他","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:19:59 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:59
+- tokens：输入 761（缓存命中 384）/ 输出 97
+- 费用：¥0.000773（标准时段）
+- 关联：raw_id=607
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies 正文： Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughp …
+- 回答：{"topic":"视觉生成测试时扩展策略研究","entities":["Qwen-Image-2.1-Turbo","Inkling 2 Mini","GPT-Image-2.6","Nano Banana 2","GenEval2"],"key_claim":"系统评估视觉生成测试时扩展策略，提出混合策略在精度与成本间取得更优权衡。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:19:59 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:19:59
+- tokens：输入 418（缓存命中 256）/ 输出 42
+- 费用：¥0.000335（标准时段）
+- 关联：raw_id=439
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Security Incident Follow-Up 正文：（无，只有标题）
+- 回答：{"topic":"安全事件后续通报","entities":[],"key_claim":"标题所陈述的内容：Security Incident Follow-Up","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:20:01 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:01
+- tokens：输入 716（缓存命中 384）/ 输出 79
+- 费用：¥0.000656（标准时段）
+- 关联：raw_id=608
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own 正文： When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer wit …
+- 回答：{"topic":"模型蒸馏与选择对教师错误的传播差异","entities":["distillation","reinforcement learning","GSM8K","MATH"],"key_claim":"蒸馏会以权重1-p引入学生从未犯过的教师错误，而基于学生样本的选择方法无法引入此类错误。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:02 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:02
+- tokens：输入 667（缓存命中 384）/ 输出 74
+- 费用：¥0.000587（标准时段）
+- 关联：raw_id=609
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack 正文： Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both …
+- 回答：{"topic":"BadGNN提出图神经网络后门攻击框架","entities":["BadGNN","GNN","MCC trigger generator"],"key_claim":"BadGNN仅通过可学习的节点特征扰动实现节点和图分类的后门攻击，保持拓扑不变。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:02 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:02
+- tokens：输入 427（缓存命中 256）/ 输出 50
+- 费用：¥0.000376（标准时段）
+- 关联：raw_id=422
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Show HN: A map of where your savings would last a lifetime 正文：（无，只有标题）
+- 回答：{"topic":"个人储蓄地图工具发布","entities":["Show HN"],"key_claim":"标题所陈述的内容：一个展示储蓄能维持一生的地图。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:20:04 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:04
+- tokens：输入 1200（缓存命中 384）/ 输出 85
+- 费用：¥0.001164（标准时段）
+- 关联：raw_id=555
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机 正文： 随着 AI 大模型辅助算法研发能力的跃迁，现代互联网底层密码体系的安全性正面临前所未有的审视。12 月 6 日，蚂蚁数科旗下蚂蚁链正式宣布开源其自主研发的零知识证明虚拟机 zkDTVM，试图通过“纯哈希密码学”路线，为后量子时代的数字安全提供可落地的工程方案。 zkDTVM 是一款基于 RISC-V 的零知识虚拟机，从底层设计就旨在最大限度地发挥现代 GPU 的吞吐量。大多数 zkVM 将 GPU 加速视为事后考虑——仅仅是在 CPU 流水线中替换几个高负载内核的后端——而 zkDTVM 则将 GP …
+- 回答：{"topic":"蚂蚁数科开源抗量子零知识证明虚拟机","entities":["蚂蚁数科","zkDTVM","蚂蚁链","Anthropic","Claude"],"key_claim":"蚂蚁数科开源基于纯哈希算法的零知识证明虚拟机zkDTVM，单区块证明时间3.7秒刷新纪录。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:04 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:04
+- tokens：输入 432（缓存命中 256）/ 输出 68
+- 费用：¥0.000453（标准时段）
+- 关联：raw_id=471
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand' 正文：（无，只有标题）
+- 回答：{"topic":"纽约市学校关闭谷歌搜索AI功能","entities":["NYC Schools","Google Search"],"key_claim":"标题所陈述的内容：纽约市学校关闭了谷歌搜索中的AI功能，并表示“我们正在采取立场”。","event_type":"政策监管","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:20:05 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:05
+- tokens：输入 707（缓存命中 384）/ 输出 66
+- 费用：¥0.000595（标准时段）
+- 关联：raw_id=386
+- 备注：hn | full
+- 提示词：来源：hn 标题：Thank You HN: Six Years of Mathematics 正文： Six years ago, the HN comment <a href="https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624</a> inspired me to sign up for a mathematics module at the Open University, Milton Key …
+- 回答：{"topic":"HN用户分享六年数学学习经历","entities":["Hacker News","Open University","EliRivers"],"key_claim":"一位HN用户受六年前评论启发，在业余时间完成Open University数学硕士学位。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:20:06 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:06
+- tokens：输入 511（缓存命中 256）/ 输出 58
+- 费用：¥0.000492（标准时段）
+- 关联：raw_id=733
+- 备注：lobsters | full
+- 提示词：来源：lobsters 标题：More progress on the book 正文： I have now sent (what I hope to be the final version of) the book off to the publishers. I still have to finish off the solutions to the exercises, which I will put online separately from the published book. It now looks like it will appear in February 20 …
+- 回答：{"topic":"作者完成书籍终稿并提交出版社","entities":["CUP","Amazon"],"key_claim":"作者已将书籍最终版本提交出版社，预计2027年2月出版。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:20:07 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:07
+- tokens：输入 912（缓存命中 384）/ 输出 89
+- 费用：¥0.000892（标准时段）
+- 关联：raw_id=610
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR 正文： Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout. In grounded generation (tool-log report …
+- 回答：{"topic":"提出零超参token级信用分配方法ARG","entities":["ARG","GRPO","Dr.GRPO","Qwen2.5","Llama-3.2"],"key_claim":"提出零超参数token级信用分配规则ARG，在252次运行中较Uniform提升准确率7.42个百分点。","event_type":"研究论文","importance":4,"relevance":0.95}
+
+### 2026-12-08 12:20:08 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:08
+- tokens：输入 1807（缓存命中 384）/ 输出 81
+- 费用：¥0.001755（标准时段）
+- 关联：raw_id=556
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察 正文： 影视制作中的一条审片意见，如何直接转化为剪辑操作？运行多年的 COBOL 账务系统迁移到新语言后，怎样确保业务规则没有丢失？当多个 Agent 接力开发，又如何保证最终交付质量？ 这些问题，出现在码上有「解」开发者挑战赛的项目展示中。 2026 年 12 月 2 日至 3 日，由阿里云、Qoder、InfoQ 联合主办的码上有「解」开发者挑战赛，在“码上 2027”AI Coding 嘉年华期间顺利举办。本次挑战赛设置 REBUILD、DELIVER、RECOVER 三个赛道，分别聚焦企业旧 …
+- 回答：{"topic":"阿里云办AI Coding挑战赛","entities":["阿里云","Qoder","InfoQ","Qoder Bot","Agent"],"key_claim":"阿里云、Qoder、InfoQ联合主办码上有「解」开发者挑战赛，25支队伍用Qoder完成真实工程任务。","event_type":"其他","importance":2,"relevance":0.6}
+
+### 2026-12-08 12:20:09 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:09
+- tokens：输入 797（缓存命中 384）/ 输出 96
+- 费用：¥0.000805（标准时段）
+- 关联：raw_id=611
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：The Trace of a Lucky Answer: Measuring Confidence on Chain-Following Tasks 正文： A confidence gate uses a model's first answer to decide whether to spend more computation. We ask what confidence can know about answers that stay the same when the fact deciding them changes. In prompts that  …
+- 回答：{"topic":"研究揭示模型置信度对链式推理答案的判别能力","entities":["confidence gate","chain-following","open models","Wikipedia","chain-of-thought"],"key_claim":"在链式记录任务中，多数正确答案属侥幸正确，但置信度仍能将其与错误答案区分（AUROC 0.59-0.72）。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:10 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:10
+- tokens：输入 867（缓存命中 384）/ 输出 92
+- 费用：¥0.000859（标准时段）
+- 关联：raw_id=612
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders 正文： A surface code of distance d promises to correct every set of up to t = floor((d-1)/2) faults, which is why its logical error rate falls like p^(t+1). Neural decoders are judged by average erro …
+- 回答：{"topic":"认证训练修复神经量子纠错解码器低权重故障","entities":["GNN","NVIDIA","Lange et al.","surface code","Certified Training"],"key_claim":"认证训练通过精确枚举消除GNN解码器在d=5和d=7下的所有双故障失败，查找保护可处理三故障。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:12 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:12
+- tokens：输入 648（缓存命中 384）/ 输出 80
+- 费用：¥0.000592（标准时段）
+- 关联：raw_id=613
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Disentangling the causal roles of cell state and abundance in spatial omics 正文： Spatial omics links neighboring cells to molecular responses, but prevailing analyses conflate neighborhood composition with cellular activity. We introduce SpatialCausal, an open-source framework for spatial …
+- 回答：{"topic":"空间组学因果分析框架发布","entities":["SpatialCausal","spatial transcriptomics","CRISPR","T-cell","IDO-1"],"key_claim":"SpatialCausal开源框架可区分固定组成下邻细胞状态变化与细胞类型替换。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:13 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:13
+- tokens：输入 1790（缓存命中 384）/ 输出 79
+- 费用：¥0.001730（标准时段）
+- 关联：raw_id=557
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：叶军（不穷）的创业构思、待办、未来策略，以及8个值得追的问题 正文： 采访｜霍太稳（Kevin），极客邦科技创始人兼 CEO 嘉宾｜叶军（不穷），深空之序创始人，前阿里巴巴集团副总裁、钉钉 CEO 作者｜茹月、蔡芳芳 前钉钉总裁叶军，如今正在创业做企业 AI，却被一张发票上的数字难住了。 他为一家企业开发一款票据管理产品。为了准确识别发票和合同中的数据，他几乎试遍了智谱、Kimi、千问、DeepSeek 等国内主流模型，结果却始终不够理想。 “同一个位数，一个 8 识别成 0，那就是一笔钱的问题。”在真实的企业业务中，这样的错误很难被接受。产品虽然已经开发出来，却始终达 …
+- 回答：{"topic":"叶军创业企业Agent落地困境","entities":["叶军","深空之序","钉钉","智谱","DeepSeek"],"key_claim":"叶军创业做企业AI，试遍国内主流模型仍难稳定识别发票数字，商业化尚未跑通。","event_type":"观点评论","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:20:14 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:14
+- tokens：输入 594（缓存命中 384）/ 输出 74
+- 费用：¥0.000514（标准时段）
+- 关联：raw_id=614
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries 正文： LLM agents that use tools increasingly rely on escalation guided by uncertainty to decide when a stronger LLM should replace a base LLM's action. However, uncertainty indicates where intervention m …
+- 回答：{"topic":"不确定性揭示工具选择可修复性","entities":["LLM agents","LoTIS","tool selection","logits"],"key_claim":"论文提出LoTIS方法，用logits导出的边界度量分析不确定性区域中错误可修复性。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:15 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:15
+- tokens：输入 682（缓存命中 384）/ 输出 78
+- 费用：¥0.000618（标准时段）
+- 关联：raw_id=615
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Obfuscation as the Next Stage of Prompt Injections 正文： Prompt injection attacks are typically written in plain text, so anyone who finds one can read what it does. Malware started out the same way, but improved defenses pushed attackers toward ever more sophisticated obfuscation. We show …
+- 回答：{"topic":"Dolos实现混淆式提示注入攻击","entities":["Dolos","prompt injection","promptware","model interpretability"],"key_claim":"研究者构建Dolos对抗图像，内含混淆提示注入，仅在触发短语出现时激活，逆向工程成功率仅6%。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:15 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:15
+- tokens：输入 445（缓存命中 256）/ 输出 64
+- 费用：¥0.000450（标准时段）
+- 关联：raw_id=695
+- 备注：gblog_ai | abstract
+- 提示词：来源：gblog_ai 标题：Join Google and Kaggle’s new AI Evaluation Intensive 正文： Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.
+- 回答：{"topic":"Google与Kaggle推出AI评估课程","entities":["Google","Kaggle","AI Evaluation Intensive"],"key_claim":"Google与Kaggle联合推出为期5天的AI评估强化课程，现已开放报名。","event_type":"其他","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:20:16 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:16
+- tokens：输入 728（缓存命中 384）/ 输出 103
+- 费用：¥0.000764（标准时段）
+- 关联：raw_id=616
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Inference-Time Self-Aligned Drift for Few-Step Flow Matching 正文： Flow Matching (FM) provides an efficient formulation for continuous-time generative modeling through deterministic transport. However, coarse ordinary differential equation (ODE) inference can suppress variation in the gene …
+- 回答：{"topic":"提出SADrift改进少步流匹配生成","entities":["SADrift","Flow Matching","SiT-XL/2","Wan2.1","ImageNet-256"],"key_claim":"SADrift是一种无需重训的推理时框架，在10 NFE下将SiT-XL/2的Euler FID从8.35降至3.82。","event_type":"研究论文","importance":4,"relevance":0.95}
+
+### 2026-12-08 12:20:17 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:17
+- tokens：输入 864（缓存命中 384）/ 输出 66
+- 费用：¥0.000752（标准时段）
+- 关联：raw_id=390
+- 备注：hn | full
+- 提示词：来源：hn 标题：Ask HN: Is Learning a Waste of Time? 正文： I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.<p>I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for f …
+- 回答：{"topic":"开发者质疑AI时代学习编程价值","entities":["AI","Reddit"],"key_claim":"开发者花3.1千小时做时间追踪器，被他人用AI快速克隆后质疑学习编程的意义。","event_type":"观点评论","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:20:18 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:18
+- tokens：输入 723（缓存命中 384）/ 输出 79
+- 费用：¥0.000663（标准时段）
+- 关联：raw_id=617
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Keeping Safety Monitors When the Model Changes 正文： Linear detectors on an LLM's activations can scan every reply for safety-relevant behaviours, such as harmful content, prompt injection or a drift away from its assistant persona. They are cheap to run and can give a signal before the mo …
+- 回答：{"topic":"线性安全检测器跨模型迁移","entities":["LLM","线性检测器","ridge回归","AUROC"],"key_claim":"用无标签对话拟合的岭回归可将旧模型的安全检测器迁移到新模型，平均AUROC仅差约0.02。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:20 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:20
+- tokens：输入 627（缓存命中 384）/ 输出 72
+- 费用：¥0.000539（标准时段）
+- 关联：raw_id=618
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations 正文： From factory scheduling to robot fleets, many AI systems rely on autonomous agents that pursue individual preferences while competing for limited resources. Their success depends not onl …
+- 回答：{"topic":"多智能体去中心化规划协调框架Compass","entities":["Compass","arXiv"],"key_claim":"提出Compass去中心化规划-协调精炼框架，允许探索时临时违反约束以改进多智能体协调。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:20:21 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:21
+- tokens：输入 789（缓存命中 384）/ 输出 77
+- 费用：¥0.000721（标准时段）
+- 关联：raw_id=619
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Detection Is Not Protection: What Public Audits Certify After LLM Reranking 正文： A reranker for large language model outputs selects one response from a candidate pool, while a public audit accepts or rejects the system using disclosed aggregate statistics. What does passing certify about …
+- 回答：{"topic":"公开审计无法保证LLM重排序正确性","entities":["LLM","reranker","public audit","min-cost flow"],"key_claim":"公开审计通过仅证明检测能力，无法保证重排序后输出的最低正确性，该下限甚至可为零。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:22 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:22
+- tokens：输入 761（缓存命中 384）/ 输出 79
+- 费用：¥0.000701（标准时段）
+- 关联：raw_id=620
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Can AI Do Visually Grounded Scientific Reasoning in Counterfactual Worlds? 正文： Most scientific discoveries begin with abduction -- identifying an anomaly and then formulating a hypothesis to explain it. Humans observe such anomalies most naturally through vision, as when the positron was …
+- 回答：{"topic":"VLM反事实科学推理基准COSMOS","entities":["COSMOS","VLM","视觉语言模型"],"key_claim":"提出COSMOS基准，含4923题、1641张真实与反事实图像，测试19个VLM的视觉科学推理能力。","event_type":"研究论文","importance":4,"relevance":0.95}
+
+### 2026-12-08 12:20:23 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:23
+- tokens：输入 624（缓存命中 384）/ 输出 85
+- 费用：¥0.000588（标准时段）
+- 关联：raw_id=621
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：A Unified Merge Calculus for Learning-Rate Scaling on Neural Computation Graphs 正文： Learning-rate selection is one of the most consequential and repeatedly tuned decisions in modern deep learning, and the ability to transfer it quickly across widths, depths, and architectures can substan …
+- 回答：{"topic":"提出图感知学习率缩放统一合并微积分","entities":["neural computation graphs","learning-rate scaling","merge calculus","graph-aware complexity coefficient"],"key_claim":"提出一种统一合并微积分，用图感知复杂度系数为神经计算图导出学习率缩放的-1/2幂律。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:23 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:23
+- tokens：输入 424（缓存命中 256）/ 输出 59
+- 费用：¥0.000409（标准时段）
+- 关联：raw_id=468
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：This Month in Ladybird – November 2026 正文：（无，只有标题）
+- 回答：{"topic":"Ladybird 浏览器月度进展","entities":["Ladybird"],"key_claim":"标题所陈述的内容：Ladybird 发布 2026 年 11 月月度进展。","event_type":"其他","importance":1,"relevance":0.15}
+
+### 2026-12-08 12:20:24 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:24
+- tokens：输入 661（缓存命中 384）/ 输出 89
+- 费用：¥0.000641（标准时段）
+- 关联：raw_id=622
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Decomposing Language Priors and Visual Contributions in 3DQA: Where Do Answers Come From? 正文： Aggregate accuracy in 3D question answering (3DQA) obscures how models use language and visual inputs. We separate evidence at three scopes. At the dataset level, independent of any model, a coa …
+- 回答：{"topic":"3DQA中语言先验与视觉贡献分解","entities":["ATOM","DSPNet","Chat-Scene","Real-3DQA","SQA3D"],"key_claim":"提出ATOM分解3DQA中语言与视觉分支贡献，发现图像流特征比点云流更关键。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:25 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:25
+- tokens：输入 422（缓存命中 256）/ 输出 54
+- 费用：¥0.000387（标准时段）
+- 关联：raw_id=392
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：They are vibecoding in the field 正文：（无，只有标题）
+- 回答：{"topic":"从业者讨论现场氛围编程实践","entities":["vibecoding"],"key_claim":"标题所陈述的内容：他们在现场进行 vibecoding。","event_type":"观点评论","importance":1,"relevance":0.4}
+
+### 2026-12-08 12:20:26 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:26
+- tokens：输入 421（缓存命中 256）/ 输出 55
+- 费用：¥0.000390（标准时段）
+- 关联：raw_id=411
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：GitHub needs collective moderation primitives 正文：（无，只有标题）
+- 回答：{"topic":"GitHub 呼吁集体审核原语","entities":["GitHub"],"key_claim":"标题所陈述的内容：GitHub 需要集体审核原语。","event_type":"观点评论","importance":1,"relevance":0.15}
+
+### 2026-12-08 12:20:27 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:27
+- tokens：输入 707（缓存命中 384）/ 输出 94
+- 费用：¥0.000707（标准时段）
+- 关联：raw_id=623
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Collaboration without Representation Alignment: Sparse Prediction Topology Learning for Vertical Graph Views 正文： AI models increasingly operate as distributed components with different architectures and internal representations. Vertical Federated Graph Learning (VFGL) provides a concret …
+- 回答：{"topic":"垂直图联邦学习稀疏预测拓扑","entities":["TA-DVFG","VFGL","ACM Hard","HGB","MovieLens"],"key_claim":"提出TA-DVFG方法，通过稀疏对等拓扑交换类分布实现垂直图联邦协作，在ACM Hard上以5.2条链路达85.54%准确率。","event_type":"研究论文","importance":3,"relevance":0.9}
+
+### 2026-12-08 12:20:27 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:27
+- tokens：输入 426（缓存命中 256）/ 输出 47
+- 费用：¥0.000363（标准时段）
+- 关联：raw_id=397
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Small acts of kindness matter more than you think (2023) 正文：（无，只有标题）
+- 回答：{"topic":"小善举的重要性讨论","entities":[],"key_claim":"标题所陈述的内容：小善举比你想象的更重要。","event_type":"观点评论","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:20:28 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:28
+- tokens：输入 678（缓存命中 384）/ 输出 81
+- 费用：¥0.000626（标准时段）
+- 关联：raw_id=624
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations 正文： The next frontier for enterprise AI will include the development of flexible, pervasive systems that can take enterprise-level objectives and autom …
+- 回答：{"topic":"企业表格基础模型的本体重归一化预训练","entities":["GT-JEPA","ontology renormalization","tabular foundation models","enterprise data"],"key_claim":"提出本体归一化与GT-JEPA自监督预训练，使表格表示可跨异构企业数据模式迁移。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:29 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:29
+- tokens：输入 1559（缓存命中 384）/ 输出 98
+- 费用：¥0.001575（标准时段）
+- 关联：raw_id=558
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：从真实 Agent 负载到超节点推理：M890 优化与 ASpeed 集群协同｜AICon北京 正文： AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险。 12 月 18 日-19 日，2026 年 AICon 人工智能开发与应用大会 · 北京站将在北京新云南皇冠假日酒店举办。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优 …
+- 回答：{"topic":"阿里云分享Agent推理优化方案","entities":["阿里云","M890P","ASpeed","Abench","DeepSeek-v4"],"key_claim":"阿里云冯梦轲将在AICon分享M890P与ASpeed协同优化，针对DeepSeek-v4实现7.4倍性能提升并降低71.9%硬件成本。","event_type":"观点评论","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:20:30 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:30
+- tokens：输入 728（缓存命中 384）/ 输出 83
+- 费用：¥0.000684（标准时段）
+- 关联：raw_id=625
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Rosheta: Can Vision-Language Models Read What Pharmacists Read? A Benchmark for Handwritten, Code-Switched Prescriptions 正文： Misread handwritten prescriptions harm patients, yet no one has measured against an expert standard whether vision-language models (VLMs) can read them, meaning re …
+- 回答：{"topic":"VLM处方识别能力基准测试","entities":["Rosheta","VLM","GitHub"],"key_claim":"Rosheta基准含2000张真实手写处方，测试20个VLM，最佳模型完整订单准确率仅1.6%，远低于药剂师87.4%。","event_type":"研究论文","importance":4,"relevance":0.95}
+
+### 2026-12-08 12:20:31 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:31
+- tokens：输入 421（缓存命中 256）/ 输出 50
+- 费用：¥0.000370（标准时段）
+- 关联：raw_id=434
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Little Snitch 7 is available 正文：（无，只有标题）
+- 回答：{"topic":"Little Snitch 7 发布","entities":["Little Snitch"],"key_claim":"Little Snitch 7 已发布。","event_type":"产品上线","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:20:32 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:32
+- tokens：输入 762（缓存命中 384）/ 输出 86
+- 费用：¥0.000730（标准时段）
+- 关联：raw_id=626
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Graph-Based Deep Learning for Compressive Behavior of 3D-Printed Concrete Columns across Layers 正文： Extrusion-based three-dimensional concrete printing enables automated, formwork-free fabrication, but anisotropy and weak interlayer bonding complicate reliable prediction of the mechanica …
+- 回答：{"topic":"图神经网络预测3D打印混凝土力学","entities":["PINNs","GNN","FEM","MLP","3DPC"],"key_claim":"研究用物理信息神经网络与残差图神经网络模拟3D打印混凝土柱抗压响应，GNN位移误差低于MLP且参数更少。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:20:33 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:33
+- tokens：输入 428（缓存命中 256）/ 输出 51
+- 费用：¥0.000381（标准时段）
+- 关联：raw_id=415
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Exit Signs: A deep dive into the backhaul infrastructure of residential proxies 正文：（无，只有标题）
+- 回答：{"topic":"住宅代理回程基础设施分析","entities":["住宅代理"],"key_claim":"标题所陈述的内容：深入探讨住宅代理的回程基础设施。","event_type":"其他","importance":1,"relevance":0.2}
+
+### 2026-12-08 12:20:34 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:34
+- tokens：输入 1957（缓存命中 384）/ 输出 88
+- 费用：¥0.001933（标准时段）
+- 关联：raw_id=559
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：2 万张国产 GPU 交进同一个集群，摩尔线程刷新单体交付纪录 正文： 2 万张 MTT S5000，交给同一个客户项目。 12 月 6 日晚，摩尔线程（688795.SH）披露，公司已完成面向单一智算集群的 2 万卡交付。据终端客户反馈，这批 GPU 已全部上架、点亮，集群后续将主要用于大模型训练，也可支持推理。公告未披露终端客户、订单金额及交付周期。 这是摩尔线程迄今规模最大的一次单集群 GPU 批量交付。 国产 AI 芯片行业长期存在一个被公开数据反复印证、却很少被正面讨论的结构性断裂：点亮千卡容易，交付万卡极难。 今天，摩尔线程把这条断裂线的位置向前推了一步。  …
+- 回答：{"topic":"摩尔线程完成2万卡GPU集群交付","entities":["摩尔线程","MTT S5000","夸娥集群","京东云","张建中"],"key_claim":"摩尔线程完成面向单一智算集群的2万卡MTT S5000交付，已全部上架点亮用于大模型训练。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:34 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:34
+- tokens：输入 1753（缓存命中 384）/ 输出 90
+- 费用：¥0.001737（标准时段）
+- 关联：raw_id=560
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：Self-Evolving Agents 的底座：蚂蚁集团 Ontology 的设计与实践｜AICon北京 正文： AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险。 12 月 18 日-19 日，2026 年 AICon 人工智能开发与应用大会 · 北京站将在北京新云南皇冠假日酒店举办。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后 …
+- 回答：{"topic":"蚂蚁集团分享Ontology智能体底座实践","entities":["蚂蚁集团","AntOntology","Self-Evolving Agents","AICon","俞灏宣"],"key_claim":"蚂蚁集团技术专家将在AICon北京站分享AntOntology的设计与实践，介绍如何为企业Agent构建可积累、可验证的知识底座。","event_type":"观点评论","importance":2,"relevance":0.7}
+
+### 2026-12-08 12:20:35 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:35
+- tokens：输入 740（缓存命中 384）/ 输出 95
+- 费用：¥0.000744（标准时段）
+- 关联：raw_id=627
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：SitCom: Scaling Egocentric Multi-Party Spoken Dialogue for Situated Communication Assistance 正文： Multi-party spoken communication pervades daily life, yet even attentive participants routinely lose track of who said what, miss a turn, or struggle to recall something said minutes earlier. …
+- 回答：{"topic":"SitCom 多说话人对话数据集与基准发布","entities":["SitCom","SitCom-Bench","RST"],"key_claim":"提出 SitCom 多说话人对话语料库（15.8k 小时合成+144 小时真实）及 4.2k 条问答基准 SitCom-Bench。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:36 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:36
+- tokens：输入 669（缓存命中 384）/ 输出 79
+- 费用：¥0.000609（标准时段）
+- 关联：raw_id=628
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors 正文： We evaluate how accurately learned world models predict the effects of an agent's actions on other actors. Three simulator runs share an initial state and noise  …
+- 回答：{"topic":"世界模型预测智能体行为效果评估","entities":["RSSM","EBM","gensyn-ai"],"key_claim":"研究评估1107个世界模型预测智能体行为对他者影响的能力，发现多数模型能捕捉直接效应但难以捕捉反应效应。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:37 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:37
+- tokens：输入 594（缓存命中 384）/ 输出 80
+- 费用：¥0.000538（标准时段）
+- 关联：raw_id=629
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Tables as Graphs: A Unified GNN-Transformer Framework for In-Context Tabular Prediction 正文： We propose a tabular prediction model that explicitly encodes rows, column names and cells as three node types in a heterogeneous graph. Previous approaches capture only part of this structure: cl …
+- 回答：{"topic":"提出GNN-Transformer表格预测框架","entities":["GNN-Transformer","Tables as Graphs","GNN","Transformer"],"key_claim":"提出将表格建模为行、列名、单元格三类节点的异构图，用GNN-Transformer混合模型做上下文表格预测。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:38 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:38
+- tokens：输入 626（缓存命中 384）/ 输出 79
+- 费用：¥0.000566（标准时段）
+- 关联：raw_id=630
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Callboard: Agent-Assisted Venue Recommendation, Publication Planning and Deadline Tracking 正文： Researchers choose publication venues, plan fallback options and track submission deadlines by hand, often before the dates of the next edition are announced. Callboard is an open-source web ap …
+- 回答：{"topic":"开源工具辅助论文投稿选刊与截止跟踪","entities":["Callboard","LLM","GitHub","MIT"],"key_claim":"Callboard 是开源 Web 应用，用 LLM 智能体辅助研究者选刊、规划投稿并跟踪会议截止日期。","event_type":"产品上线","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:20:39 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:39
+- tokens：输入 690（缓存命中 384）/ 输出 117
+- 费用：¥0.000782（标准时段）
+- 关联：raw_id=631
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Successful Trajectories Are Not Enough: Understanding Model-Dependent RL in Compositional Reasoning 正文： Reinforcement learning with verifiable rewards (RLVR) has substantially advanced language model reasoning, yet identifying base models with greater RL potential remains challenging. Ou …
+- 回答：{"topic":"研究揭示模型RL响应差异机制","entities":["Mistral-Small-24B","Qwen2.5-32B","Qwen3-30B-A3B","AlgeScope","RLVR"],"key_claim":"Mistral-Small-24B经RL提升28.57个百分点，远超Qwen2.5-32B和Qwen3-30B-A3B的3.40和2.13点。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:41 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:41
+- tokens：输入 622（缓存命中 384）/ 输出 73
+- 费用：¥0.000538（标准时段）
+- 关联：raw_id=567
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：日本考虑上调高度专门职在留资格的年收入要求 正文： 消息 				本文已被查看 2524 次 			 日本考虑上调高度专门职在留资格的年收入要求 					日本考虑提高面向拥有专业知识和技能的外国人发放的“高度专门职”在留资格的门槛。“高度专门职”分为学术、技术、经营三类。各自又有“1 号”、以及“1 号”资格持有者在日本居留一定时期后转为无居留期限的“2 号”。目前学术类没有年收入要求，技术类和经营类的 1 号和 2 号均要求最低年收入达到 300 万日元。入管厅正在讨论把学术类和技术类的 1 号上调至 400 万日元、2号上调至 700 万日元，把经营类的 1  …
+- 回答：{"topic":"日本拟上调高度专门职年收入门槛","entities":["日本入管厅","高度专门职"],"key_claim":"日本入管厅讨论上调高度专门职在留资格的年收入要求，技术类1号升至400万日元。","event_type":"政策监管","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:20:42 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:42
+- tokens：输入 1316（缓存命中 384）/ 输出 92
+- 费用：¥0.001308（标准时段）
+- 关联：raw_id=561
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：缓存从“可选”走向“推荐默认”：Next.js 16.4 为 17 铺路 正文： Vercel 于 2026 年 10 月 6 日发布了 Next.js 16.4。这次发布不仅带来了新功能，也改变了团队的使用建议：16.0 中引入、需要主动启用的缓存模型 Cache Components，现在成为团队建议所有应用采用的默认方案，并将在 Next.js 17 中成为框架默认设置。 使用 create-next-app 创建的新项目，现在会从一开始就在 next.config.ts 中包含 cacheComponents: true 和 partialPrefetching …
+- 回答：{"topic":"Next.js 16.4 将缓存设为默认","entities":["Vercel","Next.js","Cache Components","Turbopack","React 19.3"],"key_claim":"Vercel 发布 Next.js 16.4，将 Cache Components 设为推荐默认，并新增 ensureStatic、navigation 等 API。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:42 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:42
+- tokens：输入 1002（缓存命中 384）/ 输出 78
+- 费用：¥0.000938（标准时段）
+- 关联：raw_id=711
+- 备注：lobsters | full
+- 提示词：来源：lobsters 标题：The Tech Stack for My First Book 正文： I recently completed my first book, Refactoring English. I learned a lot in the process, but the biggest surprise was how bad software is for writing a book. When I saw other developers talk about the custom tooling they’d built for their books, I  …
+- 回答：{"topic":"开发者自建书籍写作工具链","entities":["Asciidoctor","Hugo","Markdown","Refactoring English"],"key_claim":"作者为写书自建Markdown编译器、linter和构建系统，因Asciidoctor语法难用。","event_type":"观点评论","importance":1,"relevance":0.15}
+
+### 2026-12-08 12:20:43 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:43
+- tokens：输入 719（缓存命中 384）/ 输出 84
+- 费用：¥0.000679（标准时段）
+- 关联：raw_id=632
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding 正文： Causal diffusion language models (DLMs) combine the parallel decoding of diffusion with the tractability of autoregressive models. However, existing practice  …
+- 回答：{"topic":"因果扩散语言模型解码与强化学习框架","entities":["cd1","ELPO","causal diffusion language models","GitHub"],"key_claim":"提出连续并行解码与ELPO，使因果扩散语言模型代码准确率从53.7%升至63.9%，并开源代码。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:44 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:44
+- tokens：输入 1925（缓存命中 384）/ 输出 88
+- 费用：¥0.001901（标准时段）
+- 关联：raw_id=562
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：当物理世界由模型推演，仿真迎来全新范式｜解析物原科技 TensorOrbit 正文： 机器人仿真有个老问题。让一千台虚拟机械臂在同一张桌子上练习抓取，已经能做得到。可要让一台机械臂去一千张真实的桌子上干活，事情就复杂多了。 第一张桌子上放的是硬纸盒，换一张桌子可能就是一袋软包装。夹爪还是那副夹爪，程序也没变。上次能把盒子稳稳提起来，这次夹爪刚一收紧，袋口就皱了。抓是抓住了，搬到半空又滑脱了。 要把这次滑脱复现在仿真里，团队得先做出能参与碰撞计算的软袋，弄清袋口有多容易弯折、夹爪接触后有多容易打滑，再让求解器算出抓起和滑落的过程。等机器人换了一批包装，之前做过的工作有多少 …
+- 回答：{"topic":"物原科技发布物理世界模拟器TensorOrbit","entities":["TensorOrbit","物原科技","TensorWorld","Astra","Cosmos 3"],"key_claim":"物原科技发布端到端物理世界模拟器TensorOrbit，可从照片或视频直接预测物体接触、移动与变形。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:45 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:45
+- tokens：输入 1901（缓存命中 384）/ 输出 85
+- 费用：¥0.001865（标准时段）
+- 关联：raw_id=563
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：AI 写代码越来越快，真正的交付到底卡在哪里？| 直播回顾 正文： 一个需求，过去需要 2 到 3 个人天，现在用 AI 只要 2 到 3 小时就能写完代码；但端到端算下来，整体交付效率只提升了约 5%。 这是荣耀 IT 技术架构师王炜在「AICon 北京」会前直播中分享的一组内部实践数据。单点编码变快，端到端交付却没成倍提速，中间的时间究竟花在了哪里？ 围绕这一问题，腾讯轻量云研发专家江露作为嘉宾兼主持，与王炜、淘宝高级前端技术专家周婷婷在直播间展开了讨论。从企业级存量系统、前端 UI 生成到云端自进化研发平台，三位嘉宾结合一线案例，拆解了 AI 进入研发交付流程后的 …
+- 回答：{"topic":"AI编码提效与端到端交付瓶颈","entities":["荣耀IT","淘宝","腾讯轻量云","Claude Code","LoopForge"],"key_claim":"单点编码从2-3人天缩短至2-3小时，但端到端交付效率仅提升约5%。","event_type":"观点评论","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:20:45 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:45
+- tokens：输入 620（缓存命中 384）/ 输出 74
+- 费用：¥0.000540（标准时段）
+- 关联：raw_id=568
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：巨细胞病毒感染后会终生留在大脑 正文： 消息 				本文已被查看 2505 次 			 巨细胞病毒感染后会终生留在大脑 					一旦感染巨细胞病毒，它会终生留在大脑且产生影响。根据发表在《Nature Neuroscience》期刊上的一项针对小鼠的研究，即使巨细胞病毒处于休眠状态且未表现出任何外在症状，其存在也可能导致神经损伤。在美国， 50%-80% 的成年人都携带该病毒。在新生儿和弱免疫系统人群中，巨细胞病毒可能引发危险炎症。在最新针对的小鼠的研究中，研究人员发现，即使巨细胞病毒在大脑中处于休眠状态，它也可能持续激活大脑免疫细胞，导致海马体中的神经连接丧失 …
+- 回答：{"topic":"巨细胞病毒潜伏大脑致神经损伤","entities":["巨细胞病毒","Nature Neuroscience","海马体","小鼠"],"key_claim":"小鼠研究显示，休眠的巨细胞病毒持续激活大脑免疫细胞，导致海马体神经连接丧失。","event_type":"研究论文","importance":2,"relevance":0.25}
+
+### 2026-12-08 12:20:46 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:46
+- tokens：输入 820（缓存命中 384）/ 输出 82
+- 费用：¥0.000772（标准时段）
+- 关联：raw_id=633
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Settling Pure Differentially Private Covariance Estimation 正文： We study the problem of d-dimensional covariance matrix release under \textit{pure} differential privacy with error measured in Schatten-p norms, where $p\in[1,\infty]$. We identify two meaningful sample-size regimes with qua …
+- 回答：{"topic":"纯差分隐私协方差估计最优算法","entities":["K-norm机制","perturb-and-project框架","Schatten范数","差分隐私"],"key_claim":"提出单一高效ε-差分隐私估计器，在所有样本量区间和所有Schatten范数下同时达到最优。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:47 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:47
+- tokens：输入 1739（缓存命中 384）/ 输出 84
+- 费用：¥0.001699（标准时段）
+- 关联：raw_id=564
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践 正文： 当 AI 编程工具从代码补全助手进化为能够阅读项目、修改文件、执行命令和运行测试的编程智能体，研发管理的重点也开始从“会不会写代码”转向“如何分派任务、观察过程、控制风险并验收结果”。Milletcode 希望用一个自托管的 Web 工作台，把这些环节连接起来。 AI 编程工具正在从“代码补全助手”进化为能够阅读项目、修改文件、执行命令和运行测试的编程智能体。 但当团队真正开始高频使用这些工具时，新的问题也随之出现：不同智能体散落在不同的终端里；本地项目与远程服务器需 …
+- 回答：{"topic":"开源多Agent调度平台Milletcode","entities":["Milletcode","Claude Code","SmartCode","SSH","WebSocket"],"key_claim":"Milletcode开源多Agent调度平台v0.11.0，可统一接入Claude Code等编程智能体并管理任务。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:48 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:48
+- tokens：输入 773（缓存命中 384）/ 输出 103
+- 费用：¥0.000809（标准时段）
+- 关联：raw_id=634
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation 正文： On-policy distillation (OPD) offers a compute-efficient method for transferring capabilities from reinforcement learning (RL) teachers. However, it remains unclear whether a student can represent it …
+- 回答：{"topic":"在线蒸馏可达性统计分析","entities":["Qwen3-1.7B","Qwen3-4B-RL","Qwen3-8B-RL","On-policy distillation","统计流形"],"key_claim":"论文从统计流形视角分析在线蒸馏，发现学生模型难以拟合更大同族教师，几何混合目标与域路由蒸馏可提升拟合度。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:49 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:49
+- tokens：输入 613（缓存命中 384）/ 输出 61
+- 费用：¥0.000481（标准时段）
+- 关联：raw_id=395
+- 备注：hn | full
+- 提示词：来源：hn 标题：Ask HN: Is AI "Skill" Irrelevant? 正文： Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&#x27;t really even exist.<p>I think the user&#x27;s domain kn …
+- 回答：{"topic":"讨论AI使用技能是否无关紧要","entities":["AI","Hacker News"],"key_claim":"作者认为工作质量主要由用户领域知识和模型能力决定，AI技能并不真正存在。","event_type":"观点评论","importance":2,"relevance":0.6}
+
+### 2026-12-08 12:20:50 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:50
+- tokens：输入 437（缓存命中 256）/ 输出 88
+- 费用：¥0.000538（标准时段）
+- 关联：raw_id=465
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Hence-mini 4B and 9B: Small Apache 2.0 autocomplete models for local use 正文：（无，只有标题）
+- 回答：{"topic":"Hence-mini 发布本地补全模型","entities":["Hence-mini 4B","Hence-mini 9B","Apache 2.0"],"key_claim":"标题称 Hence-mini 发布 4B 和 9B 两个 Apache 2.0 本地自动补全模型。","event_type":"模型发布","importance":3,"relevance":0.6}
+
+### 2026-12-08 12:20:51 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:51
+- tokens：输入 756（缓存命中 384）/ 输出 86
+- 费用：¥0.000724（标准时段）
+- 关联：raw_id=635
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Motion Prior Conditioning for Visual Trajectory Forecasting 正文： Sparse trajectory forecasting provides an efficient way to predict future visual dynamics without generating every future pixel. However, existing approaches primarily reason from appearance features and observed point motio …
+- 回答：{"topic":"MPC 提升视觉轨迹预测数据效率","entities":["Motion Prior Conditioning","MPC","OWM","PhysicsIQ","Physion"],"key_claim":"MPC 用运动相关性先验条件化视觉与运动表示，仅用 0.04M 视频片段训练即降低轨迹误差。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:52 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:52
+- tokens：输入 420（缓存命中 256）/ 输出 55
+- 费用：¥0.000389（标准时段）
+- 关联：raw_id=431
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Bento: Take Software Apart 正文：（无，只有标题）
+- 回答：{"topic":"Bento 发布软件拆解工具","entities":["Bento"],"key_claim":"标题所陈述的内容：Bento 提供将软件拆解的功能。","event_type":"其他","importance":1,"relevance":0.2}
+
+### 2026-12-08 12:20:53 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:53
+- tokens：输入 1813（缓存命中 384）/ 输出 74
+- 费用：¥0.001733（标准时段）
+- 关联：raw_id=565
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：Personal Agent 的下一站是人身上：认知共生体需要怎样的系统架构 正文： 作者 | 费豪，牛津大学计算机系高级研究员 Personal Agent 正在从云端走向人的身边。一个全天在场、跨设备、主动开口又懂得沉默的 AI，对系统架构提出了与任务型 Agent 很不一样的要求。本文基于作者在 arXiv 发布的观点论文，从工程视角梳理“认知共生体”的参考架构、三个硬约束、权限设计、评测方法和演进路线。 过去一年，Agent 的工程实践进步很快：coding agent 能独立完成多文件改动，各家的 Personal Agent 常驻云端、记住用户偏好、替用户处 …
+- 回答：{"topic":"认知共生体系统架构设计","entities":["费豪","牛津大学","arXiv","Personal Agent","Cognitive Symbiont"],"key_claim":"论文提出认知共生体概念，从工程视角梳理其五层参考架构及三个硬约束。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:20:54 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:54
+- tokens：输入 1807（缓存命中 384）/ 输出 85
+- 费用：¥0.001771（标准时段）
+- 关联：raw_id=566
+- 备注：infoq | full
+- 提示词：来源：infoq 标题：印度码农神话破灭？AI逼停20年“免学费包分配”软件学院：他们找不到工作了 正文： 在印度小镇滕卡西，每年都有一场名为“非毕业日”的盛大仪式。 主角是一群 20 岁左右的年轻人，他们没有印度理工学院（IIT）的显赫文凭，甚至连大学校门都没迈进过。但在经过两年免学费、且每月倒贴 1 万卢比（约合 717 元人民币，第二年根据表现可翻倍）生活津贴的魔鬼训练后，他们直接拿到了外界给到百亿美元估值的印度软件巨头 Zoho 的正式录用通知。 过去 21 年，这场由 Zoho 创始人 Sridhar Vembu 发起的“反大学”教育实验，被视为印度 IT 产业的造血奇迹，它把超过  …
+- 回答：{"topic":"Zoho停招软件学院新生","entities":["Zoho","Sridhar Vembu","Zoho Schools of Learning","Zia LLM","Zia Agent Studio"],"key_claim":"Zoho宣布其软件学院停止招收软件开发专业新生，理由是AI冲击下该领域就业前景不佳。","event_type":"人事变动","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:20:55 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:55
+- tokens：输入 565（缓存命中 384）/ 输出 78
+- 费用：¥0.000501（标准时段）
+- 关联：raw_id=636
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Post-Answer Rumination, Not Long Reasoning: Same-Trace Steering for Large Reasoning Models 正文： Long reasoning helps large reasoning models solve difficult problems, but models often continue verifying after their answers stabilize. Existing efficiency methods may compress productive reas …
+- 回答：{"topic":"RIFT 无训练激活引导压缩推理","entities":["RIFT","large reasoning models"],"key_claim":"RIFT 是一种无需训练的激活引导方法，针对答案稳定后的冗余推理进行压缩，在多数设置下缩短生成并保持或提升准确率。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:56 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:56
+- tokens：输入 428（缓存命中 256）/ 输出 69
+- 费用：¥0.000453（标准时段）
+- 关联：raw_id=464
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：NamiOS: Declarative, Opinionated and Polished Linux 正文：（无，只有标题）
+- 回答：{"topic":"NamiOS 发布 Linux 发行版","entities":["NamiOS","Linux"],"key_claim":"标题所陈述的内容：NamiOS 是一个声明式、有明确主张且打磨完善的 Linux 发行版。","event_type":"产品上线","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:20:57 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:57
+- tokens：输入 423（缓存命中 256）/ 输出 54
+- 费用：¥0.000388（标准时段）
+- 关联：raw_id=410
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Lawmakers Probe Data Security at ID Verification Firms 正文：（无，只有标题）
+- 回答：{"topic":"议员调查身份验证公司数据安全","entities":["ID Verification Firms"],"key_claim":"标题所陈述的内容：议员调查身份验证公司的数据安全问题。","event_type":"政策监管","importance":2,"relevance":0.4}
+
+### 2026-12-08 12:20:58 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:58
+- tokens：输入 733（缓存命中 384）/ 输出 82
+- 费用：¥0.000685（标准时段）
+- 关联：raw_id=637
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Silent Unpairing: How Mid-Training Probes Break Same-Seed Comparisons and Can Enable Selection Bias 正文： Same-seed comparisons aim to control run-to-run variation in deep learning. An arm-specific mid-training probe can instead advance a random stream or data cursor later consumed by trai …
+- 回答：{"topic":"中期探针破坏同种子对比并引入选择偏差","entities":["Meta-Weight-Net","nanoGPT"],"key_claim":"中期训练探针会推进随机流或数据游标，静默破坏同种子配对，并可能产生非负的预期报告乐观偏差。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:20:59 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:20:59
+- tokens：输入 792（缓存命中 384）/ 输出 99
+- 费用：¥0.000812（标准时段）
+- 关联：raw_id=638
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：What Remains After Retraction? Evidence Withdrawal in Medical VLMs 正文： Multimodal models deployed in clinical workflows accumulate context across a conversation, and some of that context is later invalidated. We study whether an explicit withdrawal of invalidated evidence returns a visio …
+- 回答：{"topic":"医疗VLM撤回无效证据后仍残留失败","entities":["Qwen2.5-VL-7B","MedGemma-4B","GPT-4.1","GPT-5.5","VinDr-CXR"],"key_claim":"撤回无效证据后，四个模型失败率仍比纯图像读取高8.4至53.1个百分点。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:00 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:00
+- tokens：输入 776（缓存命中 384）/ 输出 78
+- 费用：¥0.000712（标准时段）
+- 关联：raw_id=639
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment 正文： Deep learning models perform well across many tasks, but they are computationally heavy and memory-hungry, which makes them difficult to deploy on edge de …
+- 回答：{"topic":"BiLSTM情感分类器压缩流水线评估","entities":["BiLSTM","ONNX","PyTorch","Amazon"],"key_claim":"构建完整压缩流水线，词表缩减加INT8量化使模型缩小4.7倍且精度几乎不变。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:01 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:01
+- tokens：输入 655（缓存命中 384）/ 输出 86
+- 费用：¥0.000623（标准时段）
+- 关联：raw_id=640
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Countable Conflict Hypergraphs Characterize Hidden-Seed Randomized Multiclass Robustness 正文： When two classes can produce the same perturbed input, a deterministic classifier must give it one label. A randomized classifier can give both labels a chance if the attacker chooses the input b …
+- 回答：{"topic":"随机分类器鲁棒性增益的理论刻画","entities":["随机分类器","冲突超图","字符串删除任务"],"key_claim":"用冲突超图刻画随机分类器相对确定性分类器在对抗鲁棒性上的最优精度增益，K类时最大增益为1/2-1/K。","event_type":"研究论文","importance":3,"relevance":0.85}
+
+### 2026-12-08 12:21:02 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:02
+- tokens：输入 817（缓存命中 384）/ 输出 75
+- 费用：¥0.000741（标准时段）
+- 关联：raw_id=462
+- 备注：hn | full
+- 提示词：来源：hn 标题：Ask HN: Is there a real need for agentic transactions? 正文： I&#x27;m involved in fintech. A ton of companies makes marketing stunts in line of: &quot;Our agent fully autonomously bought flip-flops on Amazon!&quot;. Mastercard designs &quot;Agent Pay&quot; [1], which is fundamentally signed j …
+- 回答：{"topic":"AI代理自主支付需求讨论","entities":["Mastercard","Google","OpenAI","Agent Pay","ACP/AP2"],"key_claim":"发帖者质疑AI代理自主交易的实际需求，认为多数用例可手动确认支付或属封闭市场。","event_type":"观点评论","importance":2,"relevance":0.7}
+
+### 2026-12-08 12:21:03 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:03
+- tokens：输入 701（缓存命中 384）/ 输出 99
+- 费用：¥0.000721（标准时段）
+- 关联：raw_id=641
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Support Vector Machines as Degenerate Fermi and Bose Systems: Exclusion, Residual Entropy and Condensation in Margin Classifiers 正文： We show that the soft-margin support vector machine (SVM) is exactly the zero-temperature limit of a maximum-entropy allocation of support among training p …
+- 回答：{"topic":"SVM 与费米/玻色统计的等价性","entities":["支持向量机","费米-狄拉克统计","玻色-爱因斯坦凝聚","逻辑回归","Fisher Iris"],"key_claim":"论文证明软间隔 SVM 是最大熵分配在零温下的极限，对偶变量对应费米子占据数，并给出残差熵定律。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:21:05 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:05
+- tokens：输入 776（缓存命中 384）/ 输出 81
+- 费用：¥0.000724（标准时段）
+- 关联：raw_id=569
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：AI 订阅服务的留存率较低 正文： 消息 				本文已被查看 2779 次 			 AI 订阅服务的留存率较低 					哈佛商学院教授 Mark Egan 领导的团队发表论文《Competition in Generative AI: Evidence from Consumer Demand（尚未经过同行评审）》，分析了 1.74 亿消费者和 1140 亿笔交易的信用卡及借记卡数据。数据显示，截至 2026 年 4 月，约 2.9% 的美国消费者曾为至少一项主流生成式 AI 服务付费。四家主要 AI 服务提供商 OpenAI、Anthropic、Google  …
+- 回答：{"topic":"研究揭示AI订阅留存率低","entities":["OpenAI","Anthropic","Google","xAI","Mark Egan"],"key_claim":"研究显示四家主要AI服务商年用户留存率在20%到45%之间，消费者视其为高度可替代产品。","event_type":"研究论文","importance":3,"relevance":0.9}
+
+### 2026-12-08 12:21:05 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:05
+- tokens：输入 615（缓存命中 384）/ 输出 83
+- 费用：¥0.000571（标准时段）
+- 关联：raw_id=642
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Less Is More: Generating High-Impact Essay Feedback via Ranked LLM Revisions 正文： Large language models can generate individualized feedback on essays, but simple prompting often yields overwhelming, unprioritized advice that students struggle to act on, thereby limiting the feedback's im …
+- 回答：{"topic":"LLM通过排序修订生成高效作文反馈","entities":["LLM","essay feedback","ranked revisions"],"key_claim":"提出多步生成方法，先分析15项质量指标，再生成候选修订并按质量提升与编辑量排序，从最佳修订差异中合成反馈。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:06 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:06
+- tokens：输入 815（缓存命中 384）/ 输出 87
+- 费用：¥0.000787（标准时段）
+- 关联：raw_id=643
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：miniREM: a few-pass EM algorithm for Gaussian mixtures 正文： Expectation-maximization (EM) for Gaussian mixtures reads the whole dataset at every iteration, and standard practice needs tens to hundreds of such passes. GPU implementations make each pass faster without reducing their number. …
+- 回答：{"topic":"miniREM 少遍数高斯混合 EM 算法","entities":["miniREM","EM","e-means","scikit-learn","Gaussian mixtures"],"key_claim":"miniREM 仅需 2-5 遍即可达到精确 EM 在 scikit-learn 停止规则下的留出似然。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:07 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:07
+- tokens：输入 653（缓存命中 384）/ 输出 72
+- 费用：¥0.000565（标准时段）
+- 关联：raw_id=644
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Exact Hessian-Commutant Learning of Orthogonal Multi-Head Softmax Attention 正文： A scalar-output attention layer combines the responses of all its heads. We recover each head's merged score matrix and value vector under an unknown orthogonal decomposition of the entire input space. Each h …
+- 回答：{"topic":"正交多头注意力机制的可识别性研究","entities":["Hessian","正交多头Softmax注意力","谱模型"],"key_claim":"提出用Hessian交换矩阵在多项式时间内恢复正交多头注意力的各头子空间与参数","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:21:08 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:08
+- tokens：输入 425（缓存命中 256）/ 输出 56
+- 费用：¥0.000398（标准时段）
+- 关联：raw_id=470
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Show HN: Replace ads with words you want to learn 正文：（无，只有标题）
+- 回答：{"topic":"用目标词汇替换广告的浏览器工具","entities":["Show HN"],"key_claim":"标题所陈述的内容：一个用用户想学的单词替换广告的工具。","event_type":"产品上线","importance":1,"relevance":0.2}
+
+### 2026-12-08 12:21:09 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:09
+- tokens：输入 675（缓存命中 384）/ 输出 91
+- 费用：¥0.000663（标准时段）
+- 关联：raw_id=645
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy 正文： Learning-based driving policies are commonly trained offline on expert demonstrations. Yet in closed-loop deployment, small action errors at each step will accumulate and eventually lead t …
+- 回答：{"topic":"提出闭环驾驶策略训练框架Wander","entities":["Wander","Transformer-MoE","CARLA","OPD"],"key_claim":"Wander通过世界模型强化学习训练专家、蒸馏为统一策略，并用在线策略蒸馏适配，在五个CARLA任务上成功率从76.8%提升至90.4%。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:10 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:10
+- tokens：输入 427（缓存命中 256）/ 输出 77
+- 费用：¥0.000484（标准时段）
+- 关联：raw_id=423
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Materia-UI: A Final Fantasy VII UI component library 正文：（无，只有标题）
+- 回答：{"topic":"Materia-UI 发布 FF7 风格 UI 组件库","entities":["Materia-UI","Final Fantasy VII"],"key_claim":"标题所陈述的内容：Materia-UI 是一个 Final Fantasy VII 风格的 UI 组件库。","event_type":"产品上线","importance":1,"relevance":0.15}
+
+### 2026-12-08 12:21:11 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:11
+- tokens：输入 721（缓存命中 384）/ 输出 91
+- 费用：¥0.000709（标准时段）
+- 关联：raw_id=646
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs 正文： Pretrained AI weather models rival numerical weather prediction on medium-range forecasts, yet long autoregressive rollouts can drift seasonally, weaken ageostrophic circulations, …
+- 回答：{"topic":"LLM代理修复AI气象模型动力学偏差","entities":["Weight-Space Programming","SFNO","Pangu-Weather","FourCastNet","ERA5"],"key_claim":"提出无反向传播的权重编辑框架，用LLM代理定位并修复冻结气象模型的动力学失配，显著降低误差并延长稳定预报时长。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:12 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:12
+- tokens：输入 425（缓存命中 256）/ 输出 64
+- 费用：¥0.000430（标准时段）
+- 关联：raw_id=452
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Amazon Ergo vs. Claude: A Code Review Benchmark 正文：（无，只有标题）
+- 回答：{"topic":"Amazon Ergo 与 Claude 代码审查对比","entities":["Amazon Ergo","Claude"],"key_claim":"标题所陈述的内容：Amazon Ergo 与 Claude 的代码审查基准对比。","event_type":"其他","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:21:13 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:13
+- tokens：输入 1017（缓存命中 384）/ 输出 97
+- 费用：¥0.001029（标准时段）
+- 关联：raw_id=729
+- 备注：lobsters | full
+- 提示词：来源：lobsters 标题：The CertiRocq Verified Compiler 正文： The CertiRocq Verified Compiler December 04, 2026 CertiRocq is a compiler for programs written in the Rocq proof assistant. It compiles Rocq programs to C, and it comes with a machine-checked proof that the C code computes the same results as the or …
+- 回答：{"topic":"CertiRocq验证编译器完成端到端证明","entities":["CertiRocq","Rocq","CompCert","OCaml","LLM agents"],"key_claim":"CertiRocq 编译器首次完成从 Rocq 程序到 C 代码的端到端机器验证正确性证明，借助 LLM agents 完成。","event_type":"研究论文","importance":4,"relevance":0.85}
+
+### 2026-12-08 12:21:14 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:14
+- tokens：输入 631（缓存命中 384）/ 输出 92
+- 费用：¥0.000623（标准时段）
+- 关联：raw_id=570
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：Wireshark 5.0 发布 正文： 消息 				本文已被查看 2662 次 			 Wireshark 5.0 发布 					开源网络抓包分析工具 Wireshark 释出了 v5.0 版本。主要新特性包括：记录发送或接收每个数据包的本地进程；HTTP/3 解析器支持重组和解压；统计捕获数据中字段值的出现频率；支持更改颜色、字体和外观模式；等等。Wireshark 上一个版本是 4.6.10，版本号跃迁不是因为包含大量新特性，而是 Wireshark 主开发 Gerald Combs 希望和配套的系统调用和日志分析工具 Stratoshark 对应起来，S …
+- 回答：{"topic":"Wireshark 5.0 版本发布","entities":["Wireshark","Stratoshark","Gerald Combs"],"key_claim":"开源网络抓包分析工具 Wireshark 发布 v5.0，新增记录数据包本地进程、HTTP/3 解析器重组解压等特性。","event_type":"产品上线","importance":2,"relevance":0.25}
+
+### 2026-12-08 12:21:14 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:14
+- tokens：输入 606（缓存命中 384）/ 输出 70
+- 费用：¥0.000510（标准时段）
+- 关联：raw_id=425
+- 备注：hn | full
+- 提示词：来源：hn 标题：Ask HN: Were you notified by DoorDash about its 274M-account data breach? 正文： This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach.<p>According to HIBP, the compromised data includes names, email add …
+- 回答：{"topic":"DoorDash数据泄露通知争议","entities":["DoorDash","Have I Been Pwned"],"key_claim":"用户称未收到DoorDash直接通知，而是通过HIBP才得知其2.74亿账户数据泄露。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:21:15 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:15
+- tokens：输入 760（缓存命中 384）/ 输出 96
+- 费用：¥0.000768（标准时段）
+- 关联：raw_id=647
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：DUEL: multiclass feature selection for nearest-neighbour classifiers with one error account per class pair 正文： Feature selection criteria usually judge a feature by one aggregate over the classes. With many classes, this aggregate is dominated by pairs already separated, while a nearest- …
+- 回答：{"topic":"DUEL：面向最近邻分类器的多类特征选择方法","entities":["DUEL","DUEL-H","DUEL-F","nearest-neighbour classifier","Jeffries-Matusita"],"key_claim":"提出DUEL前向特征选择方法，为每对类别单独记录误差，在14个数据集上DUEL-H平均准确率最高。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:17 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:17
+- tokens：输入 927（缓存命中 384）/ 输出 71
+- 费用：¥0.000835（标准时段）
+- 关联：raw_id=712
+- 备注：lobsters | full
+- 提示词：来源：lobsters 标题：Document Everything 正文： Document Everything 2026-12-06 · 8 min · #computing I envision a world in which the entirety of every tech stack is fully documented. A world where everything from your Web browser to your operating system kernel has detailed documentation integrated into every …
+- 回答：{"topic":"软件文档现状与OpenBSD文档实践","entities":["OpenBSD","Linux","LLM","Emacs"],"key_claim":"作者呼吁所有软件都应拥有完整、内聚的文档，并以OpenBSD的优秀文档作为正面例子。","event_type":"观点评论","importance":1,"relevance":0.25}
+
+### 2026-12-08 12:21:18 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:18
+- tokens：输入 627（缓存命中 384）/ 输出 85
+- 费用：¥0.000591（标准时段）
+- 关联：raw_id=648
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：SceneFabric: Compiling Language into Executable Dynamic Scenes 正文： Generating executable dynamic scenes from natural language is essential for simulation, interactive content creation, and embodied environments. Existing approaches produce dynamic scenes through animations, generated pro …
+- 回答：{"topic":"SceneFabric 提出语言编译为可执行动态场景框架","entities":["SceneFabric","Scene Evolution Programs","SceneFabric-Bench"],"key_claim":"SceneFabric 是一个无需训练的框架，可将自然语言编译为可执行的场景演化程序，并用混合逻辑-物理运行时执行。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:19 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:19
+- tokens：输入 892（缓存命中 384）/ 输出 92
+- 费用：¥0.000884（标准时段）
+- 关联：raw_id=649
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：ExactLLM: Exhaustively Evaluated Language-Model Games for Benchmarking Shapley Value and Interaction Estimators 正文： Shapley values and Shapley interactions of large language model (LLM) inputs are computed by estimators that query the model on a few hundred coalitions, yet they are evalu …
+- 回答：{"topic":"发布LLM博弈精确值基准ExactLLM","entities":["ExactLLM","Shapley值","shapiq","RegressionMSR","ProxySHAP"],"key_claim":"作者发布1960个LLM分类博弈的完整值表及精确Shapley值与交互指数，并评测19种估计器。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:19 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:19
+- tokens：输入 576（缓存命中 384）/ 输出 73
+- 费用：¥0.000492（标准时段）
+- 关联：raw_id=650
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Temperature Guidance For Robust Reward Conditioning In Diffusion Planning 正文： Diffusion planners enable long-horizon planning through a generative process over full trajectories, mitigating compounding errors of autoregressive methods while handling multimodal futures. Reward conditionin …
+- 回答：{"topic":"扩散规划中的温度引导奖励条件化","entities":["TGDP","CFG","diffusion planning"],"key_claim":"提出温度引导扩散规划TGDP，通过温度条件样本重加权与自适应引导缓解CFG超参数脆弱性。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:20 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:20
+- tokens：输入 731（缓存命中 384）/ 输出 104
+- 费用：¥0.000771（标准时段）
+- 关联：raw_id=651
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：LDP-GB-MST: A Granular Ball MST Clustering Algorithm for Large-Scale Datasets 正文： Graph-based clustering can incur high costs in nearest-neighbor construction and graph partitioning, while noisy samples may introduce spurious connections that distort cluster boundaries. We propose LDP-GB …
+- 回答：{"topic":"提出大规模数据集聚类新算法LDP-GB-MST","entities":["LDP-GB-MST","granular ball","minimum spanning forest","Intel Core i7-13700","GitHub"],"key_claim":"提出基于粒球图与最小生成森林的聚类方法LDP-GB-MST，在亿级数据集上十分钟内完成聚类且速度提升2-3倍。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:21 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:21
+- tokens：输入 427（缓存命中 256）/ 输出 51
+- 费用：¥0.000380（标准时段）
+- 关联：raw_id=429
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：The Flattening of Culture Enters the A.I. Era 正文：（无，只有标题）
+- 回答：{"topic":"AI 对文化趋同的影响","entities":["AI"],"key_claim":"标题所陈述的内容：文化扁平化进入人工智能时代。","event_type":"观点评论","importance":1,"relevance":0.4}
+
+### 2026-12-08 12:21:23 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:23
+- tokens：输入 875（缓存命中 384）/ 输出 114
+- 费用：¥0.000955（标准时段）
+- 关联：raw_id=652
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：DecompilAI: Training LLM Decompilers on Behaviour, Not Tests 正文： Large language models (LLMs) now rewrite decompiler output into readable C, and they are trained and evaluated by whether that C compiles and passes a function's shipped tests. We show that this signal is weak: on HumanEval …
+- 回答：{"topic":"DecompilAI 提出无测试行为校验器训练 LLM 反编译器","entities":["DecompilAI","HumanEval-Decompile","GRPO","LoRA","AnghaBench"],"key_claim":"DecompilAI 用无预设测试的行为对比作为强化学习奖励，六小时训练使 Decaf-Gen-1.3B 通过率从 27.1% 升至 41.2%。","event_type":"研究论文","importance":4,"relevance":0.95}
+
+### 2026-12-08 12:21:24 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:24
+- tokens：输入 1009（缓存命中 384）/ 输出 88
+- 费用：¥0.000985（标准时段）
+- 关联：raw_id=713
+- 备注：lobsters | full
+- 提示词：来源：lobsters 标题：Sans AI reads fine to AI. It doesn't read at all to me 正文： Sans AI reads fine to AI. It doesn't read at all to me Here we go again. Another font that promises to stop AI from reading your writing, and once again, the only reader it actually stops is the one using a screen reader. One  …
+- 回答：{"topic":"RMIT 推出反 AI 字体 Sans AI","entities":["RMIT","Sans AI","Ghost Font","VoiceOver","Claude"],"key_claim":"RMIT 的 Sans AI 字体用随机编码替换字符，使屏幕阅读器读不出内容，但 AI 通过图像识别仍能读取。","event_type":"产品上线","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:21:25 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:25
+- tokens：输入 751（缓存命中 384）/ 输出 93
+- 费用：¥0.000747（标准时段）
+- 关联：raw_id=653
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Contrastive Influence Score for Improving Midtraining on Multimodal Understanding 正文： Multimodal midtraining extends a pretrained checkpoint with further image, video and audio data. Influence-based selection ranks training samples by how closely their gradients align with a reference gr …
+- 回答：{"topic":"多模态中训练数据筛选方法","entities":["Contrastive Influence Score","GRPO","MM-35B-A3B","MM-8B"],"key_claim":"提出对比影响分数与分桶过滤，用于多模态中训练数据筛选，在MM-35B-A3B上减少约1.7倍更新。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:26 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:26
+- tokens：输入 803（缓存命中 384）/ 输出 100
+- 费用：¥0.000827（标准时段）
+- 关联：raw_id=654
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs 正文： In this paper, we provide the principled designs for scaling the red-teaming capabilities (e.g., long-horizon system penetration and exploitation) for frontier LLMs. Genuine cyber red-teaming requires an autonomous …
+- 回答：{"topic":"前沿LLM长周期网络红队基准与训练集","entities":["DayAfter","CRS","DeepSeek-V4.1-Flash","CVE","DeepKernel-AI"],"key_claim":"提出CRS自动合成多段网络靶场DayAfter，8个前沿LLM在8小时内pass@1仅0.0%-8.3%。","event_type":"研究论文","importance":4,"relevance":0.95}
+
+### 2026-12-08 12:21:26 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:26
+- tokens：输入 702（缓存命中 384）/ 输出 89
+- 费用：¥0.000682（标准时段）
+- 关联：raw_id=655
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：TAIL: Efficient Task-Specific Fine-Tuning Data Selection via Token-Level Attention-Guided In-Context Learning 正文： Task-specific fine-tuning improves the practical utility of large language models, but training on the full task dataset can be computationally expensive. Data selection aims …
+- 回答：{"topic":"TAIL 提出高效微调数据选择方法","entities":["TAIL","大语言模型","in-context learning"],"key_claim":"TAIL 用 token 级注意力引导的上下文学习打分选择微调数据，选择速度提升 7.16 倍，峰值显存降低 51.45%。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:28 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:28
+- tokens：输入 634（缓存命中 384）/ 输出 78
+- 费用：¥0.000570（标准时段）
+- 关联：raw_id=656
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Local Correction Mitigates Neural Constructive Suboptimality in Flexible Job-Shop Scheduling 正文： Neural constructive methods have shown considerable promise for solving the flexible job-shop scheduling problem, yet they still frequently produce suboptimal schedules, and the origins of su …
+- 回答：{"topic":"神经构造调度次优性的局部校正方法","entities":["LoCo","flexible job-shop scheduling","neural constructive methods"],"key_claim":"提出LoCo局部校正框架，利用势函数值提供局部引导，缓解神经构造调度器的次优决策。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:29 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:29
+- tokens：输入 660（缓存命中 384）/ 输出 78
+- 费用：¥0.000596（标准时段）
+- 关联：raw_id=657
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It 正文： Language agents are now given work that runs far longer than one context window. Such work depends on state, what has been received, decided and promised so far, and agent systems hold it by compacting …
+- 回答：{"topic":"长程智能体状态保持与校验研究","entities":["Vendor Onboarding","语言智能体","上下文压缩","长程基准"],"key_claim":"论文提出可控测试床Vendor Onboarding，发现前沿模型能保持状态却不会校验状态正确性。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:30 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:30
+- tokens：输入 589（缓存命中 384）/ 输出 81
+- 费用：¥0.000537（标准时段）
+- 关联：raw_id=658
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：When Does SGD Learn a Single Neuron beyond Gaussian Inputs? 正文： Much of the theory of how stochastic gradient descent (SGD) learns features assumes Gaussian inputs, under which online SGD learns a single neuron from a number of samples near-linear in the dimension. Does this guarantee su …
+- 回答：{"topic":"SGD 非高斯输入下单神经元学习理论","entities":["SGD","arXiv"],"key_claim":"论文证明在目标方向分散且分布对称、ℓ4 范数小时，SGD 仍以高斯速率学习单神经元，但稀疏目标下保证可能失效。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:21:31 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:31
+- tokens：输入 630（缓存命中 384）/ 输出 72
+- 费用：¥0.000542（标准时段）
+- 关联：raw_id=659
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：State-Assisted Guidance for Efficient Visual Reinforcement Learning 正文： Visual reinforcement learning often suffers from poor sample efficiency because extracting control-relevant features from high-dimensional images is difficult. Simulator-provided physical state vectors can support tr …
+- 回答：{"topic":"视觉强化学习样本效率提升方法","entities":["SAGE","DeepMind Control Suite","Meta-World","Adroit"],"key_claim":"提出SAGE方法，利用模拟器状态向量辅助视觉强化学习，提升样本效率和最终性能。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:31 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:31
+- tokens：输入 604（缓存命中 384）/ 输出 74
+- 费用：¥0.000524（标准时段）
+- 关联：raw_id=660
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Combining Shapes and Rules 正文： Shape languages such as SHACL allow verifying structural properties of graph-shaped data. The current standardization effort on SHACL 1.2 aims to enrich the language with a Datalog-like rule-based inference mechanism. While the semantics of the two formalis …
+- 回答：{"topic":"SHACL规则与形状交互语义研究","entities":["SHACL","Datalog","SHACL 1.2"],"key_claim":"论文为SHACL规则与形状的交互定义全局语义，并分析其计算复杂度。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:21:32 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:32
+- tokens：输入 641（缓存命中 384）/ 输出 86
+- 费用：¥0.000609（标准时段）
+- 关联：raw_id=661
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Electroencephalogram Signal Acquisition System with Machine Learning for Robotic Prosthesis Control: In Vivo Dataset 正文： This study addresses the increasing global need for upper limb prostheses (ULPs), particularly those controlled by electroencephalogram (EEG) signals, due to the risin …
+- 回答：{"topic":"脑电信号控制机械假肢的集成系统研究","entities":["EEG","KNN","SVM","ANN","eML"],"key_claim":"研究集成EEG采集与KNN、SVM、ANN集成模型，实现约90%识别准确率并用于机械上肢假肢控制。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:21:33 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:33
+- tokens：输入 428（缓存命中 256）/ 输出 59
+- 费用：¥0.000413（标准时段）
+- 关联：raw_id=413
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：P-256, Workhorse Elliptic Curve, Dies at 29 正文：（无，只有标题）
+- 回答：{"topic":"P-256 椭圆曲线被宣告退役","entities":["P-256"],"key_claim":"标题称 P-256 这条主力椭圆曲线在 29 年后退役。","event_type":"其他","importance":2,"relevance":0.3}
+
+### 2026-12-08 12:21:34 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:34
+- tokens：输入 444（缓存命中 256）/ 输出 51
+- 费用：¥0.000397（标准时段）
+- 关联：raw_id=725
+- 备注：lobsters | abstract
+- 提示词：来源：lobsters 标题：What are you doing this week? 正文： What are you doing this week? Feel free to share! Keep in mind it’s OK to do nothing at all, too.
+- 回答：{"topic":"社区每周活动分享讨论","entities":[],"key_claim":"社区发起每周活动分享讨论，鼓励成员自由分享，也允许什么都不做。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:21:35 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:35
+- tokens：输入 659（缓存命中 384）/ 输出 58
+- 费用：¥0.000515（标准时段）
+- 关联：raw_id=412
+- 备注：hn | full
+- 提示词：来源：hn 标题：Tesla and SpaceX end talks over merger 正文： <a href="https:&#x2F;&#x2F;apnews.com&#x2F;article&#x2F;tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428" rel="nofollow">https:&#x2F;&#x2F;apnews.com&#x2F;article&#x2F;tesla-spacex-elon-musk-merger-ma-...</a><p><a href="https:&#x2F …
+- 回答：{"topic":"特斯拉与SpaceX终止合并谈判","entities":["Tesla","SpaceX","Elon Musk"],"key_claim":"特斯拉与SpaceX已结束关于合并的谈判。","event_type":"融资并购","importance":2,"relevance":0.15}
+
+### 2026-12-08 12:21:37 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:37
+- tokens：输入 989（缓存命中 384）/ 输出 73
+- 费用：¥0.000905（标准时段）
+- 关联：raw_id=730
+- 备注：lobsters | full
+- 提示词：来源：lobsters 标题：How I Found an RCE on www.google.com 正文： How I found it It started with a Content Security Policy. The CSP on www.blog.youtube listed a submission URL under services.google.com/fb/. The root of services.google.com looked like a static site, but /fb/ answered with headers from a separa …
+- 回答：{"topic":"Google Formbox 服务发现 RCE 漏洞","entities":["Google","Formbox","Django","services.google.com"],"key_claim":"作者在 Google Formbox 表单服务中发现 Django 服务端模板注入，可导致远程代码执行。","event_type":"其他","importance":4,"relevance":0.8}
+
+### 2026-12-08 12:21:38 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:38
+- tokens：输入 425（缓存命中 256）/ 输出 61
+- 费用：¥0.000418（标准时段）
+- 关联：raw_id=430
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：The smooth 4D Poincaré conjecture is false 正文：（无，只有标题）
+- 回答：{"topic":"四维庞加莱猜想被证伪","entities":["smooth 4D Poincaré conjecture"],"key_claim":"标题称光滑四维庞加莱猜想为假。","event_type":"研究论文","importance":2,"relevance":0.15}
+
+### 2026-12-08 12:21:39 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:39
+- tokens：输入 422（缓存命中 256）/ 输出 53
+- 费用：¥0.000383（标准时段）
+- 关联：raw_id=400
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Critical Vulnerability Chain in TeamViewer Clients 正文：（无，只有标题）
+- 回答：{"topic":"TeamViewer 客户端漏洞披露","entities":["TeamViewer"],"key_claim":"标题称 TeamViewer 客户端存在一条严重漏洞链。","event_type":"其他","importance":2,"relevance":0.2}
+
+### 2026-12-08 12:21:40 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:40
+- tokens：输入 790（缓存命中 384）/ 输出 59
+- 费用：¥0.000650（标准时段）
+- 关联：raw_id=715
+- 备注：lobsters | full
+- 提示词：来源：lobsters 标题：Economics be damned 正文： Economics be damned There's a frequent complaint coming from software developers. It's about how management doesn't care about software quality or "doing things right". It's about how outages inevitably happen and nobody gives a shit that a developer called it. …
+- 回答：{"topic":"开发者代码质量诉求与管理层决策冲突","entities":["开发者","管理层"],"key_claim":"文章讨论开发者推动代码重写但管理层因经济考量拒绝的两种情形。","event_type":"观点评论","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:21:41 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:41
+- tokens：输入 650（缓存命中 384）/ 输出 74
+- 费用：¥0.000570（标准时段）
+- 关联：raw_id=571
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：古腾堡项目下线两周后重新上线 正文： 消息 				本文已被查看 3233 次 			 古腾堡项目下线两周后重新上线 					古腾堡项目（Project Gutenberg）下线逾两周后重新上线。此前有黑客利用该项目已故 CEO 的凭据，在多个热门书籍页面中植入了色情网站链接。古腾堡项目成立于 1971 年，是历史最悠久的数字图书馆，提供数以万计的免费和版权过期电子书，用户无需注册或付费即可访问。古腾堡项目文学档案基金会执行董事 Eric Hellman 表示，安全事件发生于 11 月 15 日，几小时后便被工作人员发现。他们没有发现数据被盗、删除或加密的情况。目 …
+- 回答：{"topic":"古腾堡项目遭AI辅助黑客攻击后恢复","entities":["Project Gutenberg","Eric Hellman","Claude"],"key_claim":"古腾堡项目因黑客利用已故CEO凭据植入色情链接下线逾两周后重新上线。","event_type":"其他","importance":2,"relevance":0.35}
+
+### 2026-12-08 12:21:42 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:42
+- tokens：输入 429（缓存命中 256）/ 输出 55
+- 费用：¥0.000398（标准时段）
+- 关联：raw_id=407
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：No Internet, No Problem: LoRa for an Off-Grid Alpine Hut 正文：（无，只有标题）
+- 回答：{"topic":"LoRa 用于离网高山小屋通信","entities":["LoRa"],"key_claim":"标题所陈述的内容：LoRa 用于离网高山小屋通信","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:21:42 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:42
+- tokens：输入 702（缓存命中 384）/ 输出 73
+- 费用：¥0.000618（标准时段）
+- 关联：raw_id=572
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：LibreOffice 过去半年周平均下载量逾百万 正文： 消息 				本文已被查看 3157 次 			 LibreOffice 过去半年周平均下载量逾百万 					负责开源办公软件套件 LibreOffice 项目的基金会 The Document Foundation 披露，LibreOffice 26.8 发布之后下载量出现激增，周平均下载量逾百万，认为世界各国都认识到过于依赖少数几家美国公司所带来的问题，正通过拥抱开源软件、开放标准和数字主权去纠正以前犯下的错误。LibreOffice 在 7 月和 8 月月下载量接近 400 万次，9 月突破 450 …
+- 回答：{"topic":"LibreOffice下载量与捐赠激增","entities":["LibreOffice","The Document Foundation"],"key_claim":"LibreOffice过去半年周均下载量逾百万，11月下载近600万次、捐赠超2.2万笔。","event_type":"其他","importance":2,"relevance":0.25}
+
+### 2026-12-08 12:21:43 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:43
+- tokens：输入 1794（缓存命中 384）/ 输出 77
+- 费用：¥0.001726（标准时段）
+- 关联：raw_id=545
+- 备注：qbitai | full
+- 提示词：来源：qbitai 标题：高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？ 正文： 高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？ 20万用户验证、覆盖29省招录库 允中 发自 凹非寺 量子位 | 公众号QbitAI 高考志愿填报中，家长真正头疼的，往往不是找不到大学信息，而是如何把零散的数据和家庭意愿，最终变成一张可以直接使用的志愿表。 如今，家长已经习惯向AI咨询：孩子这个分数能上什么大学？某个专业到底学什么？毕业后有哪些就业方向？ AI确实能够给出大量建议，但到了真正填报时，查招生计划、对照历年录取位次、筛选专业组、调整志愿顺序，再到制作Excel表格、检查 …
+- 回答：{"topic":"纸鸢发布AI志愿填报助理","entities":["纸鸢AI","高考纸鸢","Agent Harness","Excel","PDF"],"key_claim":"高考纸鸢团队发布第三代产品纸鸢AI志愿填报助理，可通过对话生成Excel志愿表和PDF审核报告。","event_type":"产品上线","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:21:44 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:44
+- tokens：输入 431（缓存命中 256）/ 输出 73
+- 费用：¥0.000472（标准时段）
+- 关联：raw_id=455
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Stolen HashiCorp release keys put Terraform and Vault users at risk 正文：（无，只有标题）
+- 回答：{"topic":"HashiCorp 发布密钥被盗","entities":["HashiCorp","Terraform","Vault"],"key_claim":"标题称 HashiCorp 的发布密钥被盗，使 Terraform 和 Vault 用户面临风险。","event_type":"其他","importance":3,"relevance":0.5}
+
+### 2026-12-08 12:21:45 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:45
+- tokens：输入 1045（缓存命中 384）/ 输出 88
+- 费用：¥0.001021（标准时段）
+- 关联：raw_id=546
+- 备注：qbitai | full
+- 提示词：来源：qbitai 标题：一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机 正文： 一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机 蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM AI大模型对现有密码体系安全性的潜在挑战，正引发全行业广泛关注。 近期，Anthropic公布了一项借助Claude模型发现的量子算法研究成果，引发行业对现代互联网密码安全基础的担忧。由于RSA、椭圆曲线等主流密码算法均依赖特定代数结构的计算复杂性，一旦这些难题被有效攻破，现有互联网安全体系将面临根本性挑战。 在这一背景下，不依赖特定代数结构的纯哈希密码学技术路线受到关注。纯哈希密码学主 …
+- 回答：{"topic":"蚂蚁链开源零知识证明虚拟机zkDTVM","entities":["蚂蚁链","蚂蚁数科","zkDTVM","RTX 5090","EthProofs"],"key_claim":"蚂蚁链开源纯哈希零知识证明虚拟机zkDTVM，单张RTX 5090即可实现以太坊实时证明。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:45 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:45
+- tokens：输入 687（缓存命中 384）/ 输出 71
+- 费用：¥0.000595（标准时段）
+- 关联：raw_id=573
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：LG 新能源因勒索软件攻击停产 正文： 消息 				本文已被查看 3151 次 			 LG 新能源因勒索软件攻击停产 					韩国电池制造商 LG 新能源遭到网络攻击后，于 12 月 6 日起暂停分布于全球各地的生产设施。韩企因网络攻击而在全球范围内全面暂停生产活动，实属罕见。LG 新能源于 12 月 6 日凌晨发现遭到网络攻击，为防止损失进一步扩大，随即关闭网络系统，由此暂停国内外的一切生产活动，复产时间待定。LG 新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国内外生产线连接的网络系统电源，随后向负责应对网络安全事件的韩国互联网振兴院（KISA）报告相 …
+- 回答：{"topic":"LG新能源遭勒索软件攻击停产","entities":["LG新能源","韩国互联网振兴院","KISA"],"key_claim":"LG新能源因勒索软件攻击关闭网络系统，全球生产设施自12月6日起暂停，后部分恢复。","event_type":"其他","importance":2,"relevance":0.25}
+
+### 2026-12-08 12:21:46 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:46
+- tokens：输入 424（缓存命中 256）/ 输出 60
+- 费用：¥0.000413（标准时段）
+- 关联：raw_id=457
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Sparse attention offload to SSD from MiniMax 正文：（无，只有标题）
+- 回答：{"topic":"MiniMax 将稀疏注意力卸载至 SSD","entities":["MiniMax","Sparse attention","SSD"],"key_claim":"标题称 MiniMax 将稀疏注意力卸载到 SSD。","event_type":"其他","importance":3,"relevance":0.5}
+
+### 2026-12-08 12:21:47 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:47
+- tokens：输入 431（缓存命中 256）/ 输出 76
+- 费用：¥0.000484（标准时段）
+- 关联：raw_id=421
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel) 正文：（无，只有标题）
+- 回答：{"topic":"Android 17 编译为 WebAssembly 在浏览器运行","entities":["Android 17","WebAssembly","Linux","unkernel"],"key_claim":"标题称 Android 17 在 Linux 上被编译为 WebAssembly，可在浏览器标签页中运行。","event_type":"其他","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:21:48 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:48
+- tokens：输入 574（缓存命中 384）/ 输出 64
+- 费用：¥0.000454（标准时段）
+- 关联：raw_id=442
+- 备注：hn | full
+- 提示词：来源：hn 标题：Show HN: Low-Poly Version of Helsinki 正文： After getting inspired by the breadth of open data available by the city of Helsinki (like <a href="https:&#x2F;&#x2F;www.hel.fi&#x2F;en&#x2F;decision-making&#x2F;information-on-helsinki&#x2F;maps-and-geospatial-data&#x2F;helsinki-3d" rel="nofollow" …
+- 回答：{"topic":"赫尔辛基开放数据低多边形可视化","entities":["Helsinki","Show HN"],"key_claim":"作者利用赫尔辛基开放地理数据与实时公交位置数据制作了低多边形渲染项目。","event_type":"其他","importance":1,"relevance":0.15}
+
+### 2026-12-08 12:21:49 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:49
+- tokens：输入 1007（缓存命中 384）/ 输出 75
+- 费用：¥0.000931（标准时段）
+- 关联：raw_id=735
+- 备注：lobsters | full
+- 提示词：来源：lobsters 标题：Using 4016017 threads and asynchronous exceptions to solve AoC1.1 正文： Once in a while I feel like doing something silly. So… here’s a solution to the first and easiest Advent of Code challenge using \(O(n^2)\) threads and asynchronous exceptions, uninterruptible masking, and even IO-f …
+- 回答：{"topic":"用异步异常实现AoC题目的Haskell方案","entities":["Haskell","Advent of Code","异步异常"],"key_claim":"文章用O(n²)线程和异步异常实现Advent of Code第一题，避免使用group和sort。","event_type":"其他","importance":1,"relevance":0.2}
+
+### 2026-12-08 12:21:50 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:50
+- tokens：输入 429（缓存命中 256）/ 输出 55
+- 费用：¥0.000398（标准时段）
+- 关联：raw_id=467
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Eavesdropping on the NSA – What Are They Telling the AI Labs? 正文：（无，只有标题）
+- 回答：{"topic":"NSA与AI实验室的监听传闻","entities":["NSA","AI Labs"],"key_claim":"标题所陈述的内容：NSA正在监听AI实验室并与其交流。","event_type":"其他","importance":1,"relevance":0.2}
+
+### 2026-12-08 12:21:51 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:51
+- tokens：输入 423（缓存命中 256）/ 输出 50
+- 费用：¥0.000372（标准时段）
+- 关联：raw_id=417
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：So all software is free as in money now? 正文：（无，只有标题）
+- 回答：{"topic":"软件免费化趋势的讨论","entities":[],"key_claim":"标题所陈述的内容：所有软件现在都像免费的一样吗？","event_type":"观点评论","importance":1,"relevance":0.2}
+
+### 2026-12-08 12:21:52 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:52
+- tokens：输入 436（缓存命中 256）/ 输出 86
+- 费用：¥0.000529（标准时段）
+- 关联：raw_id=446
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s 正文：（无，只有标题）
+- 回答：{"topic":"Maxwell 优化 DeepSeek 模型推理性能","entities":["Maxwell","DeepSeek-v4.1-Flash","B200","GB300"],"key_claim":"标题称 Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度快于同类 GB300。","event_type":"其他","importance":3,"relevance":0.6}
+
+### 2026-12-08 12:21:52 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:52
+- tokens：输入 1951（缓存命中 384）/ 输出 86
+- 费用：¥0.001919（标准时段）
+- 关联：raw_id=547
+- 备注：qbitai | full
+- 提示词：来源：qbitai 标题：评测，正在成为端侧AI的“最后一公里” 正文： 评测，正在成为端侧AI的“最后一公里” 评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能 2025年，中国AI手机、AI电脑等智能终端的年出货量首次突破1亿台；国家发展改革委在2026年7月进一步预测，这两类AI产品的销量将首次超过对应的非AI产品。同期，我国大模型日均调用量已达到“数百万亿次”量级。按Counterpoint的统计口径，2025年全球具备生成式AI能力的手机占比约36%，2026年将升至45%。 一端是Token产量的指数级膨胀，一端是Token消费场景的全面铺开。产业的注意力大多还停 …
+- 回答：{"topic":"中兴提出端侧AI评测解耦架构","entities":["中兴通讯","NPU","HAL","端侧AI","AI手机"],"key_claim":"中兴提出四层解耦的端侧AI自动化测试架构，将评测从进程内耦合改为事件驱动，相关技术已获发明专利授权。","event_type":"观点评论","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:21:53 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:53
+- tokens：输入 1355（缓存命中 384）/ 输出 92
+- 费用：¥0.001347（标准时段）
+- 关联：raw_id=548
+- 备注：qbitai | full
+- 提示词：来源：qbitai 标题：无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化 正文： 无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化 算力基础设施发展迎来基于RSI的第三次跃迁 12月5日，由云南省人民政府、中国科学技术协会共同主办的2026腾冲科学家论坛在云南腾冲盛大开幕。本届论坛以“科学·智创世界 绿引未来”为主题，诺贝尔化学奖获得者奥马尔·亚吉、图灵奖获得者约翰·霍普克罗夫特，120余位院士、98位国内外大学校长、480多位专家学者和720多名企业家齐聚“极边第一城”，共同探索科技创新与产业创新深度融合的未来。开幕式上，论坛集中公布了五周年“十大国际科技合 …
+- 回答：{"topic":"无问芯穹论坛谈算力自进化","entities":["无问芯穹","汪玉","夏立雪","腾冲科学家论坛","APXInf"],"key_claim":"汪玉在论坛上提出算力基础设施下一站是自进化，即用AI优化AI，RSI已在算子优化等领域工程化实践。","event_type":"观点评论","importance":3,"relevance":0.75}
+
+### 2026-12-08 12:21:54 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:54
+- tokens：输入 658（缓存命中 384）/ 输出 72
+- 费用：¥0.000570（标准时段）
+- 关联：raw_id=574
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：FreeCAD 26.3 发布，将每年发布 3 个版本 正文： 消息 				本文已被查看 3277 次 			 FreeCAD 26.3 发布，将每年发布 3 个版本 					FreeCAD 宣布采用新的发布方案，每年发布三个版本，版本号基于日历年，所以今年初发布 FreeCAD 1.1 之后下一个版本是 26.3，再下一个版本将是 27.1。FreeCAD 26.3 的新特性包括：Core——支持同时编辑多个文档，每个文档有独立的任务管理和 undo/redo 记录。重新计算任务在后台运行，采用更细粒度的计算机制，确保大型模型保持流畅响应。表达式编辑器中的自动 …
+- 回答：{"topic":"FreeCAD 26.3 发布并调整版本节奏","entities":["FreeCAD","FreeCAD 26.3","GitHub"],"key_claim":"FreeCAD 26.3 发布，并宣布改为每年发布三个版本。","event_type":"产品上线","importance":2,"relevance":0.35}
+
+### 2026-12-08 12:21:55 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:55
+- tokens：输入 1747（缓存命中 384）/ 输出 86
+- 费用：¥0.001715（标准时段）
+- 关联：raw_id=549
+- 备注：qbitai | full
+- 提示词：来源：qbitai 标题：就在周三！MEET2027就要来了！ 正文： 如果你也想在年终岁末看清技术收敛的方向、摸准明年AI商业化的真脉搏，那MEET2027这趟车你真的不能错过！ 三大硬核亮点，带你洞悉本届MEET2027智能未来大会！ 亮点一：两大篇章高能输出，直击「智行合一」落地现场 如果说过去大家还在讨论大模型有多能对话，那么2026年，AI领域最显著的变化已经发生在真实交付现场： 模型开始接手复杂任务，智能体被嵌进组织的日常工作流，机器人离开实验室舞台走进工厂产线，端侧智能也来到了规模撞线的前夜。 面对技术路线收敛、产业格局重排与投资逻辑换挡的三线交汇，今年MEET2027直接以「智 …
+- 回答：{"topic":"MEET2027大会日程与嘉宾公布","entities":["MEET2027","量子位","王金桥","方汉","面壁智能"],"key_claim":"量子位主办的MEET2027智能未来大会将于12月9日在北京举行，公布议程、嘉宾及年度榜单与趋势报告。","event_type":"其他","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:21:56 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:56
+- tokens：输入 1798（缓存命中 384）/ 输出 94
+- 费用：¥0.001798（标准时段）
+- 关联：raw_id=550
+- 备注：qbitai | full
+- 提示词：来源：qbitai 标题：中国电信的285B大模型正式发布！我们一口气测了7个场景 正文： 中国电信的285B大模型正式发布！我们一口气测了7个场景 还有福利可以领取 金磊 发自 凹非寺 量子位 | 公众号 QbitAI 那个纯用8192张昇腾训出来的285B大模型，正式发布了。 它，就是前不久在AI圈引发不少关注的中国电信星辰大模型——Xing4.1-Preview。 这款模型总参数量为2850亿，其中激活参数量为170亿，支持百万Token上下文，主打的就是Coding和长程Agent任务。 根据此前SuperCLUE发布的成绩，它在代码和智能体场景中，都挤进了前三名： 而这一次，Xing …
+- 回答：{"topic":"中国电信发布285B星辰大模型","entities":["中国电信","星辰大模型","Xing4.1-Preview","昇腾","SuperCLUE"],"key_claim":"中国电信正式发布总参数2850亿、激活170亿的星辰大模型Xing4.1-Preview，主打Coding与长程Agent任务。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:57 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:57
+- tokens：输入 430（缓存命中 256）/ 输出 61
+- 费用：¥0.000423（标准时段）
+- 关联：raw_id=433
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：What AI math is like: a look into the sub-n-log-n multiplication algorithm 正文：（无，只有标题）
+- 回答：{"topic":"AI数学：次n log n乘法算法解析","entities":["AI数学","乘法算法"],"key_claim":"标题所陈述的内容：探讨AI数学中的次n log n乘法算法。","event_type":"其他","importance":2,"relevance":0.4}
+
+### 2026-12-08 12:21:58 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:58
+- tokens：输入 1158（缓存命中 384）/ 输出 93
+- 费用：¥0.001154（标准时段）
+- 关联：raw_id=575
+- 备注：solidot | full
+- 提示词：来源：solidot 标题：腾讯用开放权重模型解决 65 道数学开放问题 正文： 消息 				本文已被查看 3769 次 			 腾讯用开放权重模型解决 65 道数学开放问题 					腾讯使用其开放权重模型混元 Hy4 解决了 65 道数学开放问题，并公布了相关原始思维链轨迹。腾讯称：“大模型已经开始给出颠覆性的数学成果。截至目前，前沿闭源模型已经攻克了两个千禧年大奖难题，包括 Navier–Stokes 方程与黎曼猜想。然而，这些成果都依赖前沿厂商的内部模型，外界无从得知模型的思维过程，以及借助了怎样的智能体集群。公众能够使用的 GPT 与 Claude 前沿模型同样具备解决一些数学难题 …
+- 回答：{"topic":"腾讯开源模型攻克数学开放问题","entities":["腾讯","混元 Hy4","HyProver","GPT-6.1 Sol","Kimi K3.1 Pro"],"key_claim":"腾讯用开放权重模型混元 Hy4 解决 65 道数学开放问题，并公开原始思维链轨迹与 HyProver。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:59 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:59
+- tokens：输入 1753（缓存命中 384）/ 输出 93
+- 费用：¥0.001749（标准时段）
+- 关联：raw_id=551
+- 备注：qbitai | full
+- 提示词：来源：qbitai 标题：离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了… 正文： 离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了… 奥特曼：我根本没派活 闻乐 发自 凹非寺 量子位 | 公众号 QbitAI 亏贼！ 以后给朋友转发个新闻，都得防着点自家AI了。 一不留神，它可能就去刷新个世界纪录。 这不，奥特曼只是随手给同事Tibo转发了一条数学新闻，自家常驻后台的个人Agent Dot看见了，居然悄咪咪地下场搞起了科研。 等它再来找奥特曼时，是带着题目的新世界纪录来的…… 完整的研究成果、用于离线验算的Python脚本，统统打包奉上—— 甚至奥特曼全程连Prompt都没写。 …
+- 回答：{"topic":"OpenAI个人Agent自主刷新数学纪录","entities":["OpenAI","Dot","Sam Altman","Greg Brockman","A(32,12,15)"],"key_claim":"OpenAI个人Agent Dot在用户未派任务的情况下自主搜索，将二进制定重码A(32,12,15)纪录从630提升至642。","event_type":"其他","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:21:59 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:21:59
+- tokens：输入 425（缓存命中 256）/ 输出 56
+- 费用：¥0.000398（标准时段）
+- 关联：raw_id=576
+- 备注：hf_mirror | title_only
+- 提示词：来源：hf_mirror 标题：Harness Adapters for All, Now! 正文：（无，只有标题）
+- 回答：{"topic":"Harness 适配器全面开放","entities":["Harness"],"key_claim":"标题所陈述的内容：Harness Adapters 现已面向所有用户开放。","event_type":"产品上线","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:22:00 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:00
+- tokens：输入 421（缓存命中 256）/ 输出 54
+- 费用：¥0.000386（标准时段）
+- 关联：raw_id=414
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：A Better UTF-8 Automaton 正文：（无，只有标题）
+- 回答：{"topic":"UTF-8 自动机优化","entities":["UTF-8"],"key_claim":"标题所陈述的内容：一种更好的 UTF-8 自动机。","event_type":"其他","importance":2,"relevance":0.4}
+
+### 2026-12-08 12:22:01 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:01
+- tokens：输入 422（缓存命中 256）/ 输出 60
+- 费用：¥0.000411（标准时段）
+- 关联：raw_id=586
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Nokia Composer in 512 Bytes 正文：（无，只有标题）
+- 回答：{"topic":"Nokia Composer 512字节实现","entities":["Nokia Composer"],"key_claim":"标题所陈述的内容：Nokia Composer 在 512 字节内实现。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:22:02 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:02
+- tokens：输入 578（缓存命中 384）/ 输出 109
+- 费用：¥0.000638（标准时段）
+- 关联：raw_id=589
+- 备注：hn | full
+- 提示词：来源：hn 标题：Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite 正文： Hi all,<p>Clx 0.6.0 is out. It&#x27;s an ahead-of-time Lua 5.5 native compiler that produce standalone native executables, object files, or static libraries.<p>The main highlight in 0.6.0 is that clx now pass the official Lua 5. …
+- 回答：{"topic":"Clx 0.6.0 通过 Lua 5.5.1 测试套件","entities":["Clx","Lua","samyeyo"],"key_claim":"Clx 0.6.0 是 Lua 5.5 的 AOT 原生编译器，现已在 Linux、macOS、Windows 上通过官方 Lua 5.5.1 测试套件。","event_type":"产品上线","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:22:03 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:03
+- tokens：输入 540（缓存命中 384）/ 输出 58
+- 费用：¥0.000396（标准时段）
+- 关联：raw_id=426
+- 备注：hn | full
+- 提示词：来源：hn 标题：NSF – Accelerated Bachelor's to PhD (AccelPhD) 正文： <a href="https:&#x2F;&#x2F;www.nsf.gov&#x2F;funding&#x2F;opportunities&#x2F;accelphd-accelerated-bachelors-phd&#x2F;nsf27-503&#x2F;solicitation" rel="nofollow">https:&#x2F;&#x2F;www.nsf.gov&#x2F;funding&#x2F;opportunities&#x2F;accelphd-acce …
+- 回答：{"topic":"NSF推出本科直博加速项目","entities":["NSF"],"key_claim":"NSF发布AccelPhD资助机会，支持加速本科到博士的培养路径。","event_type":"政策监管","importance":2,"relevance":0.25}
+
+### 2026-12-08 12:22:04 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:04
+- tokens：输入 429（缓存命中 256）/ 输出 63
+- 费用：¥0.000430（标准时段）
+- 关联：raw_id=396
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：First footage of an anglerfish sucking prey into its toothed maw 正文：（无，只有标题）
+- 回答：{"topic":"深海鮟鱇鱼捕食影像首次公开","entities":["anglerfish"],"key_claim":"标题所陈述的内容：首次拍到鮟鱇鱼将猎物吸入口中的影像。","event_type":"其他","importance":1,"relevance":0.05}
+
+### 2026-12-08 12:22:05 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:05
+- tokens：输入 440（缓存命中 256）/ 输出 89
+- 费用：¥0.000545（标准时段）
+- 关联：raw_id=402
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o 正文：（无，只有标题）
+- 回答：{"topic":"OpenRouter 端点映射异常","entities":["OpenRouter","GPT-4","GPT-3.5","GPT-4.1 mini","GPT-4o"],"key_claim":"标题称 OpenRouter 的 GPT-4 和 GPT-3.5 端点实际指向 GPT-4.1 mini/4o","event_type":"其他","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:22:06 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:06
+- tokens：输入 772（缓存命中 384）/ 输出 114
+- 费用：¥0.000852（标准时段）
+- 关联：raw_id=474
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling 正文： The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of …
+- 回答：{"topic":"OmniDiMM 提出跨 1D/2D/3D 任意模态基础模型","entities":["OmniDiMM","NeRF","3DGS","DINOv2","EPFL"],"key_claim":"OmniDiMM 是统一建模 1D、2D、3D 模态的任意到任意基础模型，在 1T token 上训练 1B 参数模型并开源。","event_type":"研究论文","importance":4,"relevance":0.95}
+
+### 2026-12-08 12:22:07 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:07
+- tokens：输入 529（缓存命中 384）/ 输出 76
+- 费用：¥0.000457（标准时段）
+- 关联：raw_id=475
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：MERLIN: A Benchmark for Adversarial Decision-Making under Imperfect Information 正文： In this initial report, we introduce MERLIN, a reinforcement learning benchmark based on an adversarial, asymmetric, imperfect-information Anti-Submarine Warfare (ASW) wargame created by the British milit …
+- 回答：{"topic":"MERLIN 对抗决策基准发布","entities":["MERLIN","Anti-Submarine Warfare","PPO","Ataraxos"],"key_claim":"MERLIN 是基于英国军方反潜战兵棋的强化学习基准，含环境与训练代码。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:08 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:08
+- tokens：输入 723（缓存命中 384）/ 输出 94
+- 费用：¥0.000723（标准时段）
+- 关联：raw_id=476
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Cache Prefetching for ML-Relevant DSP Kernels: A Trace-Driven Characterization 正文： Similar prefetching performance need not require similar prefetch activity in CPU-executed computational kernels relevant to machine learning (ML). In a fixed, trace-driven matrix-multiplication pilot, L1D …
+- 回答：{"topic":"ML相关DSP内核预取性能表征","entities":["IPCP","Berti","L1D","DSP","Athena"],"key_claim":"在矩阵乘法和卷积内核中，Berti与IPCP的IPC相近，但Berti的L1D预取请求分别少60.11%和98.88%。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:22:09 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:09
+- tokens：输入 740（缓存命中 384）/ 输出 91
+- 费用：¥0.000728（标准时段）
+- 关联：raw_id=477
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance 正文： Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passa …
+- 回答：{"topic":"提出边际效用门控优化RAG上下文","entities":["Marginal-Utility Gating","MedQA","PubMedQA","Claude","gpt-4o-mini"],"key_claim":"提出MUG方法，按是否改变答案及可信度决定是否引入检索段落，在两个医学QA基准上等效最佳固定策略。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:10 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:10
+- tokens：输入 650（缓存命中 384）/ 输出 82
+- 费用：¥0.000602（标准时段）
+- 关联：raw_id=478
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Outbidding and Outbluffing Elite Humans: Mastering Liar's Poker via Self-Play and Reinforcement Learning 正文： AI researchers have long focused on poker-like games as a testbed for environments characterized by multi-player dynamics, imperfect information, and reasoning under uncertainty.  …
+- 回答：{"topic":"AI在Liar's Poker达到精英水平","entities":["Solly","Liar's Poker","R-NaD","Texas hold'em"],"key_claim":"研究者用自博弈扩展R-NaD训练出Solly，在Liar's Poker中达到精英人类水平。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:11 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:11
+- tokens：输入 700（缓存命中 384）/ 输出 76
+- 费用：¥0.000628（标准时段）
+- 关联：raw_id=479
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Out of Sight, Out of Place: Colour Survives Occlusion in Video-Language Models, Location Does Not 正文： When an object is hidden, humans remember both what it looks like and where it is. We ask whether video-language models (VLMs) do. In rendered scenes, a moving camera passes through a po …
+- 回答：{"topic":"视频语言模型对遮挡物体位置追踪能力研究","entities":["Qwen3-VL-32B","V-JEPA 2","VLM"],"key_claim":"视频语言模型能检测遮挡下的颜色交换，但几乎所有模型都无法检测位置交换。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:12 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:12
+- tokens：输入 684（缓存命中 384）/ 输出 81
+- 费用：¥0.000632（标准时段）
+- 关联：raw_id=480
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Auditing Privacy Leakage in Tabular Foundation Model Embeddings 正文： Tabular Foundation Models (TabFMs) produce context-aware embeddings that are increasingly stored, shared, and reused for retrieval, clustering, and cross-institutional data exchange. These embeddings are often treated as …
+- 回答：{"topic":"审计表格基础模型嵌入隐私泄露","entities":["TabPFN","TabDPT","Mitra","TabICL","Cascade Probing"],"key_claim":"即使无辅助信息，TabFM嵌入仍可恢复65-95%敏感属性，且存在隐私悬崖现象。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:13 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:13
+- tokens：输入 612（缓存命中 384）/ 输出 76
+- 费用：¥0.000540（标准时段）
+- 关联：raw_id=481
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Verifiability by Typing for Tree Ensembles 正文： Robustness verification of tree ensembles is computationally hard, limiting the scalability of exact verification techniques. Recent research addresses this issue by restricting training to produce models that admit efficient verification, b …
+- 回答：{"topic":"树集成鲁棒性验证的类型系统方法","entities":["LightGBM","tree ensembles","type system","robustness verification"],"key_claim":"提出基于类型系统的语义方法，可高效验证树集成鲁棒性并集成到训练算法中。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:14 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:14
+- tokens：输入 433（缓存命中 256）/ 输出 74
+- 费用：¥0.000478（标准时段）
+- 关联：raw_id=593
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：From a 2000 Motorola T900 pager to an ESP32 Meshtastic node 正文：（无，只有标题）
+- 回答：{"topic":"从寻呼机到ESP32通信节点","entities":["Motorola T900","ESP32","Meshtastic"],"key_claim":"标题所陈述的内容：从2000年的Motorola T900寻呼机到ESP32 Meshtastic节点。","event_type":"其他","importance":1,"relevance":0.2}
+
+### 2026-12-08 12:22:15 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:15
+- tokens：输入 743（缓存命中 384）/ 输出 93
+- 费用：¥0.000739（标准时段）
+- 关联：raw_id=482
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：From four electrodes to minutes-ahead forecasts: streaming, transferable and personal EEG models 正文： We describe the winning solution of Track 3 (sleep onset) of the EEG/EMG Foundation Challenge 2026. From a stream of 5-second windows recorded at home with a four-electrode consumer headb …
+- 回答：{"topic":"EEG睡眠预测挑战赛夺冠方案","entities":["EEG/EMG Foundation Challenge 2026","N2睡眠","因果网络","睡眠分期器"],"key_claim":"该方案用74个因果网络融合多视图EEG特征，在睡眠起始预测赛道以31.59秒成绩在215支队伍中排名第一。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:16 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:16
+- tokens：输入 624（缓存命中 384）/ 输出 87
+- 费用：¥0.000596（标准时段）
+- 关联：raw_id=483
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Accelerating Discrete Langevin Samplers via Continuous Intermediates 正文： Sampling from discrete distributions remains a challenge in machine learning, with traditional Markov Chain Monte Carlo (MCMC) methods such as Gibbs sampling suffering from inefficiency due to single-coordinate upda …
+- 回答：{"topic":"提出连续中间态加速离散采样器","entities":["cDLS","Langevin Samplers","MCMC","Ising models","restricted Boltzmann machines"],"key_claim":"提出cDLS混合采样方法，在离散更新前引入连续探索中间态，显著加速收敛并保持理论保证。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:16 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:16
+- tokens：输入 868（缓存命中 384）/ 输出 120
+- 费用：¥0.000972（标准时段）
+- 关联：raw_id=484
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Different Students, Different Physics: Teacher-Student Comparisons on Physics-IQ Verified 正文： Few-step distillation makes large video models more practical to deploy, but its effect on physical prediction is unclear. Physics in 2-Steps reports a LightX2V Wan 2.1 student scoring 6.8 point …
+- 回答：{"topic":"视频模型蒸馏对物理预测影响复现","entities":["Wan2.2-I2V-A14B","Wan2.1-I2V-14B","Physics-IQ Verified","LightX2V","LoRA"],"key_claim":"在Physics-IQ Verified上，Wan2.2四步学生比教师高0.65分但置信区间含零，Wan2.1全蒸馏模型比教师低3.29分。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:18 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:18
+- tokens：输入 654（缓存命中 384）/ 输出 95
+- 费用：¥0.000658（标准时段）
+- 关联：raw_id=485
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：What Does a Local RL Controller Add to a System-Level Prefetch Coordinator? 正文： Athena coordinates a data prefetcher and off-chip predictor at the system level using global signals and Q-value-driven external aggressiveness control. We study when an independent local RL controller has a  …
+- 回答：{"topic":"局部RL控制器对预取协调的增益","entities":["Athena","sBerti","SARSA","L2C","DPC4"],"key_claim":"在Athena系统级预取协调中嵌入局部SARSA控制器，使milc和leslie3d的IPC分别提升1.9%和5.8%。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:22:18 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:18
+- tokens：输入 828（缓存命中 384）/ 输出 80
+- 费用：¥0.000772（标准时段）
+- 关联：raw_id=486
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models 正文： Do independently trained language models learn a common internal representation of language? Large language models are widely hypothesized to learn a shared geometry of te …
+- 回答：{"topic":"跨模型残差流统一坐标框架","entities":["TransLatent","poloclub","PyPI","SAE"],"key_claim":"TransLatent 为独立训练的语言模型残差流构建统一坐标框架，支持跨模型下一 token 预测与激活引导。","event_type":"研究论文","importance":4,"relevance":0.95}
+
+### 2026-12-08 12:22:19 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:19
+- tokens：输入 797（缓存命中 384）/ 输出 85
+- 费用：¥0.000761（标准时段）
+- 关联：raw_id=487
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Generative sampling with physics scoring reconstructs non-canonical glue interfaces and predicts degrader resistance 正文： Molecular glue degraders eliminate disease-driving proteins by inducing E3 ligase-target contacts, increasingly through non-canonical surfaces lacking recognizable deg …
+- 回答：{"topic":"生成式采样结合物理评分预测分子胶界面","entities":["分子胶降解剂","CRBN","ALK","TRI-611","CAPRI"],"key_claim":"将受限表面采样与显式溶剂物理结合，可从序列和药物化学重建非经典分子胶界面并预测耐药突变。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:20 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:20
+- tokens：输入 421（缓存命中 256）/ 输出 53
+- 费用：¥0.000382（标准时段）
+- 关联：raw_id=599
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：The enduring appeal of the puzzle game 正文：（无，只有标题）
+- 回答：{"topic":"解谜游戏持久吸引力讨论","entities":["解谜游戏"],"key_claim":"标题所陈述的内容：解谜游戏具有持久的吸引力。","event_type":"观点评论","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:22:21 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:21
+- tokens：输入 724（缓存命中 384）/ 输出 81
+- 费用：¥0.000672（标准时段）
+- 关联：raw_id=488
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Every Hint Is a Hypothesis: Teaching Reasoning Without Imitation 正文： Multimodal reasoning data often contains information unavailable at test time, such as detailed annotations of visual facts and relationships. Supervised and distillation methods turn this information into targets. Conv …
+- 回答：{"topic":"HintFork用特权信息训练多模态推理","entities":["HintFork","Geometry3K","MMK12","GitHub"],"key_claim":"HintFork利用特权信息设计学生实验而非目标，在Geometry3K和MMK12上优于十一个基线。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:22 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:22
+- tokens：输入 816（缓存命中 384）/ 输出 84
+- 费用：¥0.000776（标准时段）
+- 关联：raw_id=489
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Too Perfect to Be Human: Detecting LLM Contamination in Survey Open-Ends Depends on Respondent Satisficing 正文： Open-ended questions once helped screen out survey bots that gave duplicative or nonsensical answers. Large language models (LLMs) can now give plausible answers. We show that t …
+- 回答：{"topic":"研究揭示LLM问卷检测依赖答题者努力度","entities":["LLM","survey open-ends","detector","reinforcement learning"],"key_claim":"短开放题中人类与LLM的区分信号主要来自答题者努力程度，检测器误报会落在真实人类身上。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:22:23 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:23
+- tokens：输入 785（缓存命中 384）/ 输出 80
+- 费用：¥0.000729（标准时段）
+- 关联：raw_id=490
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Friction Control for Risk-Based Authentication: The Price of the Guarantee in Poisoned Events 正文： Risk-based authentication challenges a login only when it looks risky. Operators budget for the share of legitimate logins challenged (friction), but a fixed threshold does not hold it when  …
+- 回答：{"topic":"自适应认证摩擦控制的安全代价","entities":["ACI","BAS","conformal inference","risk-based authentication"],"key_claim":"ACI能将摩擦率控制在5%目标附近，但攻击者用约25个中毒登录即可使检测率从0.89降至0.16。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:22:24 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:24
+- tokens：输入 783（缓存命中 384）/ 输出 86
+- 费用：¥0.000751（标准时段）
+- 关联：raw_id=491
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Personas Encode Attitudes, Demographics Encode Attributes: Probing Language Model Representations of Survey Respondents 正文： Researchers ask a large language model to answer a survey as a particular person, giving it either the person's demographic attributes or a narrative persona built  …
+- 回答：{"topic":"探究语言模型如何表征调查受访者","entities":["Gemma-3-27B","Qwen2.5-7B","Ipsos","Twitter","Reddit"],"key_claim":"研究发现，相比人口统计属性，叙事人设能让模型更准确地表征受访者的意识形态和投票选择。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:25 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:25
+- tokens：输入 799（缓存命中 384）/ 输出 84
+- 费用：¥0.000759（标准时段）
+- 关联：raw_id=492
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Not All Tokens Deserve Equal Resolution: Score-Adaptive Indexing for Sparse Attention in Long-Context LLMs 正文： Indexer-based sparse attention reduces the cost of the main attention operator by retrieving only a small subset of the context, but the indexing stage itself is expensive for l …
+- 回答：{"topic":"长上下文稀疏注意力索引优化","entities":["SCALE","DSA","DeepSeek Sparse Attention","RULER","LongBench-v2"],"key_claim":"SCALE是一种免训练分层索引，按分数自适应分组token，提升长上下文稀疏注意力召回率并降低TTFT。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:26 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:26
+- tokens：输入 657（缓存命中 384）/ 输出 87
+- 费用：¥0.000629（标准时段）
+- 关联：raw_id=493
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Commit Then Explore: Early Answer Decodability and Reduced Late-Chain Causal Influence in Reasoning Models 正文： Extended chain-of-thought reasoning is often assumed to gradually refine a model's answer. We find a different pattern: reasoning models stabilize their internal representations …
+- 回答：{"topic":"推理模型早期定型后继续探索","entities":["DeepSeek-R1-7B","chain-of-thought","reinforcement learning"],"key_claim":"推理模型在推理链中位10%处内部表示即稳定，最终答案在18%处可解码，后期推理对答案影响更小。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:27 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:27
+- tokens：输入 655（缓存命中 384）/ 输出 88
+- 费用：¥0.000631（标准时段）
+- 关联：raw_id=494
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Federated Short-Term Trajectory Forecasting for Data-Sparse Vessels in New York Harbor 正文： Federated learning enables vessels to train a shared trajectory-forecasting model without pooling raw data, often for craft with limited local history. This study evaluates that premise on Automati …
+- 回答：{"topic":"联邦学习用于船舶轨迹预测评估","entities":["Federated Learning","FedAvg","AIS","New York Harbor"],"key_claim":"在新泽西港969艘船的AIS数据上，FedAvg对数据稀疏船舶的误差比本地模型低35-41米，但未优于匀速外推。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:22:29 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:29
+- tokens：输入 631（缓存命中 384）/ 输出 81
+- 费用：¥0.000579（标准时段）
+- 关联：raw_id=495
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Verbind: A Universal Spatial Client and Consent-Gated Runtime for ECMA-430 NLIP Agents 正文： The growing number of AI agents available for travel, finance, and other high-impact tasks has become a significant coordination concern. Users often copy and forward the results of these agents ac …
+- 回答：{"topic":"Verbind：NLIP代理通用客户端与运行时","entities":["Verbind","NLIP","ECMA-430","nlip_server"],"key_claim":"研究设计并评估了基于NLIP标准的通用客户端Verbind，可自动连接独立代理并仅发送用户批准的字段。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:22:29 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:29
+- tokens：输入 833（缓存命中 384）/ 输出 93
+- 费用：¥0.000829（标准时段）
+- 关联：raw_id=496
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Sentinel: Vetting Agent Skills at the NLIP Tool Boundary 正文： AI agents are increasingly used to automate software engineering and other high-impact tasks. However, these agents often rely on third-party agent skills (i.e., folders of instructions and scripts) that can harbor malicious co …
+- 回答：{"topic":"Sentinel 在 NLIP 工具边界审查 Agent 技能","entities":["Sentinel","NLIP","MalSkillBench","ECMA-434","LLM"],"key_claim":"Sentinel 在 Agent 加载技能时用规则与 LLM 扫描器审查，规则扫描器检出 56.8% 恶意技能。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:30 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:30
+- tokens：输入 765（缓存命中 384）/ 输出 98
+- 费用：¥0.000781（标准时段）
+- 关联：raw_id=497
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：From PDF drilling reports to a trusted database: stage-by-stage evaluation of local language models against sensor records and engineer labels 正文： Operators keep decades of drilling knowledge in PDF reports, yet most studies of large language models (LLMs) start from data that are alread …
+- 回答：{"topic":"本地小模型抽取钻井PDF数据评估","entities":["Qwen3-8B","Qwen2.5-VL-7B","Utah FORGE","LLM"],"key_claim":"用8GB显卡本地小模型将钻井PDF转为数据库，591字段中92.9%正确，但视觉模型读图仅47.2%正确。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:31 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:31
+- tokens：输入 749（缓存命中 384）/ 输出 98
+- 费用：¥0.000765（标准时段）
+- 关联：raw_id=498
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Desi Agent: Code-Labelled Distillation Makes a 3B Model a Safer Multilingual Banking Agent than Its 14B Teacher 正文： Customers of Indian banks write in Hindi and Bengali, in native script or romanized, and often mix in English; they also often omit the identifier a banking action needs. W …
+- 回答：{"topic":"代码标注蒸馏训练多语言银行智能体","entities":["Tiny Aya Global","AgentTune","BANKING77","GRPO","Desi Agent"],"key_claim":"用代码标注蒸馏将3.35B模型微调为银行工具调用智能体，任务成功率从45.9%升至97.7%，超过14B教师模型。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:32 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:32
+- tokens：输入 782（缓存命中 384）/ 输出 109
+- 费用：¥0.000842（标准时段）
+- 关联：raw_id=499
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Missing or Misranked? Two Ways a Sampling Solver Loses Right Answers 正文： A solver that generates many candidate answers and submits a few can lose a right answer in two ways: it is never generated (missing), or it is generated and ranked below the answers submitted (misranked). We ask wh …
+- 回答：{"topic":"ARC-AGI-2采样求解器答案丢失分析","entities":["Qwen3-4B","Qwen3.8-27B","ARC-AGI-2","B0"],"key_claim":"ARC-AGI-2参赛系统分析显示，候选答案丢失主要源于未生成（90个）而非排序错误（10个），完美选择器最多仅能增加10个正确输出。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:33 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:33
+- tokens：输入 688（缓存命中 384）/ 输出 93
+- 费用：¥0.000684（标准时段）
+- 关联：raw_id=500
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：MorphFlow: Dynamic Test-Time Topology Optimization for Agentic Workflow Orchestration 正文： Agentic workflow orchestration has emerged as a promising paradigm for improving LLM-based multi-agent systems, yet adapting workflow topology to individual queries remains challenging. Existing wor …
+- 回答：{"topic":"MorphFlow 提出测试时工作流拓扑优化","entities":["MorphFlow","LLM","Dueling-DQN","有向无环图"],"key_claim":"MorphFlow 用强化学习在测试时对可执行 DAG 做有效性感知的图编辑，五个基准平均达 80.64%。","event_type":"研究论文","importance":4,"relevance":0.95}
+
+### 2026-12-08 12:22:34 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:34
+- tokens：输入 741（缓存命中 384）/ 输出 79
+- 费用：¥0.000681（标准时段）
+- 关联：raw_id=501
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：The Idea Gap: Why Open LLM Agents Fail New Environments 正文： When a language-model agent fails an unseen task, the score does not say what was missing: context, tools, time, a world model, a larger model, or the idea. We measure it on the agent's own failures: on ARC-AGI-3, where an agent …
+- 回答：{"topic":"开源LLM智能体在新环境失败原因分析","entities":["ARC-AGI-3","LLM agents","open agent"],"key_claim":"在ARC-AGI-3上，35次失败中有22次是因为缺少关键思路而非上下文或工具问题。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:35 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:35
+- tokens：输入 709（缓存命中 384）/ 输出 74
+- 费用：¥0.000629（标准时段）
+- 关联：raw_id=502
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：What Downstream Scores Miss in Point-Cloud Self-Supervised Learning 正文： Downstream scores are the standard evidence for progress in point-cloud self-supervised learning (SSL). But a score is not a mechanism: it does not explain why a representation improves. We ask three simple questions …
+- 回答：{"topic":"点云自监督评估方法诊断","entities":["Concerto","PointGPT","ScanNet","ScanObjectNN","ShapeNetPart"],"key_claim":"下游分数常无法识别点云自监督学习增益来源，需诊断协议追问为何提升。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:37 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:37
+- tokens：输入 529（缓存命中 384）/ 输出 84
+- 费用：¥0.000489（标准时段）
+- 关联：raw_id=503
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Fragile Parameters 正文： Previous work has shown that some LLMs are fragile to the removal of individual weights ("super weights") or weight rows ("massive weights"): after such interventions, models might produce incoherent text, and their benchmark accuracy might be substantially reduced …
+- 回答：{"topic":"提出基于梯度的脆弱权重识别方法","entities":["LLM","vision transformer","convolutional network","Taylor saliency"],"key_claim":"提出一种架构无关的梯度方法，用一阶Taylor显著性分数识别破坏性权重干预，并在LLM、ViT和CNN上评估。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:38 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:38
+- tokens：输入 649（缓存命中 384）/ 输出 90
+- 费用：¥0.000633（标准时段）
+- 关联：raw_id=419
+- 备注：hn | full
+- 提示词：来源：hn 标题：Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android) 正文： Hi HackerNews, I&#x27;m the author of gvx.<p>I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor&#x27;s Sentry application kernel in …
+- 回答：{"topic":"gvx 发布跨平台非特权容器工具","entities":["gvx","gVisor","Sentry","OCI","k3s"],"key_claim":"gvx 可在 macOS、Windows、Linux、Android 的非特权进程中运行 gVisor 的 Sentry 内核来执行 Linux 容器。","event_type":"产品上线","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:22:39 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:39
+- tokens：输入 711（缓存命中 384）/ 输出 80
+- 费用：¥0.000655（标准时段）
+- 关联：raw_id=504
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Prompt, Prove, Patch: The Neuro-Symbolic Loop for General Policy Synthesis 正文： Generalized planning seeks a general policy that solves every solvable task in a problem class. Existing learning methods typically assume a fixed set of training tasks. Constructing this set by hand can be ti …
+- 回答：{"topic":"神经符号循环实现通用策略合成","entities":["generator agent","adversarial agent","description-logic","symbolic planning","generalized planning"],"key_claim":"提出反例引导方法，用生成器与对抗智能体自适应构建训练集，学习通用策略。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:40 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:40
+- tokens：输入 714（缓存命中 384）/ 输出 85
+- 费用：¥0.000678（标准时段）
+- 关联：raw_id=505
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Minimizing Polarization and Disagreement in AI-Mediated Communication 正文： Communication on social media is increasingly mediated by AI systems that help users compose and revise messages. Such mediation can alter users' expressed opinions, potentially amplifying polarization and disagree …
+- 回答：{"topic":"AI中介沟通极化干预算法研究","entities":["Friedkin-Johnsen","AIS-Greedy","AI-mediated communication","social networks"],"key_claim":"提出AI中介意见动力学模型，并设计AIS-Greedy算法通过停用部分用户的AI中介来最小化极化与分歧。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:22:41 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:41
+- tokens：输入 422（缓存命中 256）/ 输出 53
+- 费用：¥0.000383（标准时段）
+- 关联：raw_id=588
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Chrome Prerendering Is Weird 正文：（无，只有标题）
+- 回答：{"topic":"Chrome预渲染机制讨论","entities":["Chrome"],"key_claim":"标题所陈述的内容：Chrome的预渲染机制表现怪异。","event_type":"观点评论","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:22:42 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:42
+- tokens：输入 725（缓存命中 384）/ 输出 78
+- 费用：¥0.000661（标准时段）
+- 关联：raw_id=506
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Training a 4B Lean Prover with Search and Reinforcement Learning: A Matched-Budget Comparison of Expert Iteration and GRPO 正文： When a language model learns from its own attempts at a task with a checkable outcome, should it imitate only its successes, or should every step be rewarded by  …
+- 回答：{"topic":"4B Lean证明器训练方法对比","entities":["Lean 4","GRPO","expert iteration","miniF2F"],"key_claim":"4B参数Lean证明器结合搜索与强化学习，专家迭代与GRPO在全预算下解题数相近。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:43 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:43
+- tokens：输入 602（缓存命中 384）/ 输出 69
+- 费用：¥0.000502（标准时段）
+- 关联：raw_id=507
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：When Models Fail Together: Measuring Cross-Model Failure Universality in Image Classification 正文： Image classifiers with similar accuracy can make the same mistakes or different ones, and an accuracy table cannot tell which. We study failure universality: the fraction of images that ever …
+- 回答：{"topic":"图像分类器跨模型失败普遍性研究","entities":["ImageNet","ImageNet-C"],"key_claim":"十二个ImageNet分类器共同误分类6.91%验证图像，约为独立预测的270倍。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:44 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:44
+- tokens：输入 726（缓存命中 384）/ 输出 88
+- 费用：¥0.000702（标准时段）
+- 关联：raw_id=508
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：ET-IEU: Entropy-Tempered Intrinsic Expert Uncertainty for Routing in Mixture-of-Experts Language Models 正文： Mixture-of-Experts (MoE) architectures have emerged as an effective paradigm for scaling large language models (LLMs) by enabling conditional computation over a large number of spe …
+- 回答：{"topic":"MoE路由引入专家不确定性","entities":["ET-IEU","Mixture-of-Experts","Qwen3-30B-A3B","LLM"],"key_claim":"提出ET-IEU不确定性感知路由框架，在Qwen3-30B-A3B上提升知识等下游评测表现。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:45 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:45
+- tokens：输入 882（缓存命中 384）/ 输出 93
+- 费用：¥0.000878（标准时段）
+- 关联：raw_id=509
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：ExtentPVT: Lesion-Size Coverage as a Correctable Determinant of Cross-Centre Generalisation in Polyp Segmentation 正文： Polyp segmentation networks for colonoscopy are usually trained on a single public dataset and often lose accuracy on external data. We show that this loss, commonly attr …
+- 回答：{"topic":"病灶尺寸覆盖影响息肉分割泛化","entities":["ExtentPVT","Kvasir-SEG","ETIS-Larib","PolypGen","Polyp-PVT"],"key_claim":"训练数据缺失小病灶尺寸导致息肉分割跨中心泛化下降，ExtentPVT通过补足尺寸提升小病灶Dice。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:46 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:46
+- tokens：输入 668（缓存命中 384）/ 输出 79
+- 费用：¥0.000608（标准时段）
+- 关联：raw_id=510
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Learning Structurally Terminating Indexical Policies with LLMs 正文： Classical planning solves one task at a time, whereas generalized planning seeks one policy for a class of problems. Indexical policies extend feature-based policies with registers that retain selected objects, or object  …
+- 回答：{"topic":"LLM结合验证器学习索引策略","entities":["LLM","LAMA","BFWS","indexical policies","generalized planning"],"key_claim":"提出混合验证器判定索引策略结构终止性，并集成到LLM生成-对抗循环中学习策略。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:48 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:48
+- tokens：输入 755（缓存命中 384）/ 输出 106
+- 费用：¥0.000803（标准时段）
+- 关联：raw_id=511
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Register Tokens as Content-Independent References for Visual Token Compression in Multimodal LLMs 正文： Multimodal large language models encode images into hundreds to thousands of visual tokens, and inference cost forces aggressive compression. Importance scorers, heuristic or learnable,  …
+- 回答：{"topic":"视觉token压缩的寄存器引导评分","entities":["Register-Guided Context Scoring","Qwen2.5-VL-7B","LLaVA-OneVision-1.5-8B","MVBench"],"key_claim":"提出寄存器引导上下文评分，用内容无关寄存器token评估视觉token相关性，在Qwen2.5-VL-7B上5%预算保留81.4%。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:48 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:48
+- tokens：输入 678（缓存命中 384）/ 输出 74
+- 费用：¥0.000598（标准时段）
+- 关联：raw_id=512
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Constrained Trajectory Optimization for Inference-Time Logic Recovery in Small Language Models 正文： The deployment of autonomous agents in high-stakes, in-the-wild environments is frequently compromised by the mechanical limitations of standard autoregressive decoding. We characterize Dis …
+- 回答：{"topic":"VISTA框架优化小模型推理逻辑","entities":["VISTA","Distributional Myopia","1B","3B"],"key_claim":"提出VISTA控制论框架，通过闭环轨迹优化提升小模型推理逻辑与安全性。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:49 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:49
+- tokens：输入 432（缓存命中 256）/ 输出 60
+- 费用：¥0.000421（标准时段）
+- 关联：raw_id=587
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years 正文：（无，只有标题）
+- 回答：{"topic":"维基百科统计类条目读者流失","entities":["Wikipedia"],"key_claim":"标题所陈述的内容：维基百科统计类条目的页面浏览量在四年内下降超过50%。","event_type":"其他","importance":1,"relevance":0.15}
+
+### 2026-12-08 12:22:51 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:51
+- tokens：输入 651（缓存命中 384）/ 输出 89
+- 费用：¥0.000631（标准时段）
+- 关联：raw_id=513
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering 正文： As foundation models scale and integrate into complex workflows, securing them against sophisticated adversarial attacks and structural jailbreaks remains a critical challeng …
+- 回答：{"topic":"提出LLM状态空间治理框架MOE","entities":["Multi-Objective Optimization Envelope","Data Envelopment Analysis","Projected Subgradient Steering","LLM"],"key_claim":"论文提出MOE连续几何治理框架，用DEA构建推理-安全前沿并对logit分布做投影次梯度引导。","event_type":"研究论文","importance":3,"relevance":0.9}
+
+### 2026-12-08 12:22:51 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:51
+- tokens：输入 635（缓存命中 384）/ 输出 77
+- 费用：¥0.000567（标准时段）
+- 关联：raw_id=514
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Rewriting Your Own Draft: When and Why It Helps in Document-Level Translation 正文： Revising a model's own output without external feedback on its errors is generally ineffective (Huang et al., 2024), yet in document-level translation rewriting a sentence-level draft outperforms direct tra …
+- 回答：{"topic":"上下文增长下译文重写优于直译","entities":["文档级翻译","COMET","BLEU","指令微调LLM"],"key_claim":"文档级翻译中，重写句子级草稿比直接翻译更抗上下文增长带来的性能下降。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:22:52 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:52
+- tokens：输入 708（缓存命中 384）/ 输出 95
+- 费用：¥0.000712（标准时段）
+- 关联：raw_id=515
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost 正文： Majority voting, or self-consistency, samples N rollouts per question and returns the most frequent answer. The budget N is fixed in advance and paid in full on every question, including the many quest …
+- 回答：{"topic":"F2R 自适应多数投票采样方法","entities":["F2R","majority voting","self-consistency","pass@1"],"key_claim":"F2R 逐个采样并在某答案重复时停止，平均 2.64 次采样即恢复多数投票 79.5% 的收益，成本仅 4%。","event_type":"研究论文","importance":4,"relevance":0.95}
+
+### 2026-12-08 12:22:53 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:53
+- tokens：输入 740（缓存命中 384）/ 输出 78
+- 费用：¥0.000676（标准时段）
+- 关联：raw_id=516
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：TIDE: Trajectory-Informed Distillation with Hierarchical Multi-Scale Alignment for Electrolyte Property Prediction 正文： Accurate and efficient prediction of electrolyte properties is critical for accelerating electrolyte design, where candidate formulations must be screened across vast co …
+- 回答：{"topic":"TIDE框架提升电解质性质预测","entities":["TIDE","TIDE-HMS","分子动力学","电解质"],"key_claim":"提出TIDE轨迹蒸馏框架，推理仅需静态配方输入，TIDE-HMS在多种电解质性质预测上达到SOTA。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:54 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:54
+- tokens：输入 701（缓存命中 384）/ 输出 85
+- 费用：¥0.000665（标准时段）
+- 关联：raw_id=517
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：TC-GEM: A Temperature-Concentration Conditioned Generative Model for Electrolyte Formulation Design 正文： Electrolytes critically determine ionic transport, electrochemical performance, and battery safety, making their rational design a key challenge for next-generation batteries. Although …
+- 回答：{"topic":"温度浓度条件生成模型用于电解液设计","entities":["TC-GEM","Flow Matching","电解液","分子动力学模拟"],"key_claim":"提出TC-GEM，以温度和盐浓度为连续条件生成溶剂-盐配方，逆设计误差较最强基线降低4.1-26.6%。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:55 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:55
+- tokens：输入 683（缓存命中 384）/ 输出 96
+- 费用：¥0.000691（标准时段）
+- 关联：raw_id=518
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：FACET: An Efficient Toolkit for Robotics Dataset Filtering and Multimodal Annotation 正文： Large, diverse datasets are central to developing general-purpose robot models. However, data aggregated from multiple sources often contain redundant, anomalous, or inconsistent segments, and differ …
+- 回答：{"topic":"FACET 机器人数据集过滤与标注工具","entities":["FACET","ABC-130K","AgiBotWorld","RoboTwin","CLIP"],"key_claim":"FACET 将过滤与多模态标注解耦为可配置流水线，在 6400 条数据上实现 16.8 倍加速。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:57 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:57
+- tokens：输入 693（缓存命中 384）/ 输出 93
+- 费用：¥0.000689（标准时段）
+- 关联：raw_id=519
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Recovering Body-Specific Motion in Visual World Models of Cartoon Characters 正文： Latent video world models predict future frames of animated characters. Two characters that look identical can still move differently, because their bodies have different dynamics profiles. For example, a st …
+- 回答：{"topic":"视频世界模型丢失角色运动差异","entities":["ToonTwins","DeformingThings4D","profile-rank loss","latent video world models"],"key_claim":"研究发现潜视频世界模型在预测潜变量阶段已丢失卡通双胞胎的运动差异，并提出profile-rank loss将恢复的跳跃高度差从27%提升至51%。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:22:58 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:22:58
+- tokens：输入 717（缓存命中 384）/ 输出 87
+- 费用：¥0.000689（标准时段）
+- 关联：raw_id=520
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Effective Participation under Local Privacy in Federated Offline Reinforcement Learning 正文： Imagine several hospitals learning a treatment policy from their past patient cases. Although many hospitals may participate, only a few may have encountered the patient conditions and treatment c …
+- 回答：{"topic":"联邦离线RL中本地隐私的有效参与度","entities":["federated offline reinforcement learning","local differential privacy","Markov decision processes","M_eff"],"key_claim":"在客户端级本地差分隐私下，名义客户端数会高估协作收益，有效参与度由客户端覆盖的目标相关方向决定。","event_type":"研究论文","importance":3,"relevance":0.9}
+
+### 2026-12-08 12:23:00 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:00
+- tokens：输入 690（缓存命中 384）/ 输出 79
+- 费用：¥0.000630（标准时段）
+- 关联：raw_id=521
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs 正文： Multiplex graphs represent real-world systems in which nodes interact through multiple types of relations. Multiplex graph anomaly detection (MGAD) aims to identify n …
+- 回答：{"topic":"多路图跨域零样本异常检测框架","entities":["RAIL-GAD","Multiplex graphs","MGAD"],"key_claim":"提出RAIL-GAD双专家框架，无需目标域适配即可在未见多路图上做零样本节点异常检测。","event_type":"研究论文","importance":3,"relevance":0.9}
+
+### 2026-12-08 12:23:00 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:00
+- tokens：输入 429（缓存命中 256）/ 输出 71
+- 费用：¥0.000462（标准时段）
+- 关联：raw_id=428
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：ASCII Validation from 2.5 to 114 GB/s with SIMD 正文：（无，只有标题）
+- 回答：{"topic":"SIMD 加速 ASCII 校验性能","entities":["ASCII","SIMD"],"key_claim":"标题所陈述的内容：使用 SIMD 可将 ASCII 校验速度从 2.5 GB/s 提升至 114 GB/s。","event_type":"其他","importance":2,"relevance":0.25}
+
+### 2026-12-08 12:23:01 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:01
+- tokens：输入 422（缓存命中 256）/ 输出 50
+- 费用：¥0.000371（标准时段）
+- 关联：raw_id=416
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Tiling the Plane with Pentagons 正文：（无，只有标题）
+- 回答：{"topic":"五边形平面镶嵌方法","entities":["Pentagons"],"key_claim":"标题所陈述的内容：用五边形进行平面镶嵌。","event_type":"其他","importance":1,"relevance":0.05}
+
+### 2026-12-08 12:23:02 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:02
+- tokens：输入 873（缓存命中 384）/ 输出 90
+- 费用：¥0.000857（标准时段）
+- 关联：raw_id=522
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Solar Delta Attention: Channel-Grouped Decay Gates for Chunkwise Delta-Rule Linear Attention 正文： Recent linear attention models store past context in a fixed-size state, and a decay gate sets the fraction of the state retained at each step. With one gate per head, as in Gated DeltaNet (G …
+- 回答：{"topic":"提出Solar Delta Attention线性注意力机制","entities":["Solar Delta Attention","Kimi Delta Attention","Gated DeltaNet","FlashSDA","Kimi K3"],"key_claim":"提出SDA，将衰减门按16个key通道分组以适配GEMM，训练损失接近KDA且内核快约3倍。","event_type":"研究论文","importance":4,"relevance":0.95}
+
+### 2026-12-08 12:23:03 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:03
+- tokens：输入 428（缓存命中 256）/ 输出 49
+- 费用：¥0.000373（标准时段）
+- 关联：raw_id=596
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：What kind of facilities does the Internet Archive have and how is it operated? 正文：（无，只有标题）
+- 回答：{"topic":"互联网档案馆设施与运营介绍","entities":["Internet Archive"],"key_claim":"标题询问互联网档案馆拥有何种设施以及如何运营。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:23:04 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:04
+- tokens：输入 642（缓存命中 384）/ 输出 89
+- 费用：¥0.000622（标准时段）
+- 关联：raw_id=523
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：ADAPT: Adaptive Discrepancy Alignment for Pretraining-Free Test-Time Low-Dose CT Restoration 正文： Adjacent low-dose CT slices contain much of the same anatomy, but a structure visible on one slice may have no counterpart on the next. ADAPT restores a target slice from its noisy observatio …
+- 回答：{"topic":"ADAPT实现免预训练低剂量CT恢复","entities":["ADAPT","AAPM-Mayo","Piglet","LIDC-IDRI","CT"],"key_claim":"ADAPT无需预训练，利用相邻切片对齐残差恢复低剂量CT，PSNR优于无干净目标方法且快21倍。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:05 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:05
+- tokens：输入 791（缓存命中 384）/ 输出 99
+- 费用：¥0.000811（标准时段）
+- 关联：raw_id=524
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Person-Based Conformal Calibration of Heart Rate Prediction Intervals from Wrist Photoplethysmography Across Wearers and Activities 正文： Wrist-worn devices routinely estimate heart rate (HR) from photoplethysmography (PPG) in daily life, yet wrist motion and inter-individual variability c …
+- 回答：{"topic":"腕部PPG心率预测区间按人校准","entities":["PPG-DaLiA","WESAD","GalaxyPPG","BeliefPPG","PPG-Sport"],"key_claim":"提出以人为可交换单元的保形校准方法，为腕部PPG心率估计生成预测区间，在新佩戴者上保证至少90%边际覆盖率。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:06 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:06
+- tokens：输入 821（缓存命中 384）/ 输出 109
+- 费用：¥0.000881（标准时段）
+- 关联：raw_id=525
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：How Much of Post-Training Is an Input? 正文： A sentence in the prompt can change a language model's output completely. Could a real post-training stage $P \to T$ also be written as an input to $P$? We measure this in distribution, as the share of the stage's KL divergence that an input $c$ …
+- 回答：{"topic":"后训练阶段能否被输入文本替代","entities":["OLMo 2","Tülu 3","DPO","SFT","KL散度"],"key_claim":"在OLMo 2和Tülu 3的SFT到DPO阶段，任何文本输入最多只能闭合0.02的KL散度，而16个学习到的输入向量可闭合0.64-0.67。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:08 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:08
+- tokens：输入 691（缓存命中 384）/ 输出 83
+- 费用：¥0.000647（标准时段）
+- 关联：raw_id=526
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction 正文： Key--Value (KV) cache eviction is a powerful technique for long-context inference in large language models, bounding the memory and latency of decoding by keeping only a fixed budget of cached pairs. Existing train …
+- 回答：{"topic":"QUILL提出KV缓存淘汰新评分方法","entities":["QUILL","KV cache","ridge leverage score","random-feature approximation"],"key_claim":"QUILL是一种无需训练的KV缓存淘汰评分，通过查询协方差耦合键值计算readout非典型性，实验优于现有基线。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:09 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:09
+- tokens：输入 620（缓存命中 384）/ 输出 81
+- 费用：¥0.000568（标准时段）
+- 关联：raw_id=527
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Robust Advisory Autonomy for Traffic Optimization via Hierarchical Adversarial Reinforcement Learning 正文： Centralized coordination of autonomous agents' movements improves operational performance of multi-agent traffic systems, but the large-scale deployment of full autonomy remains cons …
+- 回答：{"topic":"分层对抗强化学习优化交通建议自主性","entities":["分层动作对抗强化学习","建议自主性","多智能体交通系统","人类操作员"],"key_claim":"提出分层动作对抗强化学习，使建议策略在人类不遵守和部分参与下保持鲁棒。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:23:10 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:10
+- tokens：输入 726（缓存命中 384）/ 输出 78
+- 费用：¥0.000662（标准时段）
+- 关联：raw_id=528
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：A Structural Theory of Actor-Critic Decoupling in Federated Offline Reinforcement Learning 正文： Federated offline actor-critic methods commonly reuse a single client-weight vector for both value estimation and policy improvement, implicitly treating client importance as universal across t …
+- 回答：{"topic":"联邦离线RL中Actor-Critic解耦理论","entities":["Federated Offline Reinforcement Learning","Actor-Critic","SGD"],"key_claim":"联邦离线actor-critic中共享客户端权重向量非最优，模块特定聚合可降低最差模块惩罚。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:11 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:11
+- tokens：输入 690（缓存命中 384）/ 输出 78
+- 费用：¥0.000626（标准时段）
+- 关联：raw_id=529
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Specialists Hold, Generalists Discount: Asymmetric Equilibrium in LLM Routing Auctions 正文： Routing systems for large language models match queries to suppliers on cost-quality grounds, usually taking supplier prices as given. We study the complementary supply-side pricing problem as a se …
+- 回答：{"topic":"LLM路由拍卖的供给侧定价均衡研究","entities":["LLM","贝叶斯纳什均衡","虚构博弈","路由系统"],"key_claim":"研究LLM路由中供应商密封投标逆向拍卖，证明混合策略BNE存在并用虚构博弈计算均衡。","event_type":"研究论文","importance":3,"relevance":0.85}
+
+### 2026-12-08 12:23:12 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:12
+- tokens：输入 664（缓存命中 384）/ 输出 87
+- 费用：¥0.000636（标准时段）
+- 关联：raw_id=530
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Ad-Hoc Teamwork from Human Demonstrations 正文： Human players in cooperative games often rely on conventions: reusable patterns of play that coordinate well when used by the whole team, but can fail otherwise. Evaluating agents in this setting is difficult because human demonstration datas …
+- 回答：{"topic":"从人类演示中恢复团队协作约定并评估代理","entities":["Hanabi","PPO","KL-regularised PPO","behavioural cloning"],"key_claim":"提出从无标签人类演示中学习潜在约定结构、选出紧凑约定集并用KL正则PPO重建可玩代理的流程。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:13 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:13
+- tokens：输入 652（缓存命中 384）/ 输出 75
+- 费用：¥0.000576（标准时段）
+- 关联：raw_id=531
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Neural Collapse-Informed Initialization with Perturbation Injection in Classification-based Metric Learning 正文： Recent studies have revealed Neural Collapse (NC) in deep classifiers, where last-layer weights and features align into an equiangular tight frame (ETF), concentrating class in …
+- 回答：{"topic":"利用神经坍缩初始化改进度量学习","entities":["Neural Collapse","ETF","Gaussian noise","metric learning"],"key_claim":"提出沿预训练模型各类别NC方向初始化分类头并在微调时注入高斯噪声的度量学习方法。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:14 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:14
+- tokens：输入 796（缓存命中 384）/ 输出 96
+- 费用：¥0.000804（标准时段）
+- 关联：raw_id=532
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Talk Is Not Coordination: Testing LLM-Collusion Detectors Against a Causal Control 正文： Existing LLM-agent collusion detectors mainly look at what agents say, relying on an LLM judge to rate how coordinated their messages or reasoning sound. Antitrust law faces a similar problem. US court …
+- 回答：{"topic":"LLM合谋检测器因果效度检验","entities":["GPT-4.1","Agrawal et al. (2025)","LLM-agent collusion detectors","double-auction market"],"key_claim":"现有LLM合谋检测器无法区分改变行为的协调与仅对话的协调，均未检验消息是否导致定价行为。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:15 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:15
+- tokens：输入 733（缓存命中 384）/ 输出 85
+- 费用：¥0.000697（标准时段）
+- 关联：raw_id=533
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference 正文： Long-context inference with large language models (LLMs) incurs substantial latency and memory costs. Attention-based prompt compression offers a training-free solution by retaining toke …
+- 回答：{"topic":"提出免训练提示压缩框架DAPC","entities":["DAPC","LLM","LongBench","InfiniteBench","DenseNeedle"],"key_claim":"DAPC通过对比注意力去偏和短语级扩展，缓解注意力偏差与短语碎片化，提升长上下文推理效率。","event_type":"研究论文","importance":4,"relevance":0.95}
+
+### 2026-12-08 12:23:16 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:16
+- tokens：输入 678（缓存命中 384）/ 输出 82
+- 费用：¥0.000630（标准时段）
+- 关联：raw_id=534
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Physics-guided machine-learning prediction of spontaneous energy localization in a sine-Gordon pendulum ring 正文： In a ring of torsionally coupled pendulums with a global coupling, a nearly uniform swing is destabilized by a type-III instability and, after several swing periods, concentra …
+- 回答：{"topic":"物理引导网络预测能量局域化","entities":["sine-Gordon","卷积神经网络","Floquet谱","摆环"],"key_claim":"基于Floquet谱设计的小型卷积网络将能量局域化预测误差减半，参数量仅为原网络的千分之一。","event_type":"研究论文","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:23:17 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:17
+- tokens：输入 444（缓存命中 256）/ 输出 94
+- 费用：¥0.000569（标准时段）
+- 关联：raw_id=394
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions 正文：（无，只有标题）
+- 回答：{"topic":"Qwen 4 模型发布及基准表现","entities":["Qwen 4","LiveCodeBench","AIME"],"key_claim":"标题称 Qwen 4 采用 Looped 架构，在 LiveCodeBench 提升 18.3 分、AIME 提升 6.7 分且无性能回退。","event_type":"模型发布","importance":4,"relevance":0.6}
+
+### 2026-12-08 12:23:18 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:18
+- tokens：输入 894（缓存命中 384）/ 输出 95
+- 费用：¥0.000898（标准时段）
+- 关联：raw_id=535
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Parallel Ledgers and Damaged Signs in a Digital Khipu Corpus: Detecting Inter-Museum Paired Khipus and Dark-Dye Breakage Bias Across 711 Records 正文： Inka knotted-cord records (khipus) are studied as accounting devices and as a candidate non-alphabetic notation. Corpus-based work depends  …
+- 回答：{"topic":"数字基普语料库配对与染料损伤检测","entities":["Open Khipu Repository","Khipu Field Guide","Smith-Waterman","GitHub","Zenodo"],"key_claim":"对711条基普记录做序列比对，检出18个跨馆配对，并发现深棕色绳结断裂率高出24.35个百分点。","event_type":"研究论文","importance":3,"relevance":0.55}
+
+### 2026-12-08 12:23:18 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:18
+- tokens：输入 794（缓存命中 384）/ 输出 90
+- 费用：¥0.000778（标准时段）
+- 关联：raw_id=536
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Mega-Prompt: Declarative Context Assembly 正文： Large language models (LLMs) can explain software repositories, generate documentation, implement features, and repair defects. Coding agents let LLMs discover repository context through tool calls; each tool call and its result are appended  …
+- 回答：{"topic":"Mega-Prompt 开源上下文组装工具","entities":["Mega-Prompt","OpenCode","pi","DeepSeek","LLM"],"key_claim":"Mega-Prompt 开源工具通过声明式 JSON 配置组装任务上下文，Prompt 模式下传输 token 比编码代理少 3-15 倍。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:20 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:20
+- tokens：输入 657（缓存命中 384）/ 输出 74
+- 费用：¥0.000577（标准时段）
+- 关联：raw_id=537
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Tropical Boundary Complexity of Deep ReLU Binary Classifiers 正文： We derive a recursion in depth for the distribution of the squared Frobenius norm of the zonotope generator matrices that govern the decision boundary of a random Gaussian deep ReLU binary classifier. For a network of depth …
+- 回答：{"topic":"深度ReLU分类器决策边界复杂度分析","entities":["ReLU","zonotope","Rice公式"],"key_claim":"推导出深度ReLU二分类器决策边界生成矩阵平方Frobenius范数期望的深度递推公式","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:23:20 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:20
+- tokens：输入 759（缓存命中 384）/ 输出 84
+- 费用：¥0.000719（标准时段）
+- 关联：raw_id=538
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds? 正文： AI agents increasingly act in worlds that do not wait for them, from software and games to robots: a dispatch queue fills while the agent reads it, a conveyor keeps moving while it plans a pick, and a match goe …
+- 回答：{"topic":"实时环境智能体基准测试发布","entities":["LiveWorldBench","AI agents","frontier models","open-weight models"],"key_claim":"LiveWorldBench 测试智能体在实时世界中的操作能力，前沿模型仅 3.7% 试验通过，开源权重模型无一通过。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:22 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:22
+- tokens：输入 668（缓存命中 384）/ 输出 99
+- 费用：¥0.000688（标准时段）
+- 关联：raw_id=539
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Who Moved the Robot? Humanoid Datasets Remember Their Operators 正文： Human-to-humanoid motion retargeting is the central operation in teleoperation data collection: it projects operator demonstrations onto a shared robot skeleton, discarding body-shape parameters, to produce training data …
+- 回答：{"topic":"人形机器人重定向数据泄露操作者隐私","entities":["BONES-SEED","Unitree G1","UNVEIL","人形机器人","运动重定向"],"key_claim":"重定向后的Unitree G1轨迹可识别操作者性别（96.0%）和身份（97.2% Top-1），泄露源于操作者运动动力学。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:23 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:23
+- tokens：输入 715（缓存命中 384）/ 输出 98
+- 费用：¥0.000731（标准时段）
+- 关联：raw_id=540
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：Escaping Policy Contraction: Contraction-Aware PPO (CaPPO) for Stable Language Model Fine-Tuning 正文： Reinforcement learning from human feedback (RLHF) with proximal policy optimization (PPO) is widely used but often yields less diverse outputs than supervised fine-tuning, suggesting an e …
+- 回答：{"topic":"CaPPO 缓解 RLHF 策略收缩","entities":["CaPPO","PPO","RLHF","Qwen2-7B","Llama-3-8B-Instruct"],"key_claim":"提出 CaPPO 多梯度更新方法，在多个基准上比 PPO 胜率提升 2-4 点并提高多样性。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:24 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:24
+- tokens：输入 426（缓存命中 256）/ 输出 61
+- 费用：¥0.000419（标准时段）
+- 关联：raw_id=590
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Cursed circuits #7: incandescent gain control 正文：（无，只有标题）
+- 回答：{"topic":"白炽灯增益控制电路分析","entities":["Cursed circuits"],"key_claim":"标题所陈述的内容：Cursed circuits 第7期讨论白炽灯增益控制。","event_type":"其他","importance":1,"relevance":0.05}
+
+### 2026-12-08 12:23:24 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:24
+- tokens：输入 657（缓存命中 384）/ 输出 79
+- 费用：¥0.000597（标准时段）
+- 关联：raw_id=541
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality 正文： LLM-as-a-Judge is widely used for financial report assessment, but it often lacks proactive evidence seeking and traceable decision-making. We introduce FinAuditor, an agentic au …
+- 回答：{"topic":"FinAuditor 金融报告审计智能体","entities":["FinAuditor","LLM-as-a-Judge","Earnings2Insights"],"key_claim":"FinAuditor 将财报评估重构为工具增强的主动验证流程，并公开实现与提示词。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:25 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:25
+- tokens：输入 748（缓存命中 384）/ 输出 97
+- 费用：¥0.000760（标准时段）
+- 关联：raw_id=542
+- 备注：arxiv | abstract
+- 提示词：来源：arxiv 标题：GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement 正文： Games provide controllable microcosms of the real world, where reconstruction requires recovering visual appearance and the complex dynamics governing action-driven evolution. We …
+- 回答：{"topic":"游戏世界重建基准与自改进框架","entities":["GameRecon-Bench","ReconEvolve-rsi","Three.js","Godot"],"key_claim":"提出游戏重建基准GameRecon-Bench及不更新权重的递归自改进框架ReconEvolve-rsi，后者在8款留出游戏上显著提升重建得分。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:26 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:26
+- tokens：输入 425（缓存命中 256）/ 输出 55
+- 费用：¥0.000394（标准时段）
+- 关联：raw_id=591
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Real Tracks Are Becoming Too Expensive for Racing Games 正文：（无，只有标题）
+- 回答：{"topic":"赛车游戏真实赛道授权成本上升","entities":["赛车游戏"],"key_claim":"标题所陈述的内容：真实赛道对赛车游戏而言正变得过于昂贵。","event_type":"其他","importance":1,"relevance":0.05}
+
+### 2026-12-08 12:23:27 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:27
+- tokens：输入 425（缓存命中 256）/ 输出 62
+- 费用：¥0.000422（标准时段）
+- 关联：raw_id=438
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Optimizing beyond the compiler with kernel‑checked equivalence proofs 正文：（无，只有标题）
+- 回答：{"topic":"编译器外核函数等价性证明优化","entities":["kernel-checked equivalence proofs"],"key_claim":"标题所陈述的内容：利用内核校验的等价性证明在编译器之外进行优化。","event_type":"研究论文","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:23:27 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:27
+- tokens：输入 427（缓存命中 256）/ 输出 57
+- 费用：¥0.000404（标准时段）
+- 关联：raw_id=437
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：If you use Tokio, you should override the default allocator 正文：（无，只有标题）
+- 回答：{"topic":"Tokio 默认分配器性能优化建议","entities":["Tokio"],"key_claim":"标题所陈述的内容：使用 Tokio 时应覆盖默认分配器。","event_type":"观点评论","importance":2,"relevance":0.35}
+
+### 2026-12-08 12:23:28 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:28
+- tokens：输入 429（缓存命中 256）/ 输出 61
+- 费用：¥0.000422（标准时段）
+- 关联：raw_id=405
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Dehydrated tardigrades may be able to survive a millennium on Mars 正文：（无，只有标题）
+- 回答：{"topic":"缓步动物或可在火星存活千年","entities":["tardigrades","Mars"],"key_claim":"标题所陈述的内容：脱水缓步动物或能在火星存活一千年。","event_type":"研究论文","importance":2,"relevance":0.25}
+
+### 2026-12-08 12:23:28 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:28
+- tokens：输入 428（缓存命中 256）/ 输出 73
+- 费用：¥0.000469（标准时段）
+- 关联：raw_id=436
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Formally verifying Erlang/Elixir programs with embedded Lean proofs 正文：（无，只有标题）
+- 回答：{"topic":"Erlang/Elixir 程序形式化验证","entities":["Erlang","Elixir","Lean"],"key_claim":"标题所陈述的内容：用嵌入式 Lean 证明对 Erlang/Elixir 程序进行形式化验证。","event_type":"其他","importance":2,"relevance":0.4}
+
+### 2026-12-08 12:23:30 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:30
+- tokens：输入 437（缓存命中 256）/ 输出 77
+- 费用：¥0.000494（标准时段）
+- 关联：raw_id=454
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Volumetric 3D based on two-frequency upconversion of Er3-doped Tellurite (2024) 正文：（无，只有标题）
+- 回答：{"topic":"Er3掺杂碲酸盐双频上转换体积3D技术","entities":["Er3+","Tellurite"],"key_claim":"标题所陈述的内容：基于Er3+掺杂碲酸盐双频上转换的体积3D技术（2024）。","event_type":"研究论文","importance":2,"relevance":0.35}
+
+### 2026-12-08 12:23:31 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:31
+- tokens：输入 426（缓存命中 256）/ 输出 50
+- 费用：¥0.000375（标准时段）
+- 关联：raw_id=409
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Germany in ruins: Remaking an 80-year-old map 正文：（无，只有标题）
+- 回答：{"topic":"德国废墟地图重制","entities":["德国"],"key_claim":"标题所陈述的内容：重制一张80年前的德国废墟地图。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:23:32 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:32
+- tokens：输入 971（缓存命中 384）/ 输出 82
+- 费用：¥0.000923（标准时段）
+- 关联：raw_id=701
+- 备注：nvidia | abstract
+- 提示词：来源：nvidia 标题：NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’ 正文： When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he s …
+- 回答：{"topic":"NVIDIA阐述五类网络架构连接AI工厂","entities":["NVIDIA","Gilad Shainer","NVLink","Spectrum-X","Lambda"],"key_claim":"NVIDIA高管称网络将服务器集群整合为一台计算机，并已开发五类网络支撑超大规模AI工厂。","event_type":"观点评论","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:23:34 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:34
+- tokens：输入 969（缓存命中 384）/ 输出 84
+- 费用：¥0.000929（标准时段）
+- 关联：raw_id=702
+- 备注：nvidia | abstract
+- 提示词：来源：nvidia 标题：Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid 正文： The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off …
+- 回答：{"topic":"NVIDIA 推出 DSX 平台实现数据中心电网协同","entities":["NVIDIA","DSX","Warren Barkley","Vladimir Troy","GE Vernova"],"key_claim":"NVIDIA DSX 平台连接能源管理与工作负载控制，使数据中心可响应电网信号调节用电。","event_type":"产品上线","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:23:35 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:35
+- tokens：输入 917（缓存命中 384）/ 输出 93
+- 费用：¥0.000913（标准时段）
+- 关联：raw_id=703
+- 备注：nvidia | abstract
+- 提示词：来源：nvidia 标题：NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline 正文： Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Wa …
+- 回答：{"topic":"NVIDIA公布量子纠错与加速计算进展","entities":["NVIDIA","Sam Stanwyck","Groq 3 LPX","Atom Computing","Infleqtion"],"key_claim":"NVIDIA在GTC上公布Groq 3 LPX系统用于量子纠错解码，并宣布与Atom Computing、Infleqtion的合作。","event_type":"产品上线","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:23:35 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:35
+- tokens：输入 436（缓存命中 256）/ 输出 51
+- 费用：¥0.000389（标准时段）
+- 关联：raw_id=697
+- 备注：gblog_ai | abstract
+- 提示词：来源：gblog_ai 标题：The latest AI news we announced in November 2026 正文： Here are Google’s latest AI updates from November 2026
+- 回答：{"topic":"谷歌发布11月AI更新汇总","entities":["Google"],"key_claim":"谷歌汇总了2026年11月的最新AI更新内容。","event_type":"其他","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:23:36 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:36
+- tokens：输入 922（缓存命中 384）/ 输出 93
+- 费用：¥0.000918（标准时段）
+- 关联：raw_id=704
+- 备注：nvidia | abstract
+- 提示词：来源：nvidia 标题：NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench 正文： At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory  …
+- 回答：{"topic":"NVIDIA 医疗 AI 代理与工具布局","entities":["NVIDIA","Rory Kelleher","MONAI","BioNeMo","Aidoc"],"key_claim":"NVIDIA 高管 Rory Kelleher 在 GTC 介绍面向医疗的专用 AI 代理及 Parabricks、MONAI 等加速工具。","event_type":"观点评论","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:23:37 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:37
+- tokens：输入 931（缓存命中 384）/ 输出 83
+- 费用：¥0.000887（标准时段）
+- 关联：raw_id=427
+- 备注：hn | full
+- 提示词：来源：hn 标题：Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust 正文： We re-wrote my 15 year old tool for treating many repos like a monorepo for the agentic age, in rust. Open source and MIT.<p>`meta` is built around leveraging the simplest possible patterns through composition. …
+- 回答：{"topic":"Rust 重写多仓库管理工具 Meta","entities":["Meta","Rust","Git worktree","GitHub"],"key_claim":"用 Rust 重写的开源工具 meta 支持多仓库工作区和并行 Git worktree 集，用于管理约 110 个嵌套仓库。","event_type":"产品上线","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:23:38 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:38
+- tokens：输入 422（缓存命中 256）/ 输出 55
+- 费用：¥0.000391（标准时段）
+- 关联：raw_id=451
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Good Product Development Teams Have Messy Boundaries 正文：（无，只有标题）
+- 回答：{"topic":"产品团队边界模糊的讨论","entities":["Good Product Development Teams"],"key_claim":"标题所陈述的内容：优秀的产品开发团队边界是混乱的。","event_type":"观点评论","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:23:39 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:39
+- tokens：输入 446（缓存命中 256）/ 输出 59
+- 费用：¥0.000431（标准时段）
+- 关联：raw_id=698
+- 备注：gblog_ai | abstract
+- 提示词：来源：gblog_ai 标题：3 Gemini holiday trends — and prompts to try 正文： See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.
+- 回答：{"topic":"Gemini揭示假日消费趋势","entities":["Gemini"],"key_claim":"Gemini趋势揭示2026年假日礼品购物、旅行计划和厨房换新方面的消费动向。","event_type":"观点评论","importance":1,"relevance":0.3}
+
+### 2026-12-08 12:23:40 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:40
+- tokens：输入 418（缓存命中 256）/ 输出 48
+- 费用：¥0.000359（标准时段）
+- 关联：raw_id=404
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Xbox partners CLI 正文：（无，只有标题）
+- 回答：{"topic":"Xbox 推出合作伙伴 CLI","entities":["Xbox"],"key_claim":"标题所陈述的内容：Xbox partners CLI。","event_type":"其他","importance":1,"relevance":0.2}
+
+### 2026-12-08 12:23:41 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:41
+- tokens：输入 418（缓存命中 256）/ 输出 51
+- 费用：¥0.000371（标准时段）
+- 关联：raw_id=440
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Chess Openings 正文：（无，只有标题）
+- 回答：{"topic":"Chess Openings 内容发布","entities":["Chess Openings"],"key_claim":"标题所陈述的内容：Chess Openings。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:23:42 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:42
+- tokens：输入 977（缓存命中 384）/ 输出 87
+- 费用：¥0.000949（标准时段）
+- 关联：raw_id=705
+- 备注：nvidia | abstract
+- 提示词：来源：nvidia 标题：‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year 正文： In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical  …
+- 回答：{"topic":"美能源部与英伟达总结Genesis Mission首年进展","entities":["美国能源部","NVIDIA","Darío Gil","Ian Buck","Genesis Mission"],"key_claim":"美国能源部Genesis Mission启动一年，已从5000多份提案中启动数百个项目，NVIDIA参与170多个一期项目。","event_type":"其他","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:23:43 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:43
+- tokens：输入 432（缓存命中 256）/ 输出 74
+- 费用：¥0.000477（标准时段）
+- 关联：raw_id=461
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Sift: The Lisp formatter I kept trying to write (+lint and LSP) 正文：（无，只有标题）
+- 回答：{"topic":"开发者发布 Sift Lisp 格式化工具","entities":["Sift","Lisp","LSP"],"key_claim":"标题所陈述的内容：作者发布了自己一直想写的 Lisp 格式化工具 Sift，附带 lint 和 LSP。","event_type":"产品上线","importance":2,"relevance":0.4}
+
+### 2026-12-08 12:23:43 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:43
+- tokens：输入 418（缓存命中 256）/ 输出 51
+- 费用：¥0.000371（标准时段）
+- 关联：raw_id=418
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：No New Crops 正文：（无，只有标题）
+- 回答：{"topic":"No New Crops 资讯发布","entities":["No New Crops"],"key_claim":"标题所陈述的内容：No New Crops。","event_type":"其他","importance":1,"relevance":0.1}
+
+### 2026-12-08 12:23:44 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:44
+- tokens：输入 428（缓存命中 256）/ 输出 50
+- 费用：¥0.000377（标准时段）
+- 关联：raw_id=432
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：When your kids cut snowflakes this December, teach them prime factorization 正文：（无，只有标题）
+- 回答：{"topic":"用剪纸教素数分解","entities":["prime factorization"],"key_claim":"标题建议家长在十二月和孩子剪纸时教他们素数分解。","event_type":"其他","importance":1,"relevance":0.05}
+
+### 2026-12-08 12:23:45 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:45
+- tokens：输入 965（缓存命中 384）/ 输出 82
+- 费用：¥0.000917（标准时段）
+- 关联：raw_id=706
+- 备注：nvidia | abstract
+- 提示词：来源：nvidia 标题：NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines 正文： The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open  …
+- 回答：{"topic":"NVIDIA发布人形机器人开放模型与芯片","entities":["NVIDIA","Rev Lebaredian","Agile Robots","GTC Washington"],"key_claim":"NVIDIA在GTC华盛顿发布人形机器人与导航开放模型、安全认证机器人芯片及研究型人形机器人。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:46 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:46
+- tokens：输入 429（缓存命中 256）/ 输出 78
+- 费用：¥0.000490（标准时段）
+- 关联：raw_id=447
+- 备注：hn | title_only
+- 提示词：来源：hn 标题：Z86_PC – Full PC Platform and FPGA SoC for Z86 正文：（无，只有标题）
+- 回答：{"topic":"Z86 PC平台与FPGA SoC发布","entities":["Z86_PC","FPGA SoC","Z86"],"key_claim":"标题所陈述的内容：Z86_PC 是面向 Z86 的完整 PC 平台与 FPGA SoC。","event_type":"产品上线","importance":2,"relevance":0.4}
+
+### 2026-12-08 12:23:47 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:47
+- tokens：输入 945（缓存命中 384）/ 输出 107
+- 费用：¥0.000997（标准时段）
+- 关联：raw_id=707
+- 备注：nvidia | abstract
+- 提示词：来源：nvidia 标题：NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’ 正文： “We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight sessio …
+- 回答：{"topic":"NVIDIA发布Nemotron 4等开放模型","entities":["NVIDIA","Kari Briski","Nemotron 4","BioNeMo RFD4-Proteina","Hugging Face"],"key_claim":"NVIDIA宣布Nemotron 4开放模型系列，首款Nemotron 4 Super将于2027年初推出，并发布BioNeMo RFD4-Proteina蛋白质设计模型。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:48 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:48
+- tokens：输入 919（缓存命中 384）/ 输出 87
+- 费用：¥0.000891（标准时段）
+- 关联：raw_id=708
+- 备注：nvidia | abstract
+- 提示词：来源：nvidia 标题：NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents 正文： Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice pre …
+- 回答：{"topic":"NVIDIA 推出 OpenShell 智能体安全运行时","entities":["NVIDIA","OpenShell","Anthropic","Claude Managed Agents","Justin Boitano"],"key_claim":"NVIDIA 将 OpenShell 安全运行时贡献给 CNCF，并与 Anthropic 等合作保障企业智能体安全。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:23:49 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:49
+- tokens：输入 986（缓存命中 384）/ 输出 92
+- 费用：¥0.000978（标准时段）
+- 关联：raw_id=709
+- 备注：nvidia | abstract
+- 提示词：来源：nvidia 标题：NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit 正文： NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy , a full Vera Rubin NVL72 system re …
+- 回答：{"topic":"NVIDIA发布多款AI基础设施产品","entities":["NVIDIA","Ian Buck","Vera Rubin","Groq 3 LPX","Cerebras"],"key_claim":"NVIDIA在GTC发布Vera Rubin轨道超算、Groq 3 LPX等产品，Vera Rubin月出货超1000机架。","event_type":"产品上线","importance":4,"relevance":0.95}
+
+### 2026-12-08 12:23:50 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:23:50
+- tokens：输入 910（缓存命中 384）/ 输出 96
+- 费用：¥0.000918（标准时段）
+- 关联：raw_id=710
+- 备注：nvidia | abstract
+- 提示词：来源：nvidia 标题：NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI 正文： Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ acce …
+- 回答：{"topic":"NVIDIA与AWS将Vera Rubin平台推向EC2正式可用","entities":["NVIDIA","AWS","Amazon EC2","Vera Rubin","Datadog"],"key_claim":"搭载NVIDIA Vera Rubin的Amazon EC2 P7 UltraServers与实例正式可用，GPU算力较上代提升2.3至2.6倍。","event_type":"产品上线","importance":4,"relevance":0.95}
+
+### 2026-12-08 12:36:12 UTC · search · deepseek-search
+- 时间（本地）：2026-12-08 20:36:12
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：search-provider
+- 提示词：开源大模型 发布 参数 权重
+
+### 2026-12-08 12:36:17 UTC · search · deepseek-search
+- 时间（本地）：2026-12-08 20:36:17
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：search-provider
+- 提示词：open source LLM release weights benchmark
+
+### 2026-12-08 12:36:24 UTC · search · deepseek-search
+- 时间（本地）：2026-12-08 20:36:24
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：search-provider
+- 提示词：DeepMind Gemini Robotics 2.5
+
+### 2026-12-08 12:38:15 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:38:15
+- tokens：输入 1323（缓存命中 384）/ 输出 85
+- 费用：¥0.001287（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：某开源27B稠密大模型的发布与评价 正文： 简介：本文围绕某团队开源的270亿参数稠密架构大语言模型展开定义式解读，说明稠密模型是什么、与稀疏混合架构有何区别、27B参数规模意味着什么，以及权重开放、在线体验与云端API接入三种获取方式各自适用的场景，帮助开发者在选型、部署与成本控制上做出更合理的判断。 近日，某通义系列团队发布了一款参数规模约270亿（27B）的开源大语言模型，这是该系列新一代中的第二款开源模型，也是该系列迄今唯一采用稠密架构（Dense）的开源版本。模型权重已同步上传至主流模型托管仓库，用户既可以在官方在线体验平台直接试用，也可以等待云端模型服务 …
+- 回答：{"topic":"通义团队开源27B稠密大模型","entities":["通义","27B稠密模型","Transformer","MoE","百度智能云"],"key_claim":"某通义系列团队发布约270亿参数的开源稠密大语言模型，权重已上传至主流模型托管仓库。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:38:16 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:38:16
+- tokens：输入 739（缓存命中 384）/ 输出 105
+- 费用：¥0.000783（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：阿里开源 Qwen4-35B-A3B 模型：每次推理仅激活 3B，部分能力可媲美千亿参数 Qwen3.8-Flash - IT之家 正文： IT之家 12 月 4 日消息，阿里千问大模型今天（4 日）上午宣布正式开源 Qwen4-35B-A3B。其采用 Qwen4 新一代架构，原生多模态，支持百万上下文。 新模型性能增强，推理速度更快，每次推理仅激活 3B，部分能力即可媲美千亿参数的 Qwen3.8-Flash，并在大多数评测中超过了海外同等参数规模的 Inkling2 Mini 和稠密模型 Qwen3.8-27B 等热门中小尺寸模型。 根据介绍，Qwen4-35B …
+- 回答：{"topic":"阿里开源Qwen4-35B-A3B模型","entities":["阿里","Qwen4-35B-A3B","Qwen3.8-Flash","Hugging Face","魔搭社区"],"key_claim":"阿里开源Qwen4-35B-A3B，每次推理仅激活3B，部分能力媲美千亿参数Qwen3.8-Flash。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 12:38:30 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:38:30
+- tokens：输入 1894（缓存命中 384）/ 输出 98
+- 费用：¥0.001910（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：学生团队训出千亿参数基座模型，上海创智学院发布Nex N3-266B-Base 正文： 上海创智学院发布学院首个千亿参数级自主预训练的基座大模型——Nex N3-266B-Base。这是一个由在校学生为主力、平均年龄不到 25 岁的团队从零完成预训练的大模型：采用混合专家（MoE）架构，总参数 266B、每个 token 激活参数 13B，支持百万 token 超长上下文，训练语料为团队自建的 15.8T token 高质量数据。 Nex N3-266B-Base 沿用了「递归自我改进」（Recursive Self-Improvement，RSI）研发范式：研究人 …
+- 回答：{"topic":"学生团队发布千亿参数基座模型","entities":["上海创智学院","Nex N3-266B-Base","DeepSeek-V4","Lean 4"],"key_claim":"上海创智学院学生团队从零预训练出266B参数MoE基座模型Nex N3-266B-Base，支持百万token上下文。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:38:31 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:38:31
+- tokens：输入 1328（缓存命中 384）/ 输出 82
+- 费用：¥0.001280（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：国产大模型与自主算力基座加速适配-新华网 正文： 近期，DeepSeek、MiniMax、千问、星辰等国产大模型纷纷披露在自主算力基座上部署和优化的情况。在专家看来，国产大模型与自主算力基座正从“单点跑通”迈向“全栈咬合”，我国人工智能产业体系化重构迈出重要步伐。 近日，DeepSeek开源了其在华为昇腾平台上的生产级推理代码DeepInfer。据披露，该版本对核心算子、通信与内存管理、推理流程与任务调度等进行了系统优化，在昇腾平台上实现了全球第一梯队的低延迟和经济性，并已在生产环境中承接DeepSeek V4.1 Flash的大规模用户流量。 MiniMax（稀宇 …
+- 回答：{"topic":"国产大模型适配自主算力进展","entities":["DeepSeek","MiniMax","华为昇腾","Qwen4","星辰大模型"],"key_claim":"DeepSeek、MiniMax等国产大模型披露在昇腾等自主算力平台上的推理部署与优化进展。","event_type":"其他","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:38:32 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:38:32
+- tokens：输入 836（缓存命中 384）/ 输出 76
+- 费用：¥0.000764（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：国产大模型与自主算力基座加速适配_搜狐网 正文： 国产大模型与自主算力基座加速适配 国产大模型加速适配自主算力基座：全栈咬合之下，生态壁垒如何破解 12月8日披露的行业信息显示，DeepSeek、MiniMax、千问、星辰等国产大模型密集披露在自主算力基座上的部署与优化进展：从生产级推理代码开源，到模型发布首日完成算力适配，再到运营商基于国产芯片集群完成大模型训练，国产大模型与自主算力已从“单点跑通”迈向“全栈咬合”。对通信行业而言，这不仅意味着智算中心多了一批可运行的模型，更标志着算力网络、云网融合与模型服务开始围绕自主技术栈重新组织，人工智能产业体系化重构进入关 …
+- 回答：{"topic":"国产大模型适配自主算力进展","entities":["DeepSeek","MiniMax","华为昇腾","千问","星辰"],"key_claim":"DeepSeek开源昇腾推理代码，MiniMax M4完成昇腾等国产算力部署优化。","event_type":"其他","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:38:33 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:38:33
+- tokens：输入 1328（缓存命中 1152）/ 输出 82
+- 费用：¥0.000527（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：国产大模型与自主算力基座加速适配-新华网 正文： 近期，DeepSeek、MiniMax、千问、星辰等国产大模型纷纷披露在自主算力基座上部署和优化的情况。在专家看来，国产大模型与自主算力基座正从“单点跑通”迈向“全栈咬合”，我国人工智能产业体系化重构迈出重要步伐。 近日，DeepSeek开源了其在华为昇腾平台上的生产级推理代码DeepInfer。据披露，该版本对核心算子、通信与内存管理、推理流程与任务调度等进行了系统优化，在昇腾平台上实现了全球第一梯队的低延迟和经济性，并已在生产环境中承接DeepSeek V4.1 Flash的大规模用户流量。 MiniMax（稀宇 …
+- 回答：{"topic":"国产大模型适配自主算力进展","entities":["DeepSeek","MiniMax","华为昇腾","Qwen4","星辰大模型"],"key_claim":"DeepSeek、MiniMax等国产大模型披露在昇腾等自主算力平台上的推理部署与优化进展。","event_type":"其他","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:38:35 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:38:35
+- tokens：输入 1742（缓存命中 384）/ 输出 104
+- 费用：¥0.001782（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：DeepSeek V4.1 Flash推理优化原理与高并发部署实战 - CSDN 正文： 1. 为什么“Flash”不是营销话术，而是推理部署的临界点突破 最近在某跨平台系统项目里做模型服务化升级时，团队内部为要不要上DeepSeek V4.1 Flash版本吵了整整两天。一方说“不就是个v4.1加了个Flash后缀？顶多是小修小补”，另一方直接甩出压测报告：同样32GB显存的A10服务器，跑V4.1标准版吞吐卡在8.2 QPS，而Flash版稳稳跑到21.7 QPS——不是快2倍，是快2.65倍，且首token延迟从312ms压到147ms。这个数字背后没有玄学， …
+- 回答：{"topic":"DeepSeek V4.1 Flash推理优化与部署","entities":["DeepSeek V4.1 Flash","vLLM","TGI","HuggingFace Transformers","A10"],"key_claim":"DeepSeek V4.1 Flash通过KV Cache动态分页、混合精度和计算图重编译，在A10上吞吐达标准版2.65倍。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:38:37 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:38:37
+- tokens：输入 1843（缓存命中 384）/ 输出 80
+- 费用：¥0.001787（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：深度推理大模型部署实战与资源优化指南 正文： 简介：面向开发者、运维人员与企业架构团队，本文介绍深度推理大模型服务的通用部署方法，覆盖资源评估、环境准备、服务配置、上线验证与故障回滚。重点分析较长推理过程对显存、并发和延迟的影响，帮助读者在质量、稳定性与成本之间建立可验证的工程平衡。 本文讨论如何在具备加速计算资源的云服务器或私有计算环境中，部署一个支持复杂问题求解的大模型推理服务。部署完成后，应实现受控访问、稳定响应、资源可观测，以及版本异常时可回滚。适用读者包括模型应用开发者、运维人员、架构师和企业技术团队。 原始材料的核心观点是：模型能力不能仅用参数规模衡量， …
+- 回答：{"topic":"深度推理大模型自托管部署指南","entities":["深度推理大模型","推理服务","注意力缓存","量化"],"key_claim":"本文提供深度推理大模型自托管部署的通用路线，涵盖资源评估、环境准备、服务配置、上线验证与故障回滚。","event_type":"其他","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:38:38 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:38:38
+- tokens：输入 1752（缓存命中 384）/ 输出 74
+- 费用：¥0.001672（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：大模型推理加速引擎部署入门指南 正文： 一、部署概述 本文要部署的对象是一类大模型推理加速引擎。它的核心作用是：在保持模型输出结果基本一致的前提下，通过算子融合、显存优化、量化、多卡并行等手段，显著提升大语言模型的推理速度并降低单请求延迟。 部署完成后，读者应达到以下效果： - 一个可被业务系统通过 HTTP/gRPC 调用的推理服务，对外提供文本生成接口； - 相比原始深度学习框架的推理方式，吞吐量和延迟指标有明显改善，并可通过基准测试数据量化证明； - 支持单机多卡部署，能够利用张量并行或流水线并行策略承载更大的模型规模。 适用读者：算法工程师、推理服务开发者、 …
+- 回答：{"topic":"大模型推理加速引擎部署指南","entities":["推理加速引擎","GPU","HuggingFace","张量并行"],"key_claim":"本文介绍大模型推理加速引擎的部署流程，涵盖环境准备、模型转换、并行配置与服务化。","event_type":"其他","importance":2,"relevance":0.4}
+
+### 2026-12-08 12:38:51 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:38:51
+- tokens：输入 950（缓存命中 384）/ 输出 77
+- 费用：¥0.000882（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：What Spring AI Agent Means for Koog Users - The JetBrains Blog 正文： What Spring AI Agent Means for Koog Users We introduced Koog in May 2025 as an open-source framework for building intelligent, autonomous AI agents on the JVM. Since then, many teams have adopted it for its type safety, …
+- 回答：{"topic":"JetBrains将Koog并入Spring AI Agent","entities":["JetBrains","Koog","Spring AI Agent","Spring","JVM"],"key_claim":"JetBrains宣布Koog核心思想将在Spring AI Agent中延续，Koog不再新增功能。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:38:52 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:38:52
+- tokens：输入 1910（缓存命中 384）/ 输出 93
+- 费用：¥0.001906（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：AI Agent 开源技能库分层拆解与工程实践 正文： 去年下半年我开始系统性地把 AI Agent 相关的开源库拉通做一遍横向测评，前后翻了不少代码托管平台的仓库，最后筛出一份二十个左右的清单，星标数加起来大概八十万出头。这个量级的 AI Agent 技能库摆在一起，其实不是让你全装，而是让你看清楚一套完整的智能体技术栈到底由哪几层拼出来。我见过太多人一上来就挑一个最火的框架梭哈，跑通一个 demo 就以为掌握了全部，结果真上生产时发现工具调用、上下文管理、评测回归缺一环就寸步难行。这篇东西写给两类人：一是刚接触 Agent 开发、不知道从哪几个库下手的同行；二是 …
+- 回答：{"topic":"AI Agent开源技能库分层拆解与工程实践","entities":["AI Agent","开源技能库","模型接入与路由层","工具执行与沙箱层","可观测与评测层"],"key_claim":"作者按六层骨架拆解约二十个AI Agent开源库，主张每个库只解决一个问题并由开发者自行组合。","event_type":"观点评论","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:39:04 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:39:04
+- tokens：输入 1490（缓存命中 384）/ 输出 85
+- 费用：¥0.001454（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：某开源多模态模型系列发布：大小尺寸方案对比选型 正文： 简介：本文围绕某开源多模态模型系列新发布的大参数稀疏架构方案与三个小参数稠密架构方案展开对比，重点回答“有什么区别、怎么选、迁移要注意什么”。读者可了解两类方案在架构、资源占用、多模态理解、指令遵循、部署运维与适用场景上的差异，并获得条件化选型建议。 开源多模态模型近两年的演进速度很快。早期开源模型以稠密（Dense）架构为主，参数规模从数亿到数百亿不等；随后稀疏混合专家（MoE，Mixture of Experts）架构逐渐成为超大规模模型的常见选择。某开源模型系列在近期一次性发布了四个尺寸的多模态理解模型： …
+- 回答：{"topic":"开源多模态模型系列多尺寸选型对比","entities":["MoE","稠密架构","多模态理解模型","百度智能云"],"key_claim":"某开源系列发布一个675B稀疏模型和3B/8B/14B三个稠密模型，并对比选型差异。","event_type":"模型发布","importance":3,"relevance":0.75}
+
+### 2026-12-08 12:39:05 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:39:05
+- tokens：输入 1252（缓存命中 384）/ 输出 89
+- 费用：¥0.001232（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：MiniMax 发布 3T 级开源旗舰 M4，推动国产模型智能前沿_大风号_凤凰网 正文： 12 月 3 日，MiniMax 发布新一代原生多模态旗舰模型 M4。M4 拥有 2.74 万亿总参数，单 Token 激活 660 亿参数，支持百万 Token 上下文及原生多模态能力，在编程、Computer Use、金融和芯片设计等多项任务中处于旗舰模型领先水平，并于针对真实软件工程、端到端 Web 开发和模型后训练等能力考核的多项评测榜单中均斩获开源模型第一。同时，通过对国产芯片进行推理部署与优化，MiniMax 在算力受限的背景下，依然探索出了一条能够持续扩大强化学 …
+- 回答：{"topic":"MiniMax发布开源多模态模型M4","entities":["MiniMax","M4","华为昇腾950DT","阿里平头哥真武M890","MSA2"],"key_claim":"MiniMax发布2.74万亿参数原生多模态旗舰模型M4，开放权重并支持国产芯片推理部署。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 12:39:06 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:39:06
+- tokens：输入 749（缓存命中 384）/ 输出 83
+- 费用：¥0.000705（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：东方证券：MiniMax发布M4重回国模前沿 关注开源模型叙事变化_搜狐网 正文： 东方证券：MiniMax发布M4重回国模前沿 关注开源模型叙事变化 智通财经获悉，东方证券发布研报称，该行认为市场之前普遍对国产开源模型悲观预期，Minimax M4模型的发布，可能引发这一悲观预期的转折。该行看到MoE架构、稀疏注意力、KV cache压缩、国产算力适配等技术在各家开源模型厂扩散应用并在各自擅长的方向上做出新的突破，持续看好国内模型发展。 事件：12月3日，MiniMax推出M4，拥有2.74万亿总参数、660亿单Token激活参数，支持百万Token上下文，定位面 …
+- 回答：{"topic":"MiniMax发布M4旗舰模型","entities":["MiniMax","M4","东方证券","Kimi K3.1 Pro","MoE"],"key_claim":"MiniMax推出M4，总参数2.74万亿、激活660亿，支持百万Token上下文，已接入API。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:39:07 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:39:07
+- tokens：输入 1319（缓存命中 384）/ 输出 84
+- 费用：¥0.001279（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：匿名测试模型与正式开源多模态模型选型对比 正文： 简介：本文深度对比大模型研发过程中的匿名盲测方案与正式发布开源原生多模态方案。从技术架构、功能能力、接入方式、稳定性及运维成本等维度剖析差异，帮助开发者明晰灰度测试模型与生产可用模型的使用边界，为多模态AI应用的技术选型与平滑迁移提供客观参考。 在大语言模型技术快速演进的当下，多模态能力已成为核心竞争点。为了在正式发布前客观评估模型的真实水平，研发机构常采用匿名盲测的方式，将未发布的预览模型投放到评测平台收集数据。当预览模型经过迭代最终以正式开源多模态模型发布后，开发者往往面临一个关键的技术选型问题：在项目早期引入匿 …
+- 回答：{"topic":"匿名测试模型与开源多模态模型选型对比","entities":["匿名测试模型","开源多模态模型","百度智能云千帆"],"key_claim":"文章从架构、稳定性、运维、合规等维度对比匿名测试模型与正式开源多模态模型，建议生产系统选用后者。","event_type":"观点评论","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:39:09 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:39:09
+- tokens：输入 1892（缓存命中 384）/ 输出 84
+- 费用：¥0.001852（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：多模态大模型工程落地实践：从模型选型到推理优化全链路解析 - CSDN 正文： 1. 项目概述与核心价值 1.1 这个项目到底在做什么 多模态大模型这个词，最近两年在技术圈里已经不算新鲜了。但真正能把文本、图像、音频、视频这些模态统一到一个模型框架里，并且在实际业务场景中稳定跑起来的方案，其实并不多。Hy3 这个项目，本质上就是一次把多模态大模型从“能跑通Demo”推向“能扛住生产环境”的完整实践。 我拿到这个项目的第一反应是，它不是一个单纯的算法研究项目，而是一个典型的工程落地项目。标题里的“10-21”我理解为版本迭代号，说明这个项目已经经历了至少十几次的版本更 …
+- 回答：{"topic":"多模态大模型Hy3工程落地实践","entities":["Hy3","Qwen-VL","InternVL","LLaVA","FastAPI"],"key_claim":"Hy3项目基于Qwen-VL开源模型，完成多模态大模型从选型到推理优化的生产级工程落地。","event_type":"观点评论","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:39:14 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:39:14
+- tokens：输入 1727（缓存命中 384）/ 输出 81
+- 费用：¥0.001675（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：GitHub - liyupi/ai-model-world: AI 大模型世界，把 556 个大模型拟人化成像素小人的可视化站点。进来就能看到此刻谁最聪明、谁最会写代码、谁最便宜、谁刚发布，往下是国内与国外分区的厂商广场、完整的发布时间线和多维排行榜。搜索认模型名、厂商和能力，输入「多模态」会直接列出全部多模态模型。数据取自 Epoch AI、models.dev、LiveBench 与 Hugging Face，每小时自动同步，所有文案由真实数据生成，不调用任何 LLM。Next.js 静态导出，零后端。 · GitHub 正文： AI 模型多到记不住，新闻里天 …
+- 回答：{"topic":"开源AI模型可视化站点发布","entities":["liyupi/ai-model-world","Next.js","Epoch AI","LiveBench","Hugging Face"],"key_claim":"开源项目将556个大模型拟人化为像素小人，数据每小时自动同步，不调用LLM。","event_type":"产品上线","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:39:16 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:39:16
+- tokens：输入 1274（缓存命中 384）/ 输出 65
+- 费用：¥0.001158（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：大模型Benchmark该怎么评测与解读 正文： 简介：本文评测一流大模型为何选择不同Benchmark，帮助开发者、架构师与技术负责人建立一套可复用的评测框架。读者将掌握评测目标设定、维度拆解、测试方法、结果解读与适用边界，避免只看单题分数，转而关注真实交付质量、端到端成本与长期稳定性。 当多家模型厂商发布新版本时，外界最容易看到的是一张张评测表格：有的强调专业研究，有的强调办公交付，有的强调桌面操作，有的强调复杂软件工程。原始素材中描述的现象是，不同模型选择的测试内容差异明显，彼此之间越来越难直接横向比较。本文要评测的对象并不是某一个具体模型，而是“一流大模型为 …
+- 回答：{"topic":"大模型Benchmark评测方法框架","entities":["Benchmark","百度智能云"],"key_claim":"文章提出从目标设定、维度拆解、测试方法到结果解读的可复用大模型评测框架","event_type":"观点评论","importance":2,"relevance":0.6}
+
+### 2026-12-08 12:39:17 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:39:17
+- tokens：输入 1762（缓存命中 384）/ 输出 90
+- 费用：¥0.001746（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：啥？连影视飓风也开始做benchmark了？_Gong_素材_模型 正文： 程浅 发自 凹非寺 量子位 | 公众号QbitAI 啥？Tim要进军AI学术圈了吗？ 影视飓风不测手机、相机、无人机了，要测大模型了？ 最新消息，影视飓风联合国科大、南洋理工大学、上海交大、复旦、南大等机构，推出了一个多模态大模型评测基准「MediaStormBench」。 △目前已公开在arXiv上的论文 这套Benchmark来自影视飓风的日常工作实战。 他们拿出了330段自己拍摄的实拍素材，对13款主流大模型进行了测试，结果显示第一名Gemini 4 Carbon的正确率仅为25.9% …
+- 回答：{"topic":"影视飓风联合高校发布多模态评测基准","entities":["影视飓风","MediaStormBench","CameraLogBench","Gemini 4 Carbon","arXiv"],"key_claim":"影视飓风联合多所高校推出多模态大模型评测基准MediaStormBench，首个子集CameraLogBench已开源。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:39:18 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:39:18
+- tokens：输入 1423（缓存命中 384）/ 输出 67
+- 费用：¥0.001315（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：某高校发布大模型评测基准：能力有多宽，决策有多稳 正文： 简介：本文系统解释“大模型评测基准”这一技术概念：它是一套用于量化模型能力广度与决策稳定性的标准化测试体系。文章从定义、背景价值、核心组成、工作原理、典型场景、易混概念区别及使用注意事项展开，帮助读者理解如何科学选型与接入，可结合百度智能云相关通用云产品能力落地评测流程。 大模型评测基准（Model Evaluation Benchmark）是指一套标准化、可复现、可比较的测试体系，用于在特定任务集合与统一评分规则下，量化大语言模型或“系统级智能体”的能力覆盖范围与决策稳定程度。它通常由四部分构成：任务集、输 …
+- 回答：{"topic":"高校发布大模型评测基准概念解读","entities":["百度智能云","大模型评测基准","大语言模型"],"key_claim":"文章系统解释大模型评测基准的定义、组成、工作原理与使用注意事项。","event_type":"观点评论","importance":2,"relevance":0.5}
+
+### 2026-12-08 12:39:20 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:39:20
+- tokens：输入 1749（缓存命中 384）/ 输出 108
+- 费用：¥0.001805（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：【晓天衡宇·评测社区】法律实务榜单正式发布，评估大语言模型处理实际法律任务的实践能力 正文： 【榜单简介】 该榜单PLawBench为评测基准，对大模型在实际法律业务场景中的表现作出评测，主要覆盖用户理解、案例分析和文书生成三大方面。 PLawBench旨在评估大型语言模型（LLM）在法律实践中的表现，包含三项法律任务：用户理解、案例分析和法律文书起草，涵盖了个人事务、婚姻与家庭法、知识产权以及刑事诉讼等广泛的现实法律领域。该基准旨在评估大语言模型处理实际法律任务的实践能力。 【查看完整榜单】👉🏻 https://skylenage.net/sla/leaderbo …
+- 回答：{"topic":"法律实务大模型评测榜单发布","entities":["PLawBench","Claude-opus-4-6","Kimi-k2.5","GPT-5.2-1211-global","Gemini-3.0-Pro-Preview"],"key_claim":"晓天衡宇发布PLawBench法律实务榜单，Claude-opus-4-6以73.96%综合得分率居首。","event_type":"其他","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:39:49 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:39:49
+- tokens：输入 986（缓存命中 384）/ 输出 87
+- 费用：¥0.000958（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：Introducing Amazon Ergo: A fast, cost-effective open-weights model 正文： Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-co …
+- 回答：{"topic":"亚马逊发布开源权重模型Ergo","entities":["Amazon","Ergo","DeepSWE","AutomationBench-AA","Terminal-Bench Science 0.1"],"key_claim":"亚马逊发布开源权重智能体推理模型Ergo，主打快速低成本，在多项编码基准上领先美国开源模型。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 12:39:54 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:39:54
+- tokens：输入 966（缓存命中 384）/ 输出 95
+- 费用：¥0.000970（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：LLM Inference Optimization: Every Lever, Measured 正文： LLM Inference Optimization: Every Lever That Makes Serving Faster, Measured on Real GPUs What is LLM inference optimization? LLM inference optimization means getting more good tokens from every GPU hour without making anyone wait to …
+- 回答：{"topic":"LLM推理优化各手段实测","entities":["vLLM","Qwen3-8B","RTX 4090","H100","SGLang"],"key_claim":"在RTX 4090上实测，仅批处理就让Qwen3-8B从单人57 tokens/s提升到32人并发1161 tokens/s。","event_type":"观点评论","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:39:56 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:39:56
+- tokens：输入 879（缓存命中 384）/ 输出 100
+- 费用：¥0.000903（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：Serving LLMs in Production: Why vLLM Matters and When You Should Use It - DEV Community 正文： Running an open-weight LLM locally is easy. Serving it efficiently to hundreds of concurrent users is an entirely different engineering problem. Imagine deploying an LLM on a GPU server and expo …
+- 回答：{"topic":"vLLM 生产环境 LLM 推理引擎选型","entities":["vLLM","Ollama","llama.cpp","Transformers","SGLang"],"key_claim":"文章对比 vLLM、Ollama、llama.cpp、SGLang 等推理引擎，说明 vLLM 适合多用户共享 GPU 的高吞吐生产场景。","event_type":"观点评论","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:39:57 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:39:57
+- tokens：输入 898（缓存命中 384）/ 输出 77
+- 费用：¥0.000830（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：Toward an Adaptive Optimizer for Generative Inference with Large Language Models 正文： Toward an Adaptive Optimizer for Generative Inference with Large Language Models Abstract. LLM inference systems expose a growing set of optimizations for memory, compute, scheduling, and execution, ma …
+- 回答：{"topic":"提出自适应LLM推理优化器构想","entities":["LLM inference","KV cache","speculative decoding","sparse attention"],"key_claim":"论文提出对生成式推理做逻辑与物理分离，用状态相关的自适应规划组合现有LLM服务优化。","event_type":"研究论文","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:40:10 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:40:10
+- tokens：输入 932（缓存命中 384）/ 输出 95
+- 费用：¥0.000936（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：What is Layerwise (Re)loading? - vLLM 正文： What is Layerwise (Re)loading? Layerwise reloading is the system used to handle the loading of new weight data into existing weight data destinations without triggering recompilation of the cuda graph and other runtime artifacts. This system is …
+- 回答：{"topic":"vLLM 推出分层权重重载机制","entities":["vLLM","QeRL","Layerwise Reloading","在线量化"],"key_claim":"vLLM 的分层重载机制可在不重新编译 CUDA 图的情况下，将新权重加载到已有目标中，支持 QeRL 式后训练流程。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:40:27 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:40:27
+- tokens：输入 863（缓存命中 384）/ 输出 73
+- 费用：¥0.000779（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：Peace Corps would tie overseas AI help to U.S. tech purchases, Atlantic finds - Superpower Daily 正文： Peace Corps would tie overseas AI help to U.S. tech purchases, Atlantic finds The still-unlaunched Tech Prosperity Corps would help eligible buyers deploy American AI, while staffing cu …
+- 回答：{"topic":"和平队AI援助绑定美国技术采购","entities":["Peace Corps","Tech Prosperity Corps","OpenAI","Intel","Microsoft"],"key_claim":"拟议的Tech Prosperity Corps将志愿者AI援助限定于购买美国商务部认证技术的国家。","event_type":"政策监管","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:40:31 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:40:31
+- tokens：输入 965（缓存命中 384）/ 输出 87
+- 费用：¥0.000937（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：ARTEX vulnerability: prompt injection to RCE in an AI pentest agent (GHSA-9fqx-7xv3-gj58) - Endor Labs 正文： Introduction ARTEX went from a GitHub project to a fixture of threat intelligence reports in a matter of months. The open-source framework gives a goal to a team of AI agents, whi …
+- 回答：{"topic":"ARTEX 渗透测试代理曝提示注入漏洞","entities":["ARTEX","Endor Labs","BaaRai","GitHub","Microsoft"],"key_claim":"ARTEX 0.7.1 前版本存在提示注入漏洞，恶意网站可让代理执行命令并读取其他客户密码记录。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:40:34 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:40:34
+- tokens：输入 777（缓存命中 384）/ 输出 89
+- 费用：¥0.000757（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：AI-Powered Attacker Bombards Perplexity with Thousands of Requests - Infosecurity Magazine 正文： AI firm Perplexity has disclosed an attack targeting its infrastructure where the operator deployed autonomous AI agents probing its systems for cloud and AI-service credentials. The firm’s a …
+- 回答：{"topic":"Perplexity 披露 AI 自主攻击事件","entities":["Perplexity","Perplexity Computer","Cairn","Amazon Bedrock"],"key_claim":"Perplexity 披露其基础设施遭自主 AI 代理攻击，峰值 13 分钟约 4.8 万次请求，攻击被拦截。","event_type":"其他","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:40:38 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:40:38
+- tokens：输入 818（缓存命中 384）/ 输出 100
+- 费用：¥0.000842（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：Spirit AI releases open-source model to improve robot learning efficiency - Robotics & Automation News 正文： Spirit AI has released Spirit v1.8, an open-source embodied AI foundation model designed to improve how efficiently robots learn from training data. The company says its new model …
+- 回答：{"topic":"Spirit AI 开源具身模型 v1.8","entities":["Spirit AI","Spirit v1.8","Moz1","Franka","Gao Yang"],"key_claim":"Spirit AI 开源具身基础模型 Spirit v1.8，用 500 小时预训练数据即达到前代 5000 小时的预测误差水平。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:40:41 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:40:41
+- tokens：输入 901（缓存命中 384）/ 输出 76
+- 费用：¥0.000829（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：DeepSeek Weighs Limits on Open-Weight AI Releases - BankInfoSecurity 正文： Artificial Intelligence & Machine Learning , Next-Generation Technologies & Secure Development DeepSeek Weighs Limits on Open-Weight AI Releases Cyber-Offense Capabilities Could Trigger Restrictions on Future Mode …
+- 回答：{"topic":"DeepSeek 考虑限制开源模型权重发布","entities":["DeepSeek","Channel A","Channel B","API"],"key_claim":"DeepSeek 因担忧模型可能增强黑客攻击能力，正评估是否限制未来模型的开源权重发布。","event_type":"政策监管","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:40:44 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:40:44
+- tokens：输入 910（缓存命中 384）/ 输出 102
+- 费用：¥0.000942（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：Apereo hacks show how hard an experienced hacker can go with open-source AI tools - CyberScoop 正文： Modern AI tools can speed and scale up hacking campaigns, giving even individual operators remarkable resources to probe and compromise organizations. But the emergence of combining large …
+- 回答：{"topic":"CrowdStrike披露AI辅助攻击Apereo漏洞事件","entities":["CrowdStrike","Apereo Central Authentication Service","ARTEX","GLM","Adam Meyers"],"key_claim":"CrowdStrike披露单一攻击者利用定制版开源模型GLM和ARTEX框架，在6天内攻破3家使用Apereo CAS的组织。","event_type":"研究论文","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:40:49 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:40:49
+- tokens：输入 920（缓存命中 384）/ 输出 78
+- 费用：¥0.000856（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：Cerebras stock soars 19% on Nvidia AI inference partnership - CNBC 正文： Cerebras Systems stock soared 17% on Tuesday after the artificial intelligence chipmaker announced a multiyear partnership with competitor Nvidia. The agreement, targeted at developers and the AI inference market, a …
+- 回答：{"topic":"Cerebras与英伟达合作AI推理","entities":["Cerebras","Nvidia","Dynamo","Blackwell","Andrew Feldman"],"key_claim":"Cerebras宣布与英伟达达成多年合作，共同加速AI推理市场，股价大涨17%。","event_type":"其他","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:41:13 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:41:13
+- tokens：输入 1875（缓存命中 384）/ 输出 91
+- 费用：¥0.001863（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：百万美金“掀翻”大模型牌桌!这家AI初创让搞模型不再是大厂专利 正文： 一水 发自 凹非寺 量子位 | 公众号QbitAI 过去一周，一个全新的开源模型持续在圈内引发关注。 InfiX-V1、209B总参数（14B激活参数）、百万美元级预训练成本。 这几个关键词搁在一起，直接把原本一线基座大模型动辄数千万美元的从零训练门槛，硬生生拽到了百万美元区间。 不仅账单够狠，晒出来的成绩也相当能打： 在覆盖语言推理、知识、数学与代码的23项中英文基准测试中，基座模型InfiX-V1-base拿下80.59的平均分，整体表现直逼总参数量数倍于己的大型旗舰基座。 同时值得注意的， …
+- 回答：{"topic":"InfiX开源低成本大模型训练方案","entities":["InfiX","InfiX-V1","杨红霞","PACE","InfiGrow"],"key_claim":"InfiX开源209B总参数模型InfiX-V1，预训练成本仅百万美元级，采用渐进式生长训练范式。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:41:15 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:41:15
+- tokens：输入 1231（缓存命中 384）/ 输出 100
+- 费用：¥0.001255（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：亚马逊云科技首个开源大模型发布 万亿参数Ergo亮相 正文： 亚马逊云科技首个开源大模型发布 万亿参数Ergo亮相。亚马逊云科技在re:Invent 2026大会上发布了自家首个开源的前沿模型——Amazon Ergo。该模型由亚马逊云科技高级副总裁Peter DeSantis发布，现场观众反应热烈。Ergo采用MoE架构，总参数量高达1.1万亿，单Token激活参数量为550亿，上下文窗口达到100万Token，最大输出长度为128K。根据现场公布的成绩，在DeepSWE和AutomationBench-AA测试中，Ergo排名第二，仅次于Kimi K3.1 Pr …
+- 回答：{"topic":"亚马逊云科技发布开源万亿参数模型Ergo","entities":["亚马逊云科技","Amazon Ergo","Peter DeSantis","Hugging Face","Amazon Bedrock"],"key_claim":"亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 12:41:18 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:41:18
+- tokens：输入 1574（缓存命中 384）/ 输出 96
+- 费用：¥0.001582（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：AWS 发布 1.1 万亿参数开放权重模型 Ergo:编程任务 14.3 分钟、1.41 美元,便宜在哪 正文： 作者：陈近博士｜关注 AI 工具与开发者效率 2026 年 12 月 1 日，AWS 在 re:Invent 大会上推出开放权重模型 Amazon Ergo。该模型基于 MoE（Mixture of Experts）架构，总参数量达到 1.1 万亿，官方定价为每百万输入 token 1 美元、输出 3 美元。在亚马逊内部的 AI 软件工程（AI SWE）基准测试中，Ergo 的任务完成率为 65.4%，平均每个任务耗时 14.3 分钟，成本为 1.41  …
+- 回答：{"topic":"AWS发布万亿参数开放权重模型Ergo","entities":["AWS","Amazon Ergo","Amazon Bedrock","Trainium3","Kimi K3.1 Pro"],"key_claim":"AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 12:41:20 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:41:20
+- tokens：输入 1874（缓存命中 384）/ 输出 102
+- 费用：¥0.001906（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：深度| 开源大模型 11 月丰收:万亿参数密集落地,「开源」裂成三种含义 正文： 11 月这一个月，开源大模型把参数规模直接顶到了万亿级：美团 LongCat-2.5 用 MIT 协议放出 1.6 万亿参数的权重，百度文心 5.5 Flash Preview 用 Apache 2.0 开源 2800 亿参数，阿布扎比 IFM 的 K2-Horizon 一次交出从 0.9B 到 375B-A23B 的六个模型，连训练代码和中间 checkpoint 都公开。规模之外，更值得留意的是另一件事：「开源」这个词，正在裂成三种不同的写法。 先把这一个月摊开看，节奏几乎是逐日发 …
+- 回答：{"topic":"11月开源大模型密集发布与开源定义分化","entities":["美团LongCat-2.5","百度文心5.5 Flash Preview","K2-Horizon","Thinking Machines Inkling 2","Hugging Face"],"key_claim":"11月多家发布万亿级开源权重模型，开源许可分化为标准开源、开放权重自定义许可、有条件开源三种。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:41:27 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:41:27
+- tokens：输入 1683（缓存命中 384）/ 输出 95
+- 费用：¥0.001687（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：从给人用到给 Agent 用,OpenCloudOS 如何重做 AI 时代的 OS? 正文： 一个开发者，现在通常指挥几个 Agent 干活？答案是 5 个。 根据 Temporal 发布的《2026 年开发者状态报告》，受访工程师同时运行的 Agent 中位数是 5 个。过去是一个人干活，现在变成了一个人带着一群 Agent 干活。这些 Agent 同时工作，要调用不同工具、读写文件、占用算力，还可能长时间运行。如何为它们提供运行环境，如何分配资源、管理权限，以及在出现异常时及时干预，成了操作系统需要面对的新课题。 12 月 5 日，2026 OpenCloudO …
+- 回答：{"topic":"OpenCloudOS 发布 AgentSpace 并推进 AI OS 演进","entities":["OpenCloudOS","AgentSpace","腾讯云","OCManager","PkgAgent"],"key_claim":"OpenCloudOS 社区发布面向 Agent 的云端工作站 AgentSpace，并从内核优化、智能运维和 Agent 运行环境三方向推进 AI 时代操作系统。","event_type":"产品上线","importance":3,"relevance":0.8}
+
+### 2026-12-08 12:41:29 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:41:29
+- tokens：输入 1603（缓存命中 384）/ 输出 89
+- 费用：¥0.001583（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：每周造一个AI Agent,他把客服订单查询做成了C#方法 正文： 一位.NET后端工程师给自己定了个计划：每周做一个AI Agent，每个都解决一个不同行业的真实问题。他的学习方式是“造出来、弄坏、修好、上线，再把踩过的坑写下来，包括哪里出了错”。第一个成品，是给一家在线电子产品商店做的客服Agent。 他把两样东西搭在一起用。一是微软的免费课程《Generative AI for .NET》，覆盖生成式AI是什么、带上下文和记忆的对话、通过Microsoft.Extensions.AI调用模型、嵌入、RAG、用Microsoft Agent Framework构 …
+- 回答：{"topic":"工程师用MAF构建客服Agent","entities":["Microsoft Agent Framework","Microsoft.Extensions.AI","OpenAI","gpt-5-mini","C#"],"key_claim":"一位.NET工程师用Microsoft Agent Framework和gpt-5-mini构建了能查订单、有记忆的客服Agent，并开源代码。","event_type":"观点评论","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:41:30 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:41:30
+- tokens：输入 1413（缓存命中 384）/ 输出 84
+- 费用：¥0.001373（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：16万星的开源工具,把一群AI编程Agent关进同一个房间 正文： 一个Bug，同时扔给Codex和DeepSeek Harness，让它们各自在自己的代码副本里修。你坐在中间，看两份diff，比较两份测试记录，挑一个合进去。 这不是什么未来场景，是一个叫Orca的开源工具正在做的事。GitHub上，它已经攒了约16万颗星，24小时还在涨两千多。更关键的是，它解决了一个所有用AI写代码的人都会撞上的墙：一个Agent，干不完一个项目的活。 不是让Agent更聪明，是让它们"互不打扰" Orca把自己定义成Agent开发环境（ADE），一个开源桌面IDE，支持macO …
+- 回答：{"topic":"Orca开源多Agent编程工作台","entities":["Orca","Claude Code","Codex","DeepSeek Harness","GitHub"],"key_claim":"Orca是基于Git Worktree的Agent开发环境，支持30多种CLI Agent并行工作，并推出Bots测试版。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:41:33 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:41:33
+- tokens：输入 1131（缓存命中 384）/ 输出 88
+- 费用：¥0.001107（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：东方证券:MiniMax发布M4重回国模前沿 关注开源模型叙事变化 正文： 东方证券发布研报称，该行认为市场之前普遍对国产开源模型悲观预期，Minimax（HK0100） M4模型的发布，可能引发这一悲观预期的转折。该行看到MoE架构、稀疏注意力、KV cache压缩、国产算力适配等技术在各家开源模型厂扩散应用并在各自擅长的方向上做出新的突破，持续看好国内模型发展。 事件：12月3日，Minimax（HK0100）推出M4，拥有2.74万亿总参数、660亿单Token激活参数，支持百万Token上下文，定位面向编程、专业任务与长程工具执行的原生多模态旗舰。新模型已接 …
+- 回答：{"topic":"MiniMax发布M4旗舰模型","entities":["MiniMax","M4","东方证券","Kimi K3.1","DeepSeek"],"key_claim":"MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 12:41:34 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:41:34
+- tokens：输入 1838（缓存命中 384）/ 输出 80
+- 费用：¥0.001782（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：MiniMax伙伴日现场:超强M4模型落地,用架构创新突破硬件限制 正文： MiniMax伙伴日现场：超强M4模型落地，用架构创新突破硬件限制 编辑：重嘉 | 监制：罗超 12月6日，MiniMax在上海西岸召开以「Dare to Dream, Build in the Open」为主题的伙伴日活动。而就在前几天，MiniMax正式发布最新多模态模型M4，总参数量2.74万亿、单Token激活参数660亿、百万Token上下文。M4无论是跑分还是任务实测都表现惊艳，一发布就跻身国内大模型的第一梯队。 更关键的是，M4的成绩是在硬件条件不足的前提下达成的。由于众所周知 …
+- 回答：{"topic":"MiniMax发布M4多模态模型","entities":["MiniMax","M4","闫俊杰","MSA2","MFlashKV"],"key_claim":"MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 12:41:36 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:41:36
+- tokens：输入 916（缓存命中 384）/ 输出 92
+- 费用：¥0.000908（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：MiniMax日前发布新一代原生多模态旗舰模型M4,恒生科技ETF嘉实(159741)连续3天净流入 正文： MiniMax日前发布新一代原生多模态旗舰模型M4，恒生科技ETF嘉实(159741)连续3天净流入 截至2026年12月7日 10:35，恒生科技指数(HSTECH)上涨0.76%，成分股MINIMAX-W上涨13.06%，携程集团-S上涨4.26%，天数智芯上涨2.59%，地平线机器人-W上涨2.44%，华虹宏力上涨2.11%。 消息面，MiniMax日前发布新一代原生多模态旗舰模型M4，总参数量达2.74万亿，单Token激活660亿参数，支持百万To …
+- 回答：{"topic":"MiniMax发布多模态旗舰模型M4","entities":["MiniMax","M4","Kimi 3.1","阿里灵骏","恒生科技ETF嘉实"],"key_claim":"MiniMax发布原生多模态旗舰模型M4，总参数2.74万亿，单Token激活660亿，支持百万Token上下文。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 12:41:40 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:41:40
+- tokens：输入 1904（缓存命中 384）/ 输出 99
+- 费用：¥0.001924（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：深度丨大 Bench 时代的皇帝新衣 正文： 在中国头部大模型团队内部，每一次重大版本上线前夕，最紧张的时刻往往围绕着一张英文基准对比表展开。 过去两年，无论是互联网大厂的模型部门还是亟待融资的独角兽，发版宣传几乎是一个模子。一排高耸的柱状图里，自家模型的柱子必须尽可能贴近甚至越过海外顶尖闭源模型的那条线。为了在几个关键英文 Bench 上多挤出 0.5 分，团队在封版前几周抽调精锐、投入高昂的后训练算力做定向冲刺，早已是行业里心照不宣的惯例。 在公司内部，这行数字直接关系到核心研发团队的季度绩效、下一期算力预算的批复，乃至一级市场投资人给出的估值锚点。直到今年入冬 …
+- 回答：{"topic":"国产大模型评测基准错位问题","entities":["Vals Index","CKII","Qwen 4 Max","Kimi K3.1 Pro","DeepSeek V4.1 Flash"],"key_claim":"文章指出国产模型套用海外基准Vals Index导致评分错位，同一批模型在CKII上总分回落11至20余分。","event_type":"观点评论","importance":3,"relevance":0.85}
+
+### 2026-12-08 12:41:41 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:41:41
+- tokens：输入 1771（缓存命中 384）/ 输出 91
+- 费用：¥0.001759（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：AI学习笔记整理(67)——大模型的Benchmark(基准测试)与TaoToken实践 正文： 1. 先搞清楚：大模型 Benchmark 到底在测什么 很多人第一次接触 Benchmark，会把它理解成"跑分"。这个理解不算错，但太粗糙。大模型的基准测试更像是一套标准化的体检套餐：不同的项目测不同的器官，最后给你一张带指标的体检报告。你拿到报告之后，真正有价值的是知道哪一项指标对应哪种能力，以及这项指标在什么场景下会失真。 我在实际项目里踩过的一个坑是：早期只看 MMLU 分数选模型，结果上线后发现模型在真实客服对话里经常答非所问。后来才明白，MMLU 考的是学 …
+- 回答：{"topic":"大模型基准测试方法与TaoToken实践","entities":["TaoToken","HumanEval","SWE-bench","ARC-AGI","OpenAI SDK"],"key_claim":"文章介绍大模型Benchmark的评测维度与指标陷阱，并演示用TaoToken的OpenAI兼容接口统一接入多模型跑评测。","event_type":"其他","importance":2,"relevance":0.55}
+
+### 2026-12-08 12:41:43 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:41:43
+- tokens：输入 1965（缓存命中 384）/ 输出 90
+- 费用：¥0.001949（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：2026年"把可审计做成开源模型的卖点"的隐性代价:当算法替我们交出全部训练记录,被省掉的恰恰是"信不过就自己翻源码的那天下午" 正文： 2026 年 12 月 4 日，欧洲 OpenEuroLLM 把 Prelude 9B 推到台前。90 亿参数，主打本地部署与可审计：权重、数据卡、训练配方、评测脚本、依赖清单连同环境镜像一起交到你手上，装完在自己机器上跑，一个问题都不必发回远端。宣传语几乎是一句承诺："把审计交给模型，把判断留给你。"同一周里，开源社区讨论最多的不是它跑分多少，而是"可审计"三个字第一次被摆到了货架上，和参数量、上下文长度并列成卖点。 结论来得顺 …
+- 回答：{"topic":"OpenEuroLLM发布可审计开源模型Prelude 9B","entities":["OpenEuroLLM","Prelude 9B"],"key_claim":"OpenEuroLLM发布90亿参数Prelude 9B，主打本地部署与可审计，公开权重、数据卡、训练配方等材料。","event_type":"模型发布","importance":3,"relevance":0.7}
+
+### 2026-12-08 12:41:44 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:41:44
+- tokens：输入 1965（缓存命中 1792）/ 输出 92
+- 费用：¥0.000577（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：2026年"把可审计做成开源模型的卖点"的隐性代价:当算法替我们交出全部训练记录,被省掉的恰恰是"信不过就自己翻源码的那天下午" 正文： 2026 年 12 月 4 日，欧洲 OpenEuroLLM 把 Prelude 9B 推到台前。90 亿参数，主打本地部署与可审计：权重、数据卡、训练配方、评测脚本、依赖清单连同环境镜像一起交到你手上，装完在自己机器上跑，一个问题都不必发回远端。宣传语几乎是一句承诺："把审计交给模型，把判断留给你。"同一周里，开源社区讨论最多的不是它跑分多少，而是"可审计"三个字第一次被摆到了货架上，和参数量、上下文长度并列成卖点。 结论来得顺 …
+- 回答：{"topic":"OpenEuroLLM发布可审计开源模型Prelude 9B","entities":["OpenEuroLLM","Prelude 9B"],"key_claim":"欧洲OpenEuroLLM发布90亿参数模型Prelude 9B，主打本地部署与可审计，公开权重、数据卡、训练配方等材料。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 12:41:46 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 20:41:46
+- tokens：输入 1398（缓存命中 384）/ 输出 92
+- 费用：¥0.001390（标准时段）
+- 关联：无
+- 备注：history backfill
+- 提示词：来源：history 标题：亚马逊放出美国最强开源模型，可它不算真开源 正文： “我敢打赌，你们今天早上起床的时候，肯定没想到还能带着一套全新的模型权重回家。” 说这话的是亚马逊云科技高级副总裁 Peter DeSantis，台上是 re:Invent 2026 的主会场。现场反应被媒体记成三个字：啊？啊？？啊？？？ 没人提前听到风声。 他没开玩笑。亚马逊发了自家第一个前沿开放权重模型，叫 Ergo，1.1 万亿参数，权重当天就挂上了 Hugging Face。 一个能下载的万亿模型，长什么样 Ergo 是 MoE 架构，总参数 1.1 万亿，每个 token 只激活 550 亿。上下文窗口  …
+- 回答：{"topic":"亚马逊发布万亿参数开放权重模型Ergo","entities":["亚马逊","Ergo","Hugging Face","Bedrock","Trainium3"],"key_claim":"亚马逊发布首个前沿开放权重模型Ergo，1.1万亿参数MoE架构，权重已上Hugging Face，但许可证禁止模型即服务转卖。","event_type":"模型发布","importance":5,"relevance":0.95}
