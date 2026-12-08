@@ -296,6 +296,16 @@ def backfill_one(conn: sqlite3.Connection, seed, stats: BackfillStats, max_candi
             "UPDATE event SET source_count = ?, last_updated = ? WHERE id = ?",
             (len(sites), now, event_id),
         )
+        # 官方源专项：媒体稿容易堆满前 8 条，官方原文常常排不进来。
+        # 分歧判定需要一手来源做基准，所以少了它要单独补一次。
+        try:
+            from . import official
+
+            added = official.backfill_official(conn, event_id)
+            if added:
+                print(f"    官方源补入 {added} 条")
+        except Exception as e:  # 补不到不影响事件本身
+            print(f"    官方源补充失败：{type(e).__name__}")
 
     # 补向量与线索键：让新条目也能参与后续分析
     rows = conn.execute(

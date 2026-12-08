@@ -6493,3 +6493,155 @@
 - 备注：event 5 / 3 篇
 - 提示词：【报道 1】 来源：backfill 站点：InfoQ 时间：2026-11-27T16:00:00+00:00 链接：https://www.infoq.com/news/2026/11/google-long-context-training/?topicPageSponsorship=b0e30aac-0bff-4989-94d2-7025546a78ff#1 标题：Google Enhances its Open-Source MaxText Training Framework for Long-Context Training 正文： Live Webinar and Q&A: G …
 - 回答：{"title":"谷歌为MaxText加入四种上下文并行策略","summary":"谷歌在开源JAX训练框架MaxText中集成All-Gather、All-to-All（Ulysses）、P2P（Ring Attention）和A2A+P2P（USP）四种上下文并行策略，使大语言模型可在云端TPU上以最长1400万令牌的上下文进行训练。","why_it_matters":"长上下文此前多停留在推理侧或单点优化，这次把序列切分、通信与显存管理做成框架层可复用实现，并公开了MFU数据，为训练百万级上下文模型提供了可参考的工程路径。","importance":4,"timeline":[{ …
+
+### 2026-12-08 11:39:35 UTC · search · deepseek-search
+- 时间（本地）：2026-12-08 19:39:35
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：probe official
+- 提示词：Gemini Robotics 2.5 site:deepmind.google
+
+### 2026-12-08 11:39:36 UTC · search · deepseek-search
+- 时间（本地）：2026-12-08 19:39:36
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：probe official
+- 提示词：Gemini Robotics 2.5 official blog google deepmind
+
+### 2026-12-08 11:40:26 UTC · search · deepseek-search
+- 时间（本地）：2026-12-08 19:40:26
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：official infix.ai
+- 提示词：InfiX发布209B开源MoE模型InfiX-V1 site:infix.ai
+
+### 2026-12-08 11:40:26 UTC · search · deepseek-search
+- 时间（本地）：2026-12-08 19:40:26
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：official deepmind.google
+- 提示词：DeepMind发布Gemini Robotics 2.5并开源安全基准 site:deepmind.google
+
+### 2026-12-08 11:40:27 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 19:40:27
+- tokens：输入 896（缓存命中 128）/ 输出 30
+- 费用：¥0.000891（标准时段）
+- 关联：raw_id=2
+- 备注：backfill judge
+- 提示词：【种子事件】 DeepMind发布Gemini Robotics 2.5并开源安全基准｜谷歌DeepMind发布视觉-语言-动作模型Gemini Robotics 2.5，在200多项任务评测中成功率较上代提升30%至100%，速度提升20%至30%；与Apptronik、奔驰合作的产线零件分拣试点成功率达96%。  【候选报道】 Gemini Robotics 2.5: Accelerating Physical Intelligence｜November 10, 2026 Models # Gemini Robotics 2.5 accelerates real-world general …
+- 回答：{"relation": "same_event", "reason": "官方博客原文，与种子事件为同一发布", "confidence": 0.97}
+
+### 2026-12-08 11:40:48 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 19:40:48
+- tokens：输入 606（缓存命中 256）/ 输出 36
+- 费用：¥0.000499（标准时段）
+- 关联：raw_id=2
+- 备注：backfill judge
+- 提示词：【种子事件】 DeepMind发布Gemini Robotics 2.5并开源安全基准｜谷歌DeepMind发布视觉-语言-动作模型Gemini Robotics 2.5，在200多项任务评测中成功率较上代提升30%至100%，速度提升20%至30%；与Apptronik、奔驰合作的产线零件分拣试点成功率达96%。  【候选报道】 Gemini Robotics｜# Gemini Robotics ## Gemini Robotics 2.5 Our most advanced VLA model: capable of intelligently controlling any type o …
+- 回答：{"relation": "same_event", "reason": "官方博客介绍Gemini Robotics 2.5，与种子事件同一发布", "confidence": 0.95}
+
+### 2026-12-08 11:40:59 UTC · search · deepseek-search
+- 时间（本地）：2026-12-08 19:40:59
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：official blog.google
+- 提示词：DeepMind发布Gemini Robotics 2.5并开源安全基准 site:blog.google
+
+### 2026-12-08 11:41:00 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 19:41:00
+- tokens：输入 1254（缓存命中 256）/ 输出 34
+- 费用：¥0.001139（标准时段）
+- 关联：raw_id=2
+- 备注：backfill judge
+- 提示词：【种子事件】 DeepMind发布Gemini Robotics 2.5并开源安全基准｜谷歌DeepMind发布视觉-语言-动作模型Gemini Robotics 2.5，在200多项任务评测中成功率较上代提升30%至100%，速度提升20%至30%；与Apptronik、奔驰合作的产线零件分拣试点成功率达96%。  【候选报道】 제미나이 로보틱스 2.5: 현실 세계의 물리적 지능을 가속화하다｜# 제미나이 로보틱스 2.5: 현실 세계의 물리적 지능을 가속화하다 Carolina Parada VP Robotics, Google DeepMind 오늘 구글은 지금까지 선보 …
+- 回答：{"relation": "same_event", "reason": "韩文官方博客介绍同一Gemini Robotics 2.5发布", "confidence": 0.97}
+
+### 2026-12-08 11:41:02 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 19:41:02
+- tokens：输入 2033（缓存命中 128）/ 输出 110
+- 费用：¥0.002348（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：제미나이 로보틱스 2.5: 현실 세계의 물리적 지능을 가속화하다 正文： 제미나이 로보틱스 2.5: 현실 세계의 물리적 지능을 가속화하다 오늘 구글은 지금까지 선보인 시각-언어-행동(VLA, Vision-Language-Action) 모델 중 가장 뛰어난 성능을 갖춘 '제미나이 로보틱스 2.5(Gemini Robotics 2.5)'를 소개합니다. 제미나이 로보틱스 2.5는 로봇이 학습할 수 있는 작업의 범위를 넓히고, 새로운 기술을 숙달하는 속도를 높여줍니다. 이를 통해 로봇의 정교한 조작 능력과 신뢰성,  …
+- 回答：{"topic":"구글, 제미나이 로보틱스 2.5 공개","entities":["Google","Gemini Robotics 2.5","Apptronik","Apollo 2","Mercedes-Benz"],"key_claim":"구글이 VLA 모델 제미나이 로보틱스 2.5를 공개하고 로봇 파트너사에 순차 제공한다.","event_type":"模型发布","importance":4,"relevance":0.95}
+
+### 2026-12-08 11:41:03 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 19:41:03
+- tokens：输入 632（缓存命中 256）/ 输出 46
+- 费用：¥0.000565（标准时段）
+- 关联：raw_id=2
+- 备注：backfill judge
+- 提示词：【种子事件】 DeepMind发布Gemini Robotics 2.5并开源安全基准｜谷歌DeepMind发布视觉-语言-动作模型Gemini Robotics 2.5，在200多项任务评测中成功率较上代提升30%至100%，速度提升20%至30%；与Apptronik、奔驰合作的产线零件分拣试点成功率达96%。  【候选报道】 Nuestra visión para un asistente de IA universal - Nuestra visión para un asistente de IA universal｜Demis Hassabis CEO and Co-Founder …
+- 回答：{"relation": "same_thread", "reason": "同一主体DeepMind，但候选为Gemini 2.5 Pro愿景，非Gemini Robotics 2.5发布", "confidence": 0.75}
+
+### 2026-12-08 11:41:03 UTC · search · deepseek-search
+- 时间（本地）：2026-12-08 19:41:03
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：official deepmind.google
+- 提示词：谷歌为MaxText加入四种上下文并行策略 site:deepmind.google
+
+### 2026-12-08 11:41:04 UTC · search · deepseek-search
+- 时间（本地）：2026-12-08 19:41:04
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：official blog.google
+- 提示词：谷歌为MaxText加入四种上下文并行策略 site:blog.google
+
+### 2026-12-08 11:41:05 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 19:41:05
+- tokens：输入 537（缓存命中 128）/ 输出 42
+- 费用：¥0.000580（标准时段）
+- 关联：raw_id=5
+- 备注：backfill judge
+- 提示词：【种子事件】 谷歌为MaxText加入四种上下文并行策略｜谷歌在开源JAX训练框架MaxText中集成All-Gather、All-to-All（Ulysses）、P2P（Ring Attention）和A2A+P2P（USP）四种上下文并行策略，使大语言模型可在云端TPU上以最长1400万令牌的上下文进行训练。  【候选报道】 Our eighth generation TPUs: two chips for the agentic era - Listen to article｜And for the first time, both chips run on Google’s own A …
+- 回答：{"relation": "unrelated", "reason": "主体虽同为谷歌，但候选报道讲第八代TPU芯片发布，非MaxText上下文并行策略", "confidence": 0.9}
+
+### 2026-12-08 11:41:05 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 19:41:05
+- tokens：输入 531（缓存命中 256）/ 输出 37
+- 费用：¥0.000428（标准时段）
+- 关联：raw_id=5
+- 备注：backfill judge
+- 提示词：【种子事件】 谷歌为MaxText加入四种上下文并行策略｜谷歌在开源JAX训练框架MaxText中集成All-Gather、All-to-All（Ulysses）、P2P（Ring Attention）和A2A+P2P（USP）四种上下文并行策略，使大语言模型可在云端TPU上以最长1400万令牌的上下文进行训练。  【候选报道】 Gemma: una nuova famiglia di modelli aperti｜Director, Google DeepMind Jeanine Banks VP & GM, Developer X - Colab e Kaggle pronti all'u …
+- 回答：{"relation": "unrelated", "reason": "候选报道介绍Gemma模型家族，仅提及MaxText集成，非同一事件", "confidence": 0.9}
+
+### 2026-12-08 11:41:10 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:41:10
+- tokens：输入 6039（缓存命中 1024）/ 输出 1130
+- 费用：¥0.009555（标准时段）
+- 关联：raw_id=2
+- 备注：event 2 / 7 篇
+- 提示词：【报道 1】 来源：backfill 站点：Ars Technica 时间：2026-11-09T16:00:00+00:00 链接：https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/?lang=it#1 标题：DeepMind reveals Gemini Robotics 2.5 and open safety benchmark "ASIMOV-jailbreak" 正文： Skip to conten …
+- 回答：{"title":"DeepMind发布Gemini Robotics 2.5并开源安全基准","summary":"谷歌DeepMind发布视觉-语言-动作模型Gemini Robotics 2.5，在200多项任务评测中成功率较上代提升30%至100%、速度快20%至30%；与Apptronik、奔驰在匈牙利和德国产线开展概念验证，Apollo 2分拣零件成功率达96%。","why_it_matters":"这是VLA模型首次在真实汽车产线上给出可量化的成功率，并同步开源针对机器人的越狱安全基准，把具身智能的评测从实验室推向工业现场与安全对抗两个维度。","importance":4," …
+
+### 2026-12-08 11:41:20 UTC · search · deepseek-search
+- 时间（本地）：2026-12-08 19:41:20
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：probe
+- 提示词：InfiX 209B site:infix.ai
+
+### 2026-12-08 11:41:21 UTC · search · deepseek-search
+- 时间（本地）：2026-12-08 19:41:21
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：probe
+- 提示词：MaxText 上下文并行 site:blog.google
+
+### 2026-12-08 11:41:46 UTC · search · deepseek-search
+- 时间（本地）：2026-12-08 19:41:46
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：probe
+- 提示词：MaxText context parallelism site:cloud.google.com
