@@ -271,3 +271,26 @@
 **踩到的坑**：`hashFiles()` 不能写在 job 级 `if` 里。GitHub 在解析阶段直接拒绝整个工作流文件，表现为"0 秒失败 + 没有 job + 工作流名显示成文件路径"。改成 step 级守卫后正常。已记入 PITFALLS 第 24 条。
 
 **顺带**：ruff 自动修复 75 处（多为 `timezone.utc` → `UTC`），4 处手工修；改完跑了模块导入与事件卡读取冒烟，确认运行时没坏。
+
+---
+
+### MCP 服务器（本地 stdio）
+
+**做了什么**：
+- `mcp_server/server.py`：三个只读工具（search_events / get_event / get_thread）
+- `mcp_server/run.py`：入口，手动把项目根插进 `sys.path`，任何目录启动都能跑
+- `scripts/mcp_probe.py`：不依赖客户端走完整 JSON-RPC 的自检脚本
+- `app/threads.py` 加中英文别名（google/谷歌），避免同一主体分裂成两条线索
+- `.mcp.json`（已 gitignore）：本机 Claude Code 配置
+
+**关键决定**：
+- 包名用 `mcp_server` 而不是 `mcp`——后者是官方 SDK 的包名，同名目录会把它遮住
+- SDK 装的是 2.x，`FastMCP` 已改名 `MCPServer`，`structured_output=False` 关掉结果包装
+- 数据库只读打开（`file:...?mode=ro`），调用方改不了数据
+- 查不到返回空对象而不是报错，模型可以继续对话
+
+**自检结果**：握手、工具清单、四次调用（含查不存在的事件返回 `{}`）全部通过。
+
+**踩到的坑**：`thread_key` 在 `extracted` 表而不是 `event` 表，第一版 SQL 直接报 `no such column`；列表返回被协议层拆成多个 content 块，改成 `{count, events}` 单对象。
+
+**下一步**：写 `ai-event-digest` Skill。

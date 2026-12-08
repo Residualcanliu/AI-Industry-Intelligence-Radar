@@ -15,5 +15,9 @@ data/
 .idea/
 .DS_Store
 
+# 本机 MCP 配置（里面是本机绝对路径，每台机器不同，不该进仓库）
+# 协作方按 README 自己建一份
+.mcp.json
+
 # 测试与构建产物
 .pytest_cache/
