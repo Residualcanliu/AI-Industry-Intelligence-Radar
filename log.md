@@ -239,3 +239,19 @@
 **成本实测印证分时价**：同一张事件卡，上午 11:50（高峰）¥0.0103，昨晚（空闲）¥0.0065——差 1.6 倍。分时计价不是理论，是真账。
 
 **下一步**：MCP stdio 服务器（三个工具）。
+
+---
+
+### 建库与推送
+
+**仓库**：`https://github.com/Residualcanliu/AI-Industry-Intelligence-Radar`（private，main 分支）
+
+**做了什么**：
+- 本地 `git init`，提交前扫描确认无密钥（`sk-*` / `cfut_` / `bce-v3` 全部无命中）
+- `.gitattributes` 统一换行符（Windows 开发 + Linux 部署，避免服务器上出现 `\r`）
+- 分支从 `master` 改为 `main`（与 GitHub 默认及后续 CI 配置一致）
+- 远程已有 Initial commit（LICENSE），用 `--allow-unrelated-histories` 合并，未强推
+
+**结果**：推送 58 个文件。远程核验确认无 `.env`、无 `data/`、无 `*.db`、无 `.venv`。
+
+**踩到的坑**：`git fetch` 报 `schannel: server closed abruptly`，`git push` 报 `CONNECT tunnel failed, response 502`。都是本机代理抖动，不是权限问题——重试即通过。用 `git -c http.version=HTTP/1.1` 可绕开 schannel 的 TLS 问题。
