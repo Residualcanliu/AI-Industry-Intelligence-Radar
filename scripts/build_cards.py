@@ -77,8 +77,8 @@ def main() -> None:
                 print(f"#{d['id']} {d['title']}")
                 print(f"重要性 {d['importance']} · {d['source_count']} 家来源 · "
                       f"{d['first_seen']} ~ {d['last_updated']}")
-                print(f"\n【一句话事实】{d['summary']}")
-                print(f"\n【为什么重要】{d['why_it_matters']}")
+                print(f"\n【概括】{d['summary']}")
+                print(f"\n【重要性】{d['why_it_matters']}")
                 print("\n【时间线】")
                 for n in d["timeline"]:
                     print(f"  {n['ts']}  {n['text']}  ({n['source']})")

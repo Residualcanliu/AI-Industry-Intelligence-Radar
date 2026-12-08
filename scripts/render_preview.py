@@ -200,8 +200,9 @@ document.getElementById("list").innerHTML = DATA.map((c, i) => `
       <div class="caret">${i === 0 ? "收起" : "展开"}</div>
     </div>
     <div class="bd">
+      <p class="lbl">概括</p>
       <p class="sum">${esc(c.summary)}</p>
-      <p class="lbl">为什么重要</p>
+      <p class="lbl">重要性</p>
       <p style="margin:0;font-size:13.5px">${esc(c.why_it_matters)}</p>
       <p class="lbl">事件时间线 · ${c.timeline.length} 个节点</p>
       ${renderTimeline(c.timeline)}
