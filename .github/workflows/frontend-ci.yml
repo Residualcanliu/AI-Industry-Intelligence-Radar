@@ -28,8 +28,6 @@ jobs:
     name: typecheck + build
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    # 没有前端代码时自动跳过，避免误报红
-    if: ${{ hashFiles('frontend/package.json') != '' }}
 
     defaults:
       run:
