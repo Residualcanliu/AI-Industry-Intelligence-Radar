@@ -10206,3 +10206,1988 @@
 - 备注：history backfill
 - 提示词：来源：history 标题：亚马逊放出美国最强开源模型，可它不算真开源 正文： “我敢打赌，你们今天早上起床的时候，肯定没想到还能带着一套全新的模型权重回家。” 说这话的是亚马逊云科技高级副总裁 Peter DeSantis，台上是 re:Invent 2026 的主会场。现场反应被媒体记成三个字：啊？啊？？啊？？？ 没人提前听到风声。 他没开玩笑。亚马逊发了自家第一个前沿开放权重模型，叫 Ergo，1.1 万亿参数，权重当天就挂上了 Hugging Face。 一个能下载的万亿模型，长什么样 Ergo 是 MoE 架构，总参数 1.1 万亿，每个 token 只激活 550 亿。上下文窗口  …
 - 回答：{"topic":"亚马逊发布万亿参数开放权重模型Ergo","entities":["亚马逊","Ergo","Hugging Face","Bedrock","Trainium3"],"key_claim":"亚马逊发布首个前沿开放权重模型Ergo，1.1万亿参数MoE架构，权重已上Hugging Face，但许可证禁止模型即服务转卖。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:39:44 UTC · embed · @cf/baai/bge-m3
+- 时间（本地）：2026-12-08 22:39:44
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.000000（标准时段）
+- 关联：无
+- 备注：379 条 / 1024 维 / 65.5s
+
+### 2026-12-08 14:40:01 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:01
+- tokens：输入 688（缓存命中 128）/ 输出 36
+- 费用：¥0.000707（标准时段）
+- 关联：raw_id=544
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax开源MFlashKV降低KV Cache成本｜MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。  【候选报道】 MiniMax开源MFlashKV:用国产SSD将KV Cache成本降低约99%,已适配华为昇腾950DT｜MiniMax开源MFlashKV:用国产SSD将KV Cache成本降低约99%,已适配华为昇腾950DT 财联社12月8日讯,昨日晚间,MiniMax宣布正式开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV,可以实现加速器直接发起的远端 NVMe  …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax开源同一组件MFlashKV，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:40:05 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:40:05
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1883962764375101517&wfr=spider&for=pc
+
+### 2026-12-08 14:40:06 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:06
+- tokens：输入 836（缓存命中 256）/ 输出 34
+- 费用：¥0.000721（标准时段）
+- 关联：raw_id=544
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax开源MFlashKV降低KV Cache成本｜MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。  【候选报道】 MiniMax开源MFlashKV:用国产SSD将KV Cache成本降低约99%,已适配华为昇腾950DT｜MiniMax开源MFlashKV：用国产SSD将KV Cache成本降低约99%，已适配华为昇腾950DT  科创板日报  2026-12-08 07:41财联社旗下财经账号  关注  财联社12月8日讯，昨日晚间，MiniMax宣布正式开源 MiniMax M4 依赖的 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax开源MFlashKV，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:40:07 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:07
+- tokens：输入 702（缓存命中 256）/ 输出 34
+- 费用：¥0.000587（标准时段）
+- 关联：raw_id=544
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax开源MFlashKV降低KV Cache成本｜MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。  【候选报道】 KV缓存成本大砍99%!Minimax开源MFlashKV 国产SSD成关键角色｜Minimax开源MFlashKV 国产SSD成关键角色 《科创板日报》12月8日讯 12月3日发布模型Minimax M4之后,Minimax又在12月7日晚间宣布正式开源M4依赖的高性能加速基础组件MFlashKV,可以实现加速器直接发起的远端NVMe SSD中KVBlock异步读写能力。 Min …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax开源MFlashKV，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:40:20 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:40:20
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：http://baijiahao.baidu.com/s?id=1883971051063950808&wfr=spider&for=pc
+
+### 2026-12-08 14:40:21 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:21
+- tokens：输入 1191（缓存命中 256）/ 输出 31
+- 费用：¥0.001064（标准时段）
+- 关联：raw_id=544
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax开源MFlashKV降低KV Cache成本｜MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。  【候选报道】 KV缓存成本大砍99%!Minimax开源MFlashKV 国产SSD成关键角色｜KV缓存成本大砍99%！Minimax开源MFlashKV 国产SSD成关键角色  财联社  2026-12-08 09:53财联社官方账号  关注  《科创板日报》12月8日讯 12月3日发布模型Minimax M4之后，Minimax又在12月7日晚间宣布正式开源M4依赖的高性能加速基础组件MFl …
+- 回答：{"relation": "same_event", "reason": "媒体转述MiniMax开源MFlashKV同一事件", "confidence": 0.97}
+
+### 2026-12-08 14:40:22 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:22
+- tokens：输入 686（缓存命中 256）/ 输出 36
+- 费用：¥0.000579（标准时段）
+- 关联：raw_id=544
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax开源MFlashKV降低KV Cache成本｜MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。  【候选报道】 MiniMax(00100)开源MFlashKV:用国产SSD将KV Cache成本降低约99%｜MiniMax(00100)开源MFlashKV:用国产SSD将KV Cache成本降低约99% 12月7日,MiniMax(00100)开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV,可以实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax开源同一组件MFlashKV，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:40:26 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:40:26
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1883984448126322104&wfr=spider&for=pc
+
+### 2026-12-08 14:40:26 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:26
+- tokens：输入 948（缓存命中 256）/ 输出 36
+- 费用：¥0.000841（标准时段）
+- 关联：raw_id=544
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax开源MFlashKV降低KV Cache成本｜MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。  【候选报道】 MiniMax(00100)开源MFlashKV:用国产SSD将KV Cache成本降低约99%｜MiniMax(00100)开源MFlashKV：用国产SSD将KV Cache成本降低约99%  金融界  2026-12-08 13:22北京富华创新科技发展有限责任公司官方账号  关注  12月7日，MiniMax(00100)开源 MiniMax M4 依赖的高性能加速基础组件 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax开源同一组件MFlashKV，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:40:27 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:27
+- tokens：输入 689（缓存命中 256）/ 输出 36
+- 费用：¥0.000582（标准时段）
+- 关联：raw_id=544
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax开源MFlashKV降低KV Cache成本｜MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。  【候选报道】 MiniMax重大宣布!开源MFlashKV,国产存储可降本99%｜开源MFlashKV,国产存储可降本99% 【大河财立方消息】12月7日晚间,MiniMax宣布正式开源MiniMax M4依赖的高性能加速基础组件MFlashKV,可以实现加速器直接发起的远端NVMe SSD中KVBlock异步读写能力。 稀疏注意力机制是目前大模型常见的加速方式,它让KVCache有了冷热之分, …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax开源同一组件MFlashKV，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:40:40 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:40:40
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：http://baijiahao.baidu.com/s?id=1883965610266828126&wfr=spider&for=pc
+
+### 2026-12-08 14:40:41 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:41
+- tokens：输入 839（缓存命中 256）/ 输出 36
+- 费用：¥0.000732（标准时段）
+- 关联：raw_id=544
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax开源MFlashKV降低KV Cache成本｜MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。  【候选报道】 MiniMax重大宣布!开源MFlashKV,国产存储可降本99%｜MiniMax重大宣布！开源MFlashKV，国产存储可降本99％  大河财立方  2026-12-08 08:26北京河南大河财立方传媒控股官方账号  关注  【大河财立方消息】12月7日晚间，MiniMax宣布正式开源MiniMax M4依赖的高性能加速基础组件MFlashKV，可以实现加速器直接发起的远端NV …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax开源同一组件MFlashKV，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:40:42 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:42
+- tokens：输入 686（缓存命中 512）/ 输出 36
+- 费用：¥0.000328（标准时段）
+- 关联：raw_id=544
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax开源MFlashKV降低KV Cache成本｜MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。  【候选报道】 MiniMax(00100)开源MFlashKV:用国产SSD将KV Cache成本降低约99%｜MiniMax(00100)开源MFlashKV:用国产SSD将KV Cache成本降低约99% 12月7日,MiniMax(00100)开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV,可以实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax开源同一组件MFlashKV，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:40:42 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:42
+- tokens：输入 825（缓存命中 256）/ 输出 33
+- 费用：¥0.000706（标准时段）
+- 关联：raw_id=544
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax开源MFlashKV降低KV Cache成本｜MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。  【候选报道】 MiniMax(00100)开源MFlashKV:用国产SSD将KV Cache成本降低约99%｜MiniMax(00100)开源MFlashKV：用国产SSD将KV Cache成本降低约99% 智通财经 2026-12-08 13:22:51 12月7日，MiniMax(00100)开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV，可以实现加速器直接发起的远 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax开源MFlashKV，同一动作同一批次", "confidence": 0.98}
+
+### 2026-12-08 14:40:43 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:43
+- tokens：输入 606（缓存命中 256）/ 输出 36
+- 费用：¥0.000499（标准时段）
+- 关联：raw_id=544
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax开源MFlashKV降低KV Cache成本｜MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。  【候选报道】 MiniMax开源高性能加速基础组件MFlashKV｜MiniMax开源高性能加速基础组件MFlashKV 北京商报讯(记者 魏蔚 鲁芹)12月7日晚,MiniMax宣布正式开源其大模型M4依赖的高性能加速基础组件MFlashKV。该组件可实现加速器直接发起的远端NVMe SSD(固态硬盘)中KVBlock(键值块)异步读写能力。 实测数据显示,在MiniMax M4实验中,采用全 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax开源同一组件MFlashKV，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:40:46 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:40:46
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1883980171493531705&wfr=spider&for=pc
+
+### 2026-12-08 14:40:47 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:47
+- tokens：输入 697（缓存命中 256）/ 输出 37
+- 费用：¥0.000594（标准时段）
+- 关联：raw_id=544
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax开源MFlashKV降低KV Cache成本｜MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。  【候选报道】 MiniMax 开源 MFlashKV,全国产 SSD 方案可降低约 99.4% 的成本｜ MiniMax M4 推理时最占显存的不是模型权重,是 KV Cache。上下文越长,这块内存涨得越凶,而且它得一直待在 HBM 里——HBM 是所有内存里最贵的那种。 MiniMax 开源了 MFlashKV,做的事很简单:把KV Cache 的一部分搬到 NVMe SSD 上,让加速器直 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax开源MFlashKV，同一动作，媒体详述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:40:52 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:40:52
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://www.oschina.net/news/504123/minimax-mflashkv
+
+### 2026-12-08 14:40:52 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:52
+- tokens：输入 1272（缓存命中 256）/ 输出 34
+- 费用：¥0.001157（标准时段）
+- 关联：raw_id=544
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax开源MFlashKV降低KV Cache成本｜MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。  【候选报道】 MiniMax 开源 MFlashKV,全国产 SSD 方案可降低约 99.4% 的成本｜OSC 公众号  硬核 + 嬉笑怒骂  OSC 微博  技术圈大 V 出没  OSC 视频号  AI 百科  OSC 今日头条  微头条显行业百态  LFOSSA 公众号  LF 开源软件学园  模力方舟公众号  大模型托管平台  Gitee 服务号  研发管理解决方案  开源中国社区APP， …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax开源MFlashKV，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:40:53 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:53
+- tokens：输入 698（缓存命中 256）/ 输出 37
+- 费用：¥0.000595（标准时段）
+- 关联：raw_id=544
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax开源MFlashKV降低KV Cache成本｜MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。  【候选报道】 MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本｜MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本 MiniMax正式开源MiniMax M4所依赖的高性能加速基础组件MFlashKV。该方案面向稀疏注意力大模型推理,在PD分离架构上实现Decoding侧基于SSD的动态KV加载,使KV Cache不再完全受制于高带宽显存容量,为长上下文 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax开源同一组件MFlashKV，候选为种子事件的详细版本", "confidence": 0.95}
+
+### 2026-12-08 14:40:57 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:40:57
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：http://baijiahao.baidu.com/s?id=1883973066174880966&wfr=spider&for=pc
+
+### 2026-12-08 14:40:58 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:58
+- tokens：输入 936（缓存命中 256）/ 输出 36
+- 费用：¥0.000829（标准时段）
+- 关联：raw_id=544
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax开源MFlashKV降低KV Cache成本｜MiniMax开源MFlashKV，将KV Cache从HBM转移至SSD，存储成本降低约99.4%，推理速度几乎不受影响。  【候选报道】 MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本｜MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本  AIbase基地  2026-12-08 10:25福建游戏领域创作者  关注  导读  长上下文推理中KV缓存占用显存一直是成本难题，MFlashKV尝试用SSD承接部分压力。在MiniMax M4实验中，其性能与全显存方案一致，按20 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax开源同一组件MFlashKV，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:40:59 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:40:59
+- tokens：输入 834（缓存命中 256）/ 输出 90
+- 费用：¥0.000943（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：MiniMax开源MFlashKV:用国产SSD将KV Cache成本降低约99%,已适配华为昇腾950DT 正文： MiniMax开源MFlashKV：用国产SSD将KV Cache成本降低约99%，已适配华为昇腾950DT  科创板日报  2026-12-08 07:41财联社旗下财经账号  关注  财联社12月8日讯，昨日晚间，MiniMax宣布正式开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV，可以实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写能力。  据介绍，稀疏注意力机制是目前大模型常见的加速方式，它让 …
+- 回答：{"topic":"MiniMax开源SSD KV缓存加速组件","entities":["MiniMax","MFlashKV","华为昇腾950DT","MiniMax M4","NVMe SSD"],"key_claim":"MiniMax开源MFlashKV，用国产SSD将KV Cache成本降低约99.4%，已适配华为昇腾950DT。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:41:00 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:00
+- tokens：输入 1189（缓存命中 256）/ 输出 95
+- 费用：¥0.001318（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：KV缓存成本大砍99%!Minimax开源MFlashKV 国产SSD成关键角色 正文： KV缓存成本大砍99%！Minimax开源MFlashKV 国产SSD成关键角色  财联社  2026-12-08 09:53财联社官方账号  关注  《科创板日报》12月8日讯 12月3日发布模型Minimax M4之后，Minimax又在12月7日晚间宣布正式开源M4依赖的高性能加速基础组件MFlashKV，可以实现加速器直接发起的远端NVMe SSD中KVBlock异步读写能力。  Minimax开源MFlashKV方案中为长上下文推理开发的远端NVMe SSD读写引擎 …
+- 回答：{"topic":"Minimax开源KV缓存加速组件MFlashKV","entities":["Minimax","MFlashKV","MiniMax M4","华为昇腾950DT","MSA2"],"key_claim":"Minimax开源MFlashKV，用国产SSD承载KV缓存，成本降低约99.4%，并已适配昇腾950DT。","event_type":"产品上线","importance":4,"relevance":0.95}
+
+### 2026-12-08 14:41:01 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:01
+- tokens：输入 945（缓存命中 256）/ 输出 86
+- 费用：¥0.001038（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：MiniMax(00100)开源MFlashKV:用国产SSD将KV Cache成本降低约99% 正文： MiniMax(00100)开源MFlashKV：用国产SSD将KV Cache成本降低约99%  金融界  2026-12-08 13:22北京富华创新科技发展有限责任公司官方账号  关注  12月7日，MiniMax(00100)开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV，可以实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写能力。  稀疏注意力机制是目前大模型常见的加速方式。MFlashKV 作为完整的生 …
+- 回答：{"topic":"MiniMax开源MFlashKV降低KV Cache成本","entities":["MiniMax","MFlashKV","MiniMax M4","华为昇腾950DT","NVMe SSD"],"key_claim":"MiniMax开源MFlashKV，用国产SSD实现KV Cache远端读写，成本降低约99.4%。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:41:02 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:02
+- tokens：输入 836（缓存命中 256）/ 输出 86
+- 费用：¥0.000929（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：MiniMax重大宣布!开源MFlashKV,国产存储可降本99% 正文： MiniMax重大宣布！开源MFlashKV，国产存储可降本99％  大河财立方  2026-12-08 08:26北京河南大河财立方传媒控股官方账号  关注  【大河财立方消息】12月7日晚间，MiniMax宣布正式开源MiniMax M4依赖的高性能加速基础组件MFlashKV，可以实现加速器直接发起的远端NVMe SSD中KVBlock异步读写能力。  稀疏注意力机制是目前大模型常见的加速方式，它让KVCache有了冷热之分，而MFlashKV作为完整的生产级解决方案，在PD分离架构 …
+- 回答：{"topic":"MiniMax开源MFlashKV存储组件","entities":["MiniMax","MFlashKV","MiniMax M4","华为昇腾950DT","NVMe SSD"],"key_claim":"MiniMax开源MFlashKV，实现SSD动态KV加载，全国产SSD方案降本约99.4%。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:41:03 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:03
+- tokens：输入 1810（缓存命中 256）/ 输出 86
+- 费用：¥0.001903（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：MiniMax 开源 MFlashKV,全国产 SSD 方案可降低约 99.4% 的成本 正文： OSC 公众号  硬核 + 嬉笑怒骂  OSC 微博  技术圈大 V 出没  OSC 视频号  AI 百科  OSC 今日头条  微头条显行业百态  LFOSSA 公众号  LF 开源软件学园  模力方舟公众号  大模型托管平台  Gitee 服务号  研发管理解决方案  开源中国社区APP，探索开源与AI的边界  iOS/Android  0  0  0  # MiniMax 开源 MFlashKV，全国产 SSD 方案可降低约 99.4% 的成本  来源：OSCH …
+- 回答：{"topic":"MiniMax开源MFlashKV存储方案","entities":["MiniMax","MFlashKV","M4","NVMe SSD","昇腾950DT"],"key_claim":"MiniMax开源MFlashKV，将KV Cache冷数据卸载至国产NVMe SSD，宣称可降低约99.4%成本。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:41:04 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:04
+- tokens：输入 934（缓存命中 256）/ 输出 90
+- 费用：¥0.001043（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本 正文： MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本  AIbase基地  2026-12-08 10:25福建游戏领域创作者  关注  导读  长上下文推理中KV缓存占用显存一直是成本难题，MFlashKV尝试用SSD承接部分压力。在MiniMax M4实验中，其性能与全显存方案一致，按2026年11月单价计算可降低约99.4%成本，文章围绕这一方案的具体机制与硬件适配展开。  内容由AI智能生成  有用  MiniMax正式开源MiniMax M4所依赖的高性能加 …
+- 回答：{"topic":"MiniMax开源SSD卸载KV缓存组件","entities":["MiniMax","MFlashKV","MiniMax M4","华为昇腾950DT","NVMe SSD"],"key_claim":"MiniMax开源MFlashKV，用SSD承接KV缓存，实验性能与全显存一致且成本降低约99.4%。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:41:09 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:09
+- tokens：输入 688（缓存命中 128）/ 输出 36
+- 费用：¥0.000707（标准时段）
+- 关联：raw_id=777
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【候选报道】 M4引爆MiniMax股价,全模态战略是先手优势还是研发包袱?｜ 12月3日晚,MiniMax发布新一代原生多模态旗舰模型M4。次日,其股价盘中一度涨超47%,最终收涨17.19%。 今年上半年,同样于年初登陆港交所的智谱和MiniMax,在资本市场上的表现一度明显分化。前者凭借GLM-5.2在Coding领域的两眼表现受到资本追捧,后者却遭遇股价回落、模型竞争承压。12月6日,MiniMax创始人兼CEO闫俊杰在2026伙伴日上,也坦承 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax发布M4模型，候选为同一发布事件的后续报道", "confidence": 0.95}
+
+### 2026-12-08 14:41:10 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:10
+- tokens：输入 1212（缓存命中 256）/ 输出 36
+- 费用：¥0.001105（标准时段）
+- 关联：raw_id=777
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【候选报道】 M4引爆MiniMax股价,全模态战略是先手优势还是研发包袱?｜文｜壹览商业 李彦 12月3日晚，MiniMax发布新一代原生多模态旗舰模型M4。次日，其股价盘中一度涨超47%，最终收涨17.19%。 今年上半年，同样于年初登陆港交所的智谱和MiniMax，在资本市场上的表现一度明显分化。前者凭借GLM-5.2在Coding领域的两眼表现受到资本追捧，后者却遭遇股价回落、模型竞争承压。12月6日，MiniMax创始人兼CEO闫俊杰在202 …
+- 回答：{"relation": "same_thread", "reason": "候选报道围绕M4发布后的股价与战略讨论，属同一线索后续", "confidence": 0.9}
+
+### 2026-12-08 14:41:11 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:11
+- tokens：输入 709（缓存命中 256）/ 输出 37
+- 费用：¥0.000606（标准时段）
+- 关联：raw_id=777
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【候选报道】 刚刚,MiniMax闫俊杰披露:M4成本还要降,Harness很快开源,将发最大安全模型｜ 智东西12月6日报道,今天,在MiniMax备受关注的新旗舰模型M4发布后三天,MiniMax创始人兼CEO闫俊杰首次对外,围绕市场对M4模型的反馈进行了第一时间回应,并披露了诸多背后研发细节。 就在本周四,12月3日,MiniMax发布新一代大模型MiniMax M4,该模型有2.74万亿参数,在编程、专业知识、RSI、芯片设计、金融和商业、设计 …
+- 回答：{"relation": "same_thread", "reason": "同一主体MiniMax的M4模型，候选为发布后的后续回应与进展", "confidence": 0.9}
+
+### 2026-12-08 14:41:25 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:41:25
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1883975243225953869&wfr=spider&for=pc
+
+### 2026-12-08 14:41:25 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:25
+- tokens：输入 1250（缓存命中 256）/ 输出 37
+- 费用：¥0.001147（标准时段）
+- 关联：raw_id=777
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【候选报道】 刚刚,MiniMax闫俊杰披露:M4成本还要降,Harness很快开源,将发最大安全模型｜刚刚，MiniMax闫俊杰披露：M4成本还要降，Harness很快开源，将发最大安全模型  智东西  2026-12-08 11:00北京优质科技领域创作者  关注  智东西（公众号：zhidxcom） 作者 | 王涵 编辑 | 李水青  智东西12月6日报道，今天，在MiniMax备受关注的新旗舰模型M4发布后三天，MiniMax创始人兼CEO闫俊 …
+- 回答：{"relation": "same_thread", "reason": "同一主体MiniMax的M4模型，候选为发布后的后续回应与进展", "confidence": 0.95}
+
+### 2026-12-08 14:41:26 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:26
+- tokens：输入 708（缓存命中 256）/ 输出 34
+- 费用：¥0.000593（标准时段）
+- 关联：raw_id=777
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【候选报道】 M4 为 MiniMax 扭转口碑,帮助公司在激烈大模型赛道争取新发展窗口｜ MiniMax 在 M3 阶段曾遭遇市场质疑,产品定价、能力表现受到较多讨论,市场对它后续竞争力产生担忧;12 月 3 日发布的原生多模态混合专家模型 M4,凭借评测成绩、异构算力适配能力重新回到国产大模型第一梯队讨论,被市场解读为给 MiniMax “续命”。M4 总参数 2.74 万亿、单 Token 激活 660 亿参数、支持百万 Token 上下文,在编 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax发布同一模型M4，候选为详细报道", "confidence": 0.95}
+
+### 2026-12-08 14:41:27 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:27
+- tokens：输入 1310（缓存命中 256）/ 输出 34
+- 费用：¥0.001195（标准时段）
+- 关联：raw_id=777
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【候选报道】 M4 为 MiniMax 扭转口碑,帮助公司在激烈大模型赛道争取新发展窗口｜MiniMax 在 M3 阶段曾遭遇市场质疑，产品定价、能力表现受到较多讨论，市场对它后续竞争力产生担忧；12 月 3 日发布的原生多模态混合专家模型 M4，凭借评测成绩、异构算力适配能力重新回到国产大模型第一梯队讨论，被市场解读为给 MiniMax “续命”。M4 总参数 2.74 万亿、单 Token 激活 660 亿参数、支持百万 Token 上下文，在编程 …
+- 回答：{"relation": "same_event", "reason": "候选报道是对MiniMax发布M4同一事件的解读与转述", "confidence": 0.95}
+
+### 2026-12-08 14:41:28 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:28
+- tokens：输入 716（缓存命中 256）/ 输出 39
+- 费用：¥0.000621（标准时段）
+- 关联：raw_id=777
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【候选报道】 MiniMax M4做了一次反向创新,闫俊杰是如何带它逆袭的?｜ 带领MiniMax逆袭的,是MiniMax最新发布的旗舰模型M4。官方评测显示,M4在编程、芯片设计、金融和商业等多项任务上跻身国内及开源模型前沿。 资本市场也给出正向反馈。M4发布后公司股价连续走强,截至12月7日港股收盘,报173.8港元/股,涨幅超50%。 图源MiniMax官网 过去一年,国产算力供给收紧,要追赶海外旗舰模型的多模态能力,国产大模型厂商就要持续加码高 …
+- 回答：{"relation": "same_event", "reason": "候选报道是对MiniMax发布M4模型的详细解读与后续市场反应，属同一事件", "confidence": 0.95}
+
+### 2026-12-08 14:41:41 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:41:41
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1883972956397410455&wfr=spider&for=pc
+
+### 2026-12-08 14:41:42 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:42
+- tokens：输入 1271（缓存命中 256）/ 输出 38
+- 费用：¥0.001172（标准时段）
+- 关联：raw_id=777
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【候选报道】 MiniMax M4做了一次反向创新,闫俊杰是如何带它逆袭的?｜MiniMax M4做了一次反向创新，闫俊杰是如何带它逆袭的？  连线Insight  2026-12-08 10:23上海上海埃恩链信息技术有限公司,鲲鹏计划获奖作者  关注  文/王慧莹 窦文雪  编辑/子夜  “过去一年有点像一部短剧，可能演了好几集。”  12月6日，MiniMax创始人闫俊杰在MiniMax 2026伙伴日上复盘过去一年，如此感慨。  这部“短剧”的 …
+- 回答：{"relation": "same_thread", "reason": "候选报道是对同一M4模型发布的深度解读与后续反响，非同一批次动作", "confidence": 0.85}
+
+### 2026-12-08 14:41:43 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:43
+- tokens：输入 555（缓存命中 256）/ 输出 36
+- 费用：¥0.000448（标准时段）
+- 关联：raw_id=777
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【候选报道】 MiniMax M4模型上架百度词元所｜MiniMax M4模型上架百度词元所 12月4日,MiniMax新模型M4已正式上线百度词元所模型市场。据了解,百度词元所已与MiniMax开展深度合作,开发者在词元所上接入原厂供应资源,享受可信、可靠的模型服务。 据MiniMax官方介绍,M4是一个拥有2.74万亿参数、单Token激活660亿参数、支持百万Token上下文的原生多模态模型。在编程、专业知识、RSI、芯片设计、金融和商业、设计( …
+- 回答：{"relation": "same_thread", "reason": "同一模型M4，前者发布，后者上架平台，属后续进展", "confidence": 0.9}
+
+### 2026-12-08 14:41:44 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:44
+- tokens：输入 731（缓存命中 256）/ 输出 37
+- 费用：¥0.000628（标准时段）
+- 关联：raw_id=777
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【候选报道】 MiniMax 闫俊杰复盘:内部给 M4 打分不及格,模型 RL 仅用两成算力｜MiniMax 闫俊杰复盘:内部给 M4 打分不及格,模型 RL 仅用两成算力 "(M4)可能是国内最好的模型。" 在上海西岸的伙伴日现场,MiniMax 创始人兼 CEO 闫俊杰不止一次笑着说出这句话。他语气松弛,带着打完一场硬仗后的笃定,比两年前开放日演讲时更添了几分底气。 有意思的是,当外界的目光仍聚焦于刚刚发布的 M4 的性能与推理成本时,这位 37  …
+- 回答：{"relation": "same_thread", "reason": "同一主体MiniMax的M4模型，候选为发布后的复盘与后续披露", "confidence": 0.9}
+
+### 2026-12-08 14:41:45 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:45
+- tokens：输入 1298（缓存命中 256）/ 输出 46
+- 费用：¥0.001231（标准时段）
+- 关联：raw_id=777
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【候选报道】 MiniMax 闫俊杰复盘:内部给 M4 打分不及格,模型 RL 仅用两成算力｜"（M4）可能是国内最好的模型。" 在上海西岸的伙伴日现场，MiniMax 创始人兼 CEO 闫俊杰不止一次笑着说出这句话。他语气松弛，带着打完一场硬仗后的笃定，比两年前开放日演讲时更添了几分底气。 有意思的是，当外界的目光仍聚焦于刚刚发布的 M4 的性能与推理成本时，这位 37 岁的掌舵人却透露了两个耐人寻味的数字。 在 MiniMax 内部的评价体系里，M …
+- 回答：{"relation": "same_thread", "reason": "同一主体MiniMax的M4模型，种子为发布，候选为发布后复盘与内部评价，属同一线索后续", "confidence": 0.9}
+
+### 2026-12-08 14:41:45 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:45
+- tokens：输入 693（缓存命中 256）/ 输出 36
+- 费用：¥0.000586（标准时段）
+- 关联：raw_id=777
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【候选报道】 MiniMax发布原生多模态旗舰模型M4｜MiniMax发布原生多模态旗舰模型M4 中国青年报客户端讯(中青报·中青网记者 王烨捷 实习生 郭晓蕊)12月3日,通用人工智能公司MiniMax发布新一代原生多模态旗舰模型M4。M4拥有2.74万亿总参数,单Token可以激活660亿参数,支持百万Token上下文及原生多模态能力。值得一提的是,该模式是在使用国产芯片的情况下实现的,MiniMax对国产芯片进行推理部署与优化,探索出了一条全新技 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax发布同一款M4模型，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:41:49 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:41:49
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1883625134833896031&wfr=spider&for=pc
+
+### 2026-12-08 14:41:50 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:50
+- tokens：输入 804（缓存命中 256）/ 输出 36
+- 费用：¥0.000697（标准时段）
+- 关联：raw_id=777
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【候选报道】 MiniMax发布原生多模态旗舰模型M4｜MiniMax发布原生多模态旗舰模型M4  中国青年报  2026-12-04 14:15中国青年报社官方账号  关注  中国青年报客户端讯（中青报·中青网记者 王烨捷 实习生 郭晓蕊）12月3日，通用人工智能公司MiniMax发布新一代原生多模态旗舰模型M4。M4拥有2.74万亿总参数，单Token可以激活660亿参数，支持百万Token上下文及原生多模态能力。值得一提的是，该模式是在使用国产芯 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax发布同一款M4模型，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:41:51 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:51
+- tokens：输入 635（缓存命中 256）/ 输出 36
+- 费用：¥0.000528（标准时段）
+- 关联：raw_id=777
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【候选报道】 国产大模型再迎新进展MiniMaxM4发布｜ 12月3日,MiniMax发布新一代原生多模态旗舰模型M4。M4拥有2.74万亿总参数,单Token激活660亿参数,支持百万Token上下文及原生多模态能力,在编程、Computer Use、金融和芯片设计等多项任务中处于旗舰模型领先水平,并于针对真实软件工程、端到端 Web开发和模型后训练等能力考核的多项评测榜单中均斩获开源模型第一。 同时,通过对国产芯片进行推理部署与优化,MiniMax …
+- 回答：{"relation": "same_event", "reason": "均为MiniMax发布M4模型，参数与上下文一致，属同一事件", "confidence": 0.98}
+
+### 2026-12-08 14:41:54 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:41:54
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1883647494019185751&wfr=spider&for=pc
+
+### 2026-12-08 14:41:55 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:55
+- tokens：输入 1730（缓存命中 256）/ 输出 81
+- 费用：¥0.001803（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：M4引爆MiniMax股价,全模态战略是先手优势还是研发包袱? 正文： 文｜壹览商业 李彦 12月3日晚，MiniMax发布新一代原生多模态旗舰模型M4。次日，其股价盘中一度涨超47%，最终收涨17.19%。 今年上半年，同样于年初登陆港交所的智谱和MiniMax，在资本市场上的表现一度明显分化。前者凭借GLM-5.2在Coding领域的两眼表现受到资本追捧，后者却遭遇股价回落、模型竞争承压。12月6日，MiniMax创始人兼CEO闫俊杰在2026伙伴日上，也坦承了上一代旗舰模型M3的研发失利。 但随着原生多模态加速成为通用大模型的主流技术路线，曾经相对独立的通用 …
+- 回答：{"topic":"MiniMax发布M4多模态模型","entities":["MiniMax","M4","闫俊杰","M3","GLM-5.2"],"key_claim":"12月3日MiniMax发布原生多模态旗舰模型M4，次日股价收涨17.19%。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:41:56 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:56
+- tokens：输入 1810（缓存命中 256）/ 输出 79
+- 费用：¥0.001875（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：刚刚,MiniMax闫俊杰披露:M4成本还要降,Harness很快开源,将发最大安全模型 正文： 刚刚，MiniMax闫俊杰披露：M4成本还要降，Harness很快开源，将发最大安全模型  智东西  2026-12-08 11:00北京优质科技领域创作者  关注  智东西（公众号：zhidxcom） 作者 | 王涵 编辑 | 李水青  智东西12月6日报道，今天，在MiniMax备受关注的新旗舰模型M4发布后三天，MiniMax创始人兼CEO闫俊杰首次对外，围绕市场对M4模型的反馈进行了第一时间回应，并披露了诸多背后研发细节。  就在本周四，12月3日，MiniM …
+- 回答：{"topic":"MiniMax披露M4技术细节与开源计划","entities":["MiniMax","闫俊杰","MiniMax M4","Harness","H3"],"key_claim":"闫俊杰称M4成本将继续下降，Harness很快开源，并将发布最大安全模型。","event_type":"观点评论","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:41:57 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:57
+- tokens：输入 1386（缓存命中 256）/ 输出 84
+- 费用：¥0.001471（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：M4 为 MiniMax 扭转口碑,帮助公司在激烈大模型赛道争取新发展窗口 正文： MiniMax 在 M3 阶段曾遭遇市场质疑，产品定价、能力表现受到较多讨论，市场对它后续竞争力产生担忧；12 月 3 日发布的原生多模态混合专家模型 M4，凭借评测成绩、异构算力适配能力重新回到国产大模型第一梯队讨论，被市场解读为给 MiniMax “续命”。M4 总参数 2.74 万亿、单 Token 激活 660 亿参数、支持百万 Token 上下文，在编程、Web 开发、金融、芯片设计等任务上拿到多项开源模型第一，同时重点适配国产异构算力，在昇腾、平头哥芯片上做推理优化；消 …
+- 回答：{"topic":"MiniMax发布M4多模态模型","entities":["MiniMax","M4","M3","昇腾","平头哥"],"key_claim":"MiniMax发布原生多模态MoE模型M4，总参数2.74万亿，单Token激活660亿，支持百万Token上下文。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:41:58 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:58
+- tokens：输入 1835（缓存命中 256）/ 输出 83
+- 费用：¥0.001916（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：MiniMax M4做了一次反向创新,闫俊杰是如何带它逆袭的? 正文： MiniMax M4做了一次反向创新，闫俊杰是如何带它逆袭的？  连线Insight  2026-12-08 10:23上海上海埃恩链信息技术有限公司,鲲鹏计划获奖作者  关注  文/王慧莹 窦文雪  编辑/子夜  “过去一年有点像一部短剧，可能演了好几集。”  12月6日，MiniMax创始人闫俊杰在MiniMax 2026伙伴日上复盘过去一年，如此感慨。  这部“短剧”的剧情密度远超想象。从行业算力格局的调整，到技术路线的转向，再到新品迭代的高光，MiniMax堪称国产大模型突围的样本。  …
+- 回答：{"topic":"MiniMax发布旗舰模型M4","entities":["MiniMax","M4","闫俊杰","华为昇腾950DT","MSA2"],"key_claim":"MiniMax发布旗舰模型M4，总参数2.74万亿、激活660亿，多项评测居开源模型前列。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:41:59 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:41:59
+- tokens：输入 1848（缓存命中 256）/ 输出 74
+- 费用：¥0.001893（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：MiniMax 闫俊杰复盘:内部给 M4 打分不及格,模型 RL 仅用两成算力 正文： "（M4）可能是国内最好的模型。" 在上海西岸的伙伴日现场，MiniMax 创始人兼 CEO 闫俊杰不止一次笑着说出这句话。他语气松弛，带着打完一场硬仗后的笃定，比两年前开放日演讲时更添了几分底气。 有意思的是，当外界的目光仍聚焦于刚刚发布的 M4 的性能与推理成本时，这位 37 岁的掌舵人却透露了两个耐人寻味的数字。 在 MiniMax 内部的评价体系里，M4 目前只拿到了 50 分。 此外，这一轮强化学习仅使用了全公司 20% 的算力，下一代模型计划将这一比例提升至 50% …
+- 回答：{"topic":"MiniMax复盘M4模型研发","entities":["MiniMax","M4","闫俊杰","M3","H3"],"key_claim":"MiniMax内部给M4打分50分，强化学习仅用全公司20%算力。","event_type":"观点评论","importance":3,"relevance":0.8}
+
+### 2026-12-08 14:42:00 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:00
+- tokens：输入 812（缓存命中 256）/ 输出 96
+- 费用：¥0.000945（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：MiniMax发布原生多模态旗舰模型M4 正文： MiniMax发布原生多模态旗舰模型M4  中国青年报  2026-12-04 14:15中国青年报社官方账号  关注  中国青年报客户端讯（中青报·中青网记者 王烨捷 实习生 郭晓蕊）12月3日，通用人工智能公司MiniMax发布新一代原生多模态旗舰模型M4。M4拥有2.74万亿总参数，单Token可以激活660亿参数，支持百万Token上下文及原生多模态能力。值得一提的是，该模式是在使用国产芯片的情况下实现的，MiniMax对国产芯片进行推理部署与优化，探索出了一条全新技术路径。  解决更前沿更复杂的问题需要不 …
+- 回答：{"topic":"MiniMax发布多模态模型M4","entities":["MiniMax","M4","华为昇腾950DT","阿里平头哥真武M890","英伟达GB300"],"key_claim":"MiniMax发布原生多模态旗舰模型M4，总参数2.74万亿，支持百万Token上下文，并在国产芯片上完成推理部署。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:42:03 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:03
+- tokens：输入 720（缓存命中 128）/ 输出 37
+- 费用：¥0.000743（标准时段）
+- 关联：raw_id=776
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。  【候选报道】 高端算力受限,国产模型如何逼近海外前沿?MiniMax发布开源旗舰M4｜MiniMax发布开源旗舰M4 近日,徐汇人工智能企业MiniMax(稀宇科技)发布新一代原生多模态旗舰模型M4。模型总参数达2.74万亿,每次生成只激活其中660亿参数,支持百万Token超长上下文,可统一理解和生成文本、图像等多种信息。在编程、智能体操作、金融、芯片设计等任务上达到旗舰水平;在真实软件工程、端到端网页开发、模型后训练等评测中,M …
+- 回答：{"relation": "same_event", "reason": "候选报道是对MiniMax发布M4旗舰模型的详细转述，主体动作一致", "confidence": 0.95}
+
+### 2026-12-08 14:42:04 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:04
+- tokens：输入 1077（缓存命中 256）/ 输出 37
+- 费用：¥0.000974（标准时段）
+- 关联：raw_id=776
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。  【候选报道】 高端算力受限,国产模型如何逼近海外前沿?MiniMax发布开源旗舰M4｜近日，徐汇人工智能企业MiniMax（稀宇科技）发布新一代原生多模态旗舰模型M4。模型总参数达2.74万亿，每次生成只激活其中660亿参数，支持百万Token超长上下文，可统一理解和生成文本、图像等多种信息。在编程、智能体操作、金融、芯片设计等任务上达到旗舰水平；在真实软件工程、端到端网页开发、模型后训练等评测中，M4均位列开源模型第一。 图表展示 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax发布同一款M4模型，候选为媒体详细转述", "confidence": 0.97}
+
+### 2026-12-08 14:42:05 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:05
+- tokens：输入 720（缓存命中 512）/ 输出 38
+- 费用：¥0.000370（标准时段）
+- 关联：raw_id=776
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。  【候选报道】 高端算力受限,国产模型如何逼近海外前沿?MiniMax发布开源旗舰M4｜MiniMax发布开源旗舰M4 近日,徐汇人工智能企业MiniMax(稀宇科技)发布新一代原生多模态旗舰模型M4。模型总参数达2.74万亿,每次生成只激活其中660亿参数,支持百万Token超长上下文,可统一理解和生成文本、图像等多种信息。在编程、智能体操作、金融、芯片设计等任务上达到旗舰水平;在真实软件工程、端到端网页开发、模型后训练等评测中,M …
+- 回答：{"relation": "same_event", "reason": "均为MiniMax发布M4旗舰模型，参数与上下文一致，属同一发布事件", "confidence": 0.97}
+
+### 2026-12-08 14:42:08 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:42:08
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：http://baijiahao.baidu.com/s?id=1883969646957272429&wfr=spider&for=pc
+
+### 2026-12-08 14:42:10 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:10
+- tokens：输入 1127（缓存命中 384）/ 输出 33
+- 费用：¥0.000883（标准时段）
+- 关联：raw_id=776
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。  【候选报道】 高端算力受限,国产模型如何逼近海外前沿?MiniMax发布开源旗舰M4｜近日，徐汇人工智能企业MiniMax（稀宇科技）发布新一代原生多模态旗舰模型M4。模型总参数达2.74万亿，每次生成只激活其中660亿参数，支持百万Token超长上下文，可统一理解和生成文本、图像等多种信息。在编程、智能体操作、金融、芯片设计等任务上达到旗舰水平；在真实软件工程、端到端网页开发、模型后训练等评测中，M4均位列开源模型第一。  图表展 …
+- 回答：{"relation": "same_event", "reason": "均为MiniMax发布M4旗舰模型，参数与上下文一致", "confidence": 0.97}
+
+### 2026-12-08 14:42:10 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:10
+- tokens：输入 523（缓存命中 256）/ 输出 35
+- 费用：¥0.000412（标准时段）
+- 关联：raw_id=776
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。  【候选报道】 MiniMax正在讲一个更大的故事｜MiniMax这次发布M4,恰好踩中了几个市场关注的方向。 尤其是一个问题:在高端算力资源并不充裕的情况下,国产大模型还能不能继续往前走? M4给出了一个值得关注的答案。 01 2.74万亿参数,实际只调用660亿 先看M4最引人注意的参数。 总参数量2.74万亿,实际激活参数约660亿。这意味着,模型虽然拥有庞大的参数规模,但每次处理任务时,并不需要全部参数同时参与计算。
+- 回答：{"relation": "same_event", "reason": "候选报道是对MiniMax发布M4的详细解读，属同一事件", "confidence": 0.95}
+
+### 2026-12-08 14:42:14 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:42:14
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1883994031205484832&wfr=spider&for=pc
+
+### 2026-12-08 14:42:14 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:14
+- tokens：输入 1223（缓存命中 256）/ 输出 35
+- 费用：¥0.001112（标准时段）
+- 关联：raw_id=776
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。  【候选报道】 MiniMax正在讲一个更大的故事｜MiniMax正在讲一个更大的故事  阿尔法工场  2026-12-08 15:58北京北京凯金阿尔法科技有限责任公司官方账号  关注  导读  MiniMax发布2.74万亿参数开源模型M4，实际每Token仅调用约660亿参数，并已适配国产芯片。文章拆解其技术路线、商业化收入与股价反应，回答国产大模型如何在算力受限下同时压低成本、推进落地。  内容由AI智能生成  有用  导语： …
+- 回答：{"relation": "same_event", "reason": "候选报道是对MiniMax发布M4同一事件的深度解读与转述", "confidence": 0.95}
+
+### 2026-12-08 14:42:15 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:15
+- tokens：输入 721（缓存命中 256）/ 输出 30
+- 费用：¥0.000590（标准时段）
+- 关联：raw_id=776
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。  【候选报道】 MiniMax M4,如何向有限的算力要更多智能?｜ 12月4日,MiniMax发布新一代旗舰模型MiniMax-M4。M4采用原生多模态混合专家(MoE)架构,支持文本、图像和视频输入,上下文窗口达100万Token,模型权重即将开放。 从M3到M4,模型的总参数量扩大到原来的6.4倍。具体到每个Token,实际参与计算的参数也从230亿增至660亿,接近上一代的3倍。 M4的热度在发布之前就已经开始了。12月3日上 …
+- 回答：{"relation": "same_event", "reason": "均为MiniMax发布M4模型的同一事件报道", "confidence": 0.98}
+
+### 2026-12-08 14:42:19 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:42:19
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1883770312877452956&wfr=spider&for=pc
+
+### 2026-12-08 14:42:20 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:20
+- tokens：输入 1320（缓存命中 256）/ 输出 38
+- 费用：¥0.001221（标准时段）
+- 关联：raw_id=776
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。  【候选报道】 MiniMax M4,如何向有限的算力要更多智能?｜MiniMax M4，如何向有限的算力要更多智能？  人人都是产品经理  2026-12-05 14:32聚力星信息咨询（深圳）有限公司  关注  MiniMax M4 发布前被捧成国模之光，发布后口碑反转：有用户把思考强度拉满做编程题，前13.6分钟，M4连一行代码都没写。作者拆开它的账本——总参扩大到 6.4 倍，靠稀疏注意力和国产芯片适配，回答一个问题：算力有限 …
+- 回答：{"relation": "same_event", "reason": "候选报道是对MiniMax M4发布的详细报道，与种子事件同一主体同一动作", "confidence": 0.95}
+
+### 2026-12-08 14:42:21 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:21
+- tokens：输入 703（缓存命中 256）/ 输出 40
+- 费用：¥0.000612（标准时段）
+- 关联：raw_id=776
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。  【候选报道】 MiniMax闫俊杰:M4好用但太贵?我们将开源更好的Harness｜MiniMax举办了一场“2026伙伴日”,创始人闫俊杰站在台上,用一场信息量密集的分享,把过去一年MiniMax经历的“跌宕起伏”摊开来讲。从年初的智能体模型探索,到研发受阻,再到几天前发布旗舰模型M4,他把这段历程比作“一部短剧”——“我们知道,AI的路还很长。” 12月7日,资本市场迅速给出反应:MiniMax股价上涨11.84%。这场以“In …
+- 回答：{"relation": "same_thread", "reason": "候选报道是M4发布后的伙伴日分享与后续评价，属同一线索的后续进展", "confidence": 0.9}
+
+### 2026-12-08 14:42:25 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:42:25
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1884010518185525279&wfr=spider&for=pc
+
+### 2026-12-08 14:42:25 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:25
+- tokens：输入 1253（缓存命中 256）/ 输出 34
+- 费用：¥0.001138（标准时段）
+- 关联：raw_id=776
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。  【候选报道】 MiniMax闫俊杰:M4好用但太贵?我们将开源更好的Harness｜MiniMax闫俊杰：M4好用但太贵？我们将开源更好的Harness  IT时报  2026-12-08 20:20上海IT时报官方账号  关注  IT时报记者 毛宇  12月6日的上海徐汇西岸，秋意未散。MiniMax举办了一场“2026伙伴日”，创始人闫俊杰站在台上，用一场信息量密集的分享，把过去一年MiniMax经历的“跌宕起伏”摊开来讲。从年 …
+- 回答：{"relation": "same_thread", "reason": "同一主体MiniMax，M4发布后的后续分享与开源计划", "confidence": 0.9}
+
+### 2026-12-08 14:42:26 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:26
+- tokens：输入 561（缓存命中 256）/ 输出 36
+- 费用：¥0.000454（标准时段）
+- 关联：raw_id=776
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。  【候选报道】 MiniMax M4模型上架百度词元所｜MiniMax M4模型上架百度词元所 12月4日,MiniMax新模型M4已正式上线百度词元所模型市场。据了解,百度词元所已与MiniMax开展深度合作,开发者在词元所上接入原厂供应资源,享受可信、可靠的模型服务。 据MiniMax官方介绍,M4是一个拥有2.74万亿参数、单Token激活660亿参数、支持百万Token上下文的原生多模态模型。在编程、专业知识、RSI、芯片设计 …
+- 回答：{"relation": "same_thread", "reason": "同一模型M4，前者发布，后者上架平台，属后续进展", "confidence": 0.9}
+
+### 2026-12-08 14:42:27 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:27
+- tokens：输入 1079（缓存命中 256）/ 输出 91
+- 费用：¥0.001192（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：高端算力受限,国产模型如何逼近海外前沿?MiniMax发布开源旗舰M4 正文： 近日，徐汇人工智能企业MiniMax（稀宇科技）发布新一代原生多模态旗舰模型M4。模型总参数达2.74万亿，每次生成只激活其中660亿参数，支持百万Token超长上下文，可统一理解和生成文本、图像等多种信息。在编程、智能体操作、金融、芯片设计等任务上达到旗舰水平；在真实软件工程、端到端网页开发、模型后训练等评测中，M4均位列开源模型第一。 图表展示M4在智能体操作、芯片设计等六项评测中的表现，M4在多项任务中拿下开源模型第一 在高端算力和存储受限的背景下，如何把大模型训练好、跑起来，是 …
+- 回答：{"topic":"MiniMax发布开源多模态模型M4","entities":["MiniMax","M4","华为昇腾950DT","阿里平头哥真武M890","MSA2"],"key_claim":"MiniMax发布总参数2.74万亿、激活660亿的开源多模态模型M4，多项评测位列开源第一。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:42:28 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:28
+- tokens：输入 1747（缓存命中 256）/ 输出 91
+- 费用：¥0.001860（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：MiniMax正在讲一个更大的故事 正文： MiniMax正在讲一个更大的故事  阿尔法工场  2026-12-08 15:58北京北京凯金阿尔法科技有限责任公司官方账号  关注  导读  MiniMax发布2.74万亿参数开源模型M4，实际每Token仅调用约660亿参数，并已适配国产芯片。文章拆解其技术路线、商业化收入与股价反应，回答国产大模型如何在算力受限下同时压低成本、推进落地。  内容由AI智能生成  有用  导语：中国大模型公司，能不能在算力受限的情况下，走出一条自己的技术和商业化道路？  12月3日晚，MiniMax发布新一代原生多模态开源旗舰模型M …
+- 回答：{"topic":"MiniMax发布开源多模态模型M4","entities":["MiniMax","M4","华为昇腾950DT","阿里平头哥真武M890","MoE"],"key_claim":"MiniMax发布2.74万亿参数开源模型M4，每Token实际激活约660亿参数，并已适配国产芯片。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:42:29 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:29
+- tokens：输入 1865（缓存命中 256）/ 输出 90
+- 费用：¥0.001974（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：MiniMax M4,如何向有限的算力要更多智能? 正文： MiniMax M4，如何向有限的算力要更多智能？  人人都是产品经理  2026-12-05 14:32聚力星信息咨询（深圳）有限公司  关注  MiniMax M4 发布前被捧成国模之光，发布后口碑反转：有用户把思考强度拉满做编程题，前13.6分钟，M4连一行代码都没写。作者拆开它的账本——总参扩大到 6.4 倍，靠稀疏注意力和国产芯片适配，回答一个问题：算力有限时，智能还能从哪里来。  MiniMax M4来了。  12月4日，MiniMax发布新一代旗舰模型MiniMax-M4。M4采用原生多模态 …
+- 回答：{"topic":"MiniMax发布M4旗舰模型","entities":["MiniMax","MiniMax-M4","MSA2","MFlashKV","昇腾950DT"],"key_claim":"MiniMax发布原生多模态MoE模型M4，总参数量扩至6.4倍，靠稀疏注意力与国产芯片适配提升效率。","event_type":"模型发布","importance":4,"relevance":0.95}
+
+### 2026-12-08 14:42:30 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:30
+- tokens：输入 1739（缓存命中 256）/ 输出 79
+- 费用：¥0.001804（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：MiniMax闫俊杰:M4好用但太贵?我们将开源更好的Harness 正文： MiniMax闫俊杰：M4好用但太贵？我们将开源更好的Harness  IT时报  2026-12-08 20:20上海IT时报官方账号  关注  IT时报记者 毛宇  12月6日的上海徐汇西岸，秋意未散。MiniMax举办了一场“2026伙伴日”，创始人闫俊杰站在台上，用一场信息量密集的分享，把过去一年MiniMax经历的“跌宕起伏”摊开来讲。从年初的智能体模型探索，到研发受阻，再到几天前发布旗舰模型M4，他把这段历程比作“一部短剧”——“我们知道，AI的路还很长。”  12月7日，资 …
+- 回答：{"topic":"MiniMax发布M4并计划开源Harness","entities":["MiniMax","闫俊杰","M4","H3","Harness"],"key_claim":"MiniMax发布2.7万亿参数旗舰模型M4，并计划开源优化推理成本的Harness框架。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:42:34 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:34
+- tokens：输入 720（缓存命中 128）/ 输出 35
+- 费用：¥0.000735（标准时段）
+- 关联：raw_id=778
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布多模态旗舰模型M4｜MiniMax发布原生多模态旗舰模型M4，总参数2.74万亿，单Token激活660亿，支持百万Token上下文。  【候选报道】 高端算力受限,国产模型如何逼近海外前沿?MiniMax发布开源旗舰M4｜MiniMax发布开源旗舰M4 近日,徐汇人工智能企业MiniMax(稀宇科技)发布新一代原生多模态旗舰模型M4。模型总参数达2.74万亿,每次生成只激活其中660亿参数,支持百万Token超长上下文,可统一理解和生成文本、图像等多种信息。在编程、智能体操作、金融、芯片设计等任务上达到旗舰水平;在真实软件工程、端到端网页开发、模型后训练等评测 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax发布同一款M4模型，参数与上下文一致", "confidence": 0.97}
+
+### 2026-12-08 14:42:34 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:42:34
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：http://baijiahao.baidu.com/s?id=1883969646957272429&wfr=spider&for=pc
+
+### 2026-12-08 14:42:35 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:35
+- tokens：输入 1127（缓存命中 256）/ 输出 33
+- 费用：¥0.001008（标准时段）
+- 关联：raw_id=778
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布多模态旗舰模型M4｜MiniMax发布原生多模态旗舰模型M4，总参数2.74万亿，单Token激活660亿，支持百万Token上下文。  【候选报道】 高端算力受限,国产模型如何逼近海外前沿?MiniMax发布开源旗舰M4｜近日，徐汇人工智能企业MiniMax（稀宇科技）发布新一代原生多模态旗舰模型M4。模型总参数达2.74万亿，每次生成只激活其中660亿参数，支持百万Token超长上下文，可统一理解和生成文本、图像等多种信息。在编程、智能体操作、金融、芯片设计等任务上达到旗舰水平；在真实软件工程、端到端网页开发、模型后训练等评测中，M4均位列开源模型第一。   …
+- 回答：{"relation": "same_event", "reason": "均为MiniMax发布M4模型的报道，参数与上下文一致", "confidence": 0.95}
+
+### 2026-12-08 14:42:36 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:36
+- tokens：输入 727（缓存命中 256）/ 输出 38
+- 费用：¥0.000628（标准时段）
+- 关联：raw_id=778
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布多模态旗舰模型M4｜MiniMax发布原生多模态旗舰模型M4，总参数2.74万亿，单Token激活660亿，支持百万Token上下文。  【候选报道】 模型重回前沿、自建八成基建、全员Founder Mode:MiniMax股价两周翻倍的背后｜8天后,新一代旗舰模型M4发布,次日盘中大涨超40%。 从参数规模、架构创新、国产算力适配到定价策略,国内外顶尖投行从各个角度对 M4 进行了"花式夸夸"。 “重回国模前沿”“多模态能力突出”“国产算力适配有望减轻高端芯片约束”等评价频频出现在国内机构研报中;摩根士丹利等海外投行亦指出,MiniMax重新追上了“3万亿参数 …
+- 回答：{"relation": "same_thread", "reason": "候选报道是M4发布后的市场反应与后续进展，属同一线索不同事件", "confidence": 0.9}
+
+### 2026-12-08 14:42:40 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:42:40
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：http://baijiahao.baidu.com/s?id=1883925310640382672&wfr=spider&for=pc
+
+### 2026-12-08 14:42:40 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:40
+- tokens：输入 1325（缓存命中 256）/ 输出 39
+- 费用：¥0.001230（标准时段）
+- 关联：raw_id=778
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布多模态旗舰模型M4｜MiniMax发布原生多模态旗舰模型M4，总参数2.74万亿，单Token激活660亿，支持百万Token上下文。  【候选报道】 模型重回前沿、自建八成基建、全员Founder Mode:MiniMax股价两周翻倍的背后｜模型重回前沿、自建八成基建、全员Founder Mode：MiniMax股价两周翻倍的背后  华尔街见闻  2026-12-07 21:46上海华尔街见闻官方账号  关注  过去两周，MiniMax的股价从低点一路狂飙。  11月25日，MiniMax股价一度跌至86.8港元，创下上市以来新低。8天后，新一代旗舰模型M4发 …
+- 回答：{"relation": "same_thread", "reason": "候选报道围绕M4发布后的股价与公司战略展开，属同一线索的后续进展", "confidence": 0.9}
+
+### 2026-12-08 14:42:41 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:41
+- tokens：输入 720（缓存命中 256）/ 输出 37
+- 费用：¥0.000617（标准时段）
+- 关联：raw_id=778
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布多模态旗舰模型M4｜MiniMax发布原生多模态旗舰模型M4，总参数2.74万亿，单Token激活660亿，支持百万Token上下文。  【候选报道】 MiniMax闫俊杰:这一年像演了“几集短剧”｜ 01、M4跃至国内大模型前沿 “我们过去这一年,有点像经历了一个短剧,演了好几集。”在12月6日MiniMax伙伴日上,公司创始人闫俊杰不禁发出感慨。 作为港股“大模型双雄”之一,MiniMax于12月3日发布了最新的旗舰大模型M4后,盘中涨幅一度达到21%。此前,它的股价一度在80多港元徘徊,几乎只有发行价的一半。截至12月7日收盘,公司股价上涨至173.80港 …
+- 回答：{"relation": "same_thread", "reason": "候选报道是M4发布后的后续进展与复盘，属同一线索不同事件", "confidence": 0.9}
+
+### 2026-12-08 14:42:45 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:42:45
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：http://baijiahao.baidu.com/s?id=1883911711793300509&wfr=spider&for=pc
+
+### 2026-12-08 14:42:46 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:46
+- tokens：输入 1246（缓存命中 256）/ 输出 38
+- 费用：¥0.001147（标准时段）
+- 关联：raw_id=778
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布多模态旗舰模型M4｜MiniMax发布原生多模态旗舰模型M4，总参数2.74万亿，单Token激活660亿，支持百万Token上下文。  【候选报道】 MiniMax闫俊杰:这一年像演了“几集短剧”｜MiniMax闫俊杰：这一年像演了“几集短剧”  财天COVER  2026-12-07 18:10北京  关注  01、M4跃至国内大模型前沿  “我们过去这一年，有点像经历了一个短剧，演了好几集。”在12月6日MiniMax伙伴日上，公司创始人闫俊杰不禁发出感慨。  作为港股“大模型双雄”之一，MiniMax于12月3日发布了最新的旗舰大模型M4后，盘中涨幅一度 …
+- 回答：{"relation": "same_thread", "reason": "候选报道围绕M4发布后的后续进展与创始人复盘，属同一线索不同事件", "confidence": 0.9}
+
+### 2026-12-08 14:42:47 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:47
+- tokens：输入 641（缓存命中 256）/ 输出 37
+- 费用：¥0.000538（标准时段）
+- 关联：raw_id=778
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布多模态旗舰模型M4｜MiniMax发布原生多模态旗舰模型M4，总参数2.74万亿，单Token激活660亿，支持百万Token上下文。  【候选报道】 国产大模型再迎新进展MiniMaxM4发布｜ 12月3日,MiniMax发布新一代原生多模态旗舰模型M4。M4拥有2.74万亿总参数,单Token激活660亿参数,支持百万Token上下文及原生多模态能力,在编程、Computer Use、金融和芯片设计等多项任务中处于旗舰模型领先水平,并于针对真实软件工程、端到端 Web开发和模型后训练等能力考核的多项评测榜单中均斩获开源模型第一。 同时,通过对国产芯片进行推理 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax发布同一款M4模型，候选为媒体详细转述", "confidence": 0.97}
+
+### 2026-12-08 14:42:47 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:42:47
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1883647494019185751&wfr=spider&for=pc
+
+### 2026-12-08 14:42:48 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:48
+- tokens：输入 1129（缓存命中 384）/ 输出 92
+- 费用：¥0.001121（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：高端算力受限,国产模型如何逼近海外前沿?MiniMax发布开源旗舰M4 正文： 近日，徐汇人工智能企业MiniMax（稀宇科技）发布新一代原生多模态旗舰模型M4。模型总参数达2.74万亿，每次生成只激活其中660亿参数，支持百万Token超长上下文，可统一理解和生成文本、图像等多种信息。在编程、智能体操作、金融、芯片设计等任务上达到旗舰水平；在真实软件工程、端到端网页开发、模型后训练等评测中，M4均位列开源模型第一。  图表展示M4在智能体操作、芯片设计等六项评测中的表现，M4在多项任务中拿下开源模型第一  在高端算力和存储受限的背景下，如何把大模型训练好、跑起来 …
+- 回答：{"topic":"MiniMax发布开源多模态旗舰模型M4","entities":["MiniMax","M4","华为昇腾950DT","阿里平头哥真武M890","MSA2"],"key_claim":"MiniMax发布总参数2.74万亿、激活660亿的开源多模态模型M4，多项评测位列开源第一。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:42:49 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:49
+- tokens：输入 1926（缓存命中 256）/ 输出 87
+- 费用：¥0.002023（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：模型重回前沿、自建八成基建、全员Founder Mode:MiniMax股价两周翻倍的背后 正文： 模型重回前沿、自建八成基建、全员Founder Mode：MiniMax股价两周翻倍的背后  华尔街见闻  2026-12-07 21:46上海华尔街见闻官方账号  关注  过去两周，MiniMax的股价从低点一路狂飙。  11月25日，MiniMax股价一度跌至86.8港元，创下上市以来新低。8天后，新一代旗舰模型M4发布，次日盘中大涨超40%。  从参数规模、架构创新、国产算力适配到定价策略，国内外顶尖投行从各个角度对 M4 进行了"花式夸夸"。  “重回国模前 …
+- 回答：{"topic":"MiniMax发布M4旗舰模型并自建AI基建","entities":["MiniMax","M4","闫俊杰","MSA2","MFlashKV"],"key_claim":"MiniMax发布2.74万亿参数旗舰模型M4，并自建AI原生基建以提升推理与强化学习效率。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:42:51 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:51
+- tokens：输入 1532（缓存命中 256）/ 输出 86
+- 费用：¥0.001625（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：MiniMax闫俊杰:这一年像演了“几集短剧” 正文： MiniMax闫俊杰：这一年像演了“几集短剧”  财天COVER  2026-12-07 18:10北京  关注  01、M4跃至国内大模型前沿  “我们过去这一年，有点像经历了一个短剧，演了好几集。”在12月6日MiniMax伙伴日上，公司创始人闫俊杰不禁发出感慨。  作为港股“大模型双雄”之一，MiniMax于12月3日发布了最新的旗舰大模型M4后，盘中涨幅一度达到21%。此前，它的股价一度在80多港元徘徊，几乎只有发行价的一半。截至12月7日收盘，公司股价上涨至173.80港元，总市值为613亿港元，三 …
+- 回答：{"topic":"MiniMax发布M4旗舰大模型","entities":["MiniMax","闫俊杰","M4","M3","华为昇腾950DT"],"key_claim":"MiniMax发布总参数2.74万亿的原生多模态MoE模型M4，称其智能水平达国产模型SOTA。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:42:54 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:54
+- tokens：输入 716（缓存命中 128）/ 输出 31
+- 费用：¥0.000715（标准时段）
+- 关联：raw_id=737
+- 备注：backfill judge
+- 提示词：【种子事件】 阿里开源Qwen4-35B-A3B模型｜阿里开源Qwen4-35B-A3B，每次推理仅激活3B，部分能力媲美千亿参数Qwen3.8-Flash。  【候选报道】 Qwen4-35B-A3B 正式发布,本地部署优选模型详解｜Qwen4-35B-A3B 正式发布,本地部署优选模型详解 阿里推出 Qwen4 系列首款开源模型 Qwen4-35B-A3B,因为兼顾高能力、百万长上下文、量化后单卡可跑,被很多开发者称作本地部署新选择。它采用稀疏 MoE 混合专家架构,总参数量 350 亿,推理时只激活约 30 亿参数,原生支持文本、图片、视频多模态输入,上下文窗口最高 100 万 toke …
+- 回答：{"relation": "same_event", "reason": "同一模型发布，候选为种子事件的详细媒体版本", "confidence": 0.95}
+
+### 2026-12-08 14:42:55 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:55
+- tokens：输入 1302（缓存命中 256）/ 输出 33
+- 费用：¥0.001183（标准时段）
+- 关联：raw_id=737
+- 备注：backfill judge
+- 提示词：【种子事件】 阿里开源Qwen4-35B-A3B模型｜阿里开源Qwen4-35B-A3B，每次推理仅激活3B，部分能力媲美千亿参数Qwen3.8-Flash。  【候选报道】 Qwen4-35B-A3B 正式发布,本地部署优选模型详解｜阿里推出 Qwen4 系列首款开源模型 Qwen4-35B-A3B，因为兼顾高能力、百万长上下文、量化后单卡可跑，被很多开发者称作本地部署新选择。它采用稀疏 MoE 混合专家架构，总参数量 350 亿，推理时只激活约 30 亿参数，原生支持文本、图片、视频多模态输入，上下文窗口最高 100 万 token，同时支持工具调用、深度思考、结构化输出。在公开评测里，它 …
+- 回答：{"relation": "same_event", "reason": "同一模型发布，候选为种子事件的详细解读与部署说明", "confidence": 0.95}
+
+### 2026-12-08 14:42:56 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:42:56
+- tokens：输入 716（缓存命中 256）/ 输出 38
+- 费用：¥0.000617（标准时段）
+- 关联：raw_id=737
+- 备注：backfill judge
+- 提示词：【种子事件】 阿里开源Qwen4-35B-A3B模型｜阿里开源Qwen4-35B-A3B，每次推理仅激活3B，部分能力媲美千亿参数Qwen3.8-Flash。  【候选报道】 一台DGX Spark部署 Qwen4-35B和Flash Next比较,预填充快1.9倍｜ 12 月 6 日,GitHub 上 MiaAI-Lab 挂出 Qwen4-35B-FP8-DGX-Spark,把 Qwen4-35B-A3B-FP8 搬上一台 NVIDIA DGX Spark(GB10,128GB 统一内存)。同一作者的另一套配方 Qwen3.8-Flash-Next-Single-DGX-Spark-Tens …
+- 回答：{"relation": "same_thread", "reason": "同一Qwen4-35B模型，候选为第三方部署评测，属后续进展", "confidence": 0.85}
+
+### 2026-12-08 14:43:00 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:43:00
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：http://baijiahao.baidu.com/s?id=1883881519625900578&wfr=spider&for=pc
+
+### 2026-12-08 14:43:01 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:01
+- tokens：输入 1295（缓存命中 256）/ 输出 34
+- 费用：¥0.001180（标准时段）
+- 关联：raw_id=737
+- 备注：backfill judge
+- 提示词：【种子事件】 阿里开源Qwen4-35B-A3B模型｜阿里开源Qwen4-35B-A3B，每次推理仅激活3B，部分能力媲美千亿参数Qwen3.8-Flash。  【候选报道】 一台DGX Spark部署 Qwen4-35B和Flash Next比较,预填充快1.9倍｜一台DGX Spark部署 Qwen4-35B和Flash Next比较，预填充快1.9倍  老王玩大模型  2026-12-07 10:21江苏  关注  12 月 6 日，GitHub 上 MiaAI-Lab 挂出 Qwen4-35B-FP8-DGX-Spark，把 Qwen4-35B-A3B-FP8 搬上一台 NVIDIA  …
+- 回答：{"relation": "unrelated", "reason": "主体不同：种子是阿里开源模型，候选是第三方部署测试", "confidence": 0.9}
+
+### 2026-12-08 14:43:03 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:03
+- tokens：输入 547（缓存命中 256）/ 输出 40
+- 费用：¥0.000456（标准时段）
+- 关联：raw_id=737
+- 备注：backfill judge
+- 提示词：【种子事件】 阿里开源Qwen4-35B-A3B模型｜阿里开源Qwen4-35B-A3B，每次推理仅激活3B，部分能力媲美千亿参数Qwen3.8-Flash。  【候选报道】 阿里开源Qwen4小尺寸模型,单卡可跑百万上下文｜阿里开源Qwen4小尺寸模型,单卡可跑百万上下文 阿里开源Qwen4系列首款中小尺寸模型Qwen4-35B-A3B,采用混合专家架构,总参数350亿、单次推理激活约30亿,原生支持文本、图像、视频与100万Token上下文。模型采用Apache 2.0协议,权重已上架魔搭社区与Hugging Face,量化后可在单张显卡运行;千问AI平台同步上线,由平头哥真武芯片提供推理 …
+- 回答：{"relation": "same_event", "reason": "同一模型Qwen4-35B-A3B的同一开源发布，候选为详细版本", "confidence": 0.97}
+
+### 2026-12-08 14:43:04 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:04
+- tokens：输入 732（缓存命中 256）/ 输出 31
+- 费用：¥0.000605（标准时段）
+- 关联：raw_id=737
+- 备注：backfill judge
+- 提示词：【种子事件】 阿里开源Qwen4-35B-A3B模型｜阿里开源Qwen4-35B-A3B，每次推理仅激活3B，部分能力媲美千亿参数Qwen3.8-Flash。  【候选报道】 Qwen4开源了,普通显卡能跑动吗?｜ 12 月 4 日,阿里千问团队以 Apache 2.0 商用友好协议直接发布 Qwen4-35B-A3B 稀疏混合专家模型,没有先发稠密主力。它的总参数量达到 350 亿,实际推理吐字时每次只动态唤醒其中大约 30 亿个活跃参数,同时把原生上下文窗口拉到了 100 万词元。 官方公布的自测跑分表相当抢眼,它不仅在多项基准上压过了上一代 270 亿稠密模型,甚至逼平了参数量庞大得多的 …
+- 回答：{"relation": "same_event", "reason": "同一模型发布，候选为种子事件的详细展开报道", "confidence": 0.95}
+
+### 2026-12-08 14:43:05 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:05
+- tokens：输入 1340（缓存命中 256）/ 输出 34
+- 费用：¥0.001225（标准时段）
+- 关联：raw_id=737
+- 备注：backfill judge
+- 提示词：【种子事件】 阿里开源Qwen4-35B-A3B模型｜阿里开源Qwen4-35B-A3B，每次推理仅激活3B，部分能力媲美千亿参数Qwen3.8-Flash。  【候选报道】 Qwen4开源了,普通显卡能跑动吗?｜开源的神回来了！ 自从 2026 年 11 月中旬阿里启动云端的 Qwen4-Max 之后，本地部署玩家就一直在等千问 4 家族的开源权重。按过往的迭代节奏，大家原本普遍押注打头阵的会是 270 亿参数的稠密版本，但结果跟大家预想的不一样。 12 月 4 日，阿里千问团队以 Apache 2.0 商用友好协议直接发布 Qwen4-35B-A3B 稀疏混合专家模型，没有先发稠密主力。它 …
+- 回答：{"relation": "same_event", "reason": "候选报道详细转述同一模型发布及实测，属同一事件", "confidence": 0.95}
+
+### 2026-12-08 14:43:06 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:06
+- tokens：输入 757（缓存命中 256）/ 输出 35
+- 费用：¥0.000646（标准时段）
+- 关联：raw_id=737
+- 备注：backfill judge
+- 提示词：【种子事件】 阿里开源Qwen4-35B-A3B模型｜阿里开源Qwen4-35B-A3B，每次推理仅激活3B，部分能力媲美千亿参数Qwen3.8-Flash。  【候选报道】 Qwen4-35B-A3B 跑上 vLLM:扛满 1M 上下文,飙到 514 tok/s｜Qwen4-35B-A3B 跑上 vLLM:扛满 1M 上下文,飙到 514 tok/s 大家好,我是 Ai 学习的老章 前两天聊 Qwen4-35B-A3B 时,我重点测了 llama.cpp、Strata,刻意绕开了 vLLM 现在vLLM 官方放出了 Day-0 技术拆解和全硬件配方,我逐行看完,先给结论:个人小显存显卡和普通 …
+- 回答：{"relation": "same_thread", "reason": "同一模型，前者开源发布，后者为后续vLLM适配进展", "confidence": 0.9}
+
+### 2026-12-08 14:43:07 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:07
+- tokens：输入 1381（缓存命中 256）/ 输出 41
+- 费用：¥0.001294（标准时段）
+- 关联：raw_id=737
+- 备注：backfill judge
+- 提示词：【种子事件】 阿里开源Qwen4-35B-A3B模型｜阿里开源Qwen4-35B-A3B，每次推理仅激活3B，部分能力媲美千亿参数Qwen3.8-Flash。  【候选报道】 Qwen4-35B-A3B 跑上 vLLM:扛满 1M 上下文,飙到 514 tok/s｜大家好，我是 Ai 学习的老章 前两天聊 Qwen4-35B-A3B 时，我重点测了 llama.cpp、Strata，刻意绕开了 vLLM 现在 vLLM 官方放出了 Day-0 技术拆解和全硬件配方，我逐行看完，先给结论：个人小显存显卡和普通 Mac 别硬折腾 vLLM，继续用 llama.cpp 或 Unsloth 动态量化最 …
+- 回答：{"relation": "same_thread", "reason": "同一模型Qwen4-35B-A3B的后续技术适配报道，非同一发布事件", "confidence": 0.9}
+
+### 2026-12-08 14:43:08 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:08
+- tokens：输入 570（缓存命中 256）/ 输出 42
+- 费用：¥0.000487（标准时段）
+- 关联：raw_id=737
+- 备注：backfill judge
+- 提示词：【种子事件】 阿里开源Qwen4-35B-A3B模型｜阿里开源Qwen4-35B-A3B，每次推理仅激活3B，部分能力媲美千亿参数Qwen3.8-Flash。  【候选报道】 阿里千问开源Qwen4-35B-A3B｜阿里千问开源Qwen4-35B-A3B 12月4日,阿里千问正式开源Qwen4系列首款中小尺寸模型Qwen4-35B-A3B。据介绍,Qwen4-35B-A3B采用Qwen4新一代架构,原生多模态,支持百万上下文。每次推理仅激活3B,部分能力即可媲美千亿参数的Qwen3.8-Flash。目前,Qwen4-35B-A3B的模型权重已在魔搭社区和Hugging Face开源。本次开源采 …
+- 回答：{"relation": "same_event", "reason": "同一主体阿里千问开源同一款Qwen4-35B-A3B模型，属同一批次", "confidence": 0.97}
+
+### 2026-12-08 14:43:11 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:43:11
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1883610587296366965&wfr=spider&for=pc
+
+### 2026-12-08 14:43:12 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:12
+- tokens：输入 708（缓存命中 256）/ 输出 40
+- 费用：¥0.000617（标准时段）
+- 关联：raw_id=737
+- 备注：backfill judge
+- 提示词：【种子事件】 阿里开源Qwen4-35B-A3B模型｜阿里开源Qwen4-35B-A3B，每次推理仅激活3B，部分能力媲美千亿参数Qwen3.8-Flash。  【候选报道】 阿里开源Qwen4中等尺寸模型,单显卡也能跑,可本地化部署｜ 12月4日,阿里开源Qwen4系列首款中小尺寸模型Qwen4-35B-A3B。新模型基于Qwen4新一代架构打造,原生支持多模态理解与百万上下文,在智能水平增强的同时进一步提升了推理速度,量化版模型单显卡也能跑得丝滑,将为开发者和企业在本地构建AI应用提供新的高效选择。 模型性能 Qwen4-35B-A3B采用混合专家(MoE)架构,总参数量350亿、激活仅3 …
+- 回答：{"relation": "same_event", "reason": "同一模型Qwen4-35B-A3B开源，候选为同一发布事件的详细报道", "confidence": 0.97}
+
+### 2026-12-08 14:43:26 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:43:26
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1883615517693150900&wfr=spider&for=pc
+
+### 2026-12-08 14:43:27 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:27
+- tokens：输入 872（缓存命中 256）/ 输出 38
+- 费用：¥0.000773（标准时段）
+- 关联：raw_id=737
+- 备注：backfill judge
+- 提示词：【种子事件】 阿里开源Qwen4-35B-A3B模型｜阿里开源Qwen4-35B-A3B，每次推理仅激活3B，部分能力媲美千亿参数Qwen3.8-Flash。  【候选报道】 阿里开源Qwen4中等尺寸模型,单显卡也能跑,可本地化部署｜阿里开源Qwen4中等尺寸模型，单显卡也能跑，可本地化部署  钱江晚报  2026-12-04 11:41钱江晚报官方账号  关注  潮新闻客户端 记者 张云山  12月4日，阿里开源Qwen4系列首款中小尺寸模型Qwen4-35B-A3B。新模型基于Qwen4新一代架构打造，原生支持多模态理解与百万上下文，在智能水平增强的同时进一步提升了推理速度，量化版模型单 …
+- 回答：{"relation": "same_event", "reason": "同一模型Qwen4-35B-A3B开源，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:43:28 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:28
+- tokens：输入 758（缓存命中 256）/ 输出 43
+- 费用：¥0.000679（标准时段）
+- 关联：raw_id=737
+- 备注：backfill judge
+- 提示词：【种子事件】 阿里开源Qwen4-35B-A3B模型｜阿里开源Qwen4-35B-A3B，每次推理仅激活3B，部分能力媲美千亿参数Qwen3.8-Flash。  【候选报道】 从35B到3B:Qwen4-35B-A3B开源,稀疏激活重写推理降本与算力网络逻辑｜从35B到3B:Qwen4-35B-A3B开源,稀疏激活重写推理降本与算力网络逻辑 2026年12月4日上午,阿里千问宣布开源Qwen4-35B-A3B。模型采用新一代架构,具备原生多模态和百万级上下文能力,单次推理激活参数约3B,在部分能力上对标千亿参数模型,并在多数评测中超过海外同等参数规模模型及稠密模型Qwen3.8-27B。模型权 …
+- 回答：{"relation": "same_event", "reason": "同一主体阿里、同一动作开源Qwen4-35B-A3B，候选为同一事件的详细报道", "confidence": 0.97}
+
+### 2026-12-08 14:43:33 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:43:33
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1883612567294581927&wfr=spider&for=pc
+
+### 2026-12-08 14:43:34 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:34
+- tokens：输入 1348（缓存命中 256）/ 输出 41
+- 费用：¥0.001261（标准时段）
+- 关联：raw_id=737
+- 备注：backfill judge
+- 提示词：【种子事件】 阿里开源Qwen4-35B-A3B模型｜阿里开源Qwen4-35B-A3B，每次推理仅激活3B，部分能力媲美千亿参数Qwen3.8-Flash。  【候选报道】 从35B到3B:Qwen4-35B-A3B开源,稀疏激活重写推理降本与算力网络逻辑｜从35B到3B：Qwen4-35B-A3B开源，稀疏激活重写推理降本与算力网络逻辑  通信世界  2026-12-04 10:55北京优质科技领域创作者  关注  阿里开源 Qwen4-35B-A3B 模型：每次推理仅激活 3B，部分能力可媲美千亿参数 Qwen3.8-Flash。文章内容：从35B到3B：Qwen4 35B A3B开源， …
+- 回答：{"relation": "same_event", "reason": "同一主体阿里开源同一模型Qwen4-35B-A3B，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:43:35 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:35
+- tokens：输入 1417（缓存命中 256）/ 输出 107
+- 费用：¥0.001594（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：Qwen4-35B-A3B 正式发布,本地部署优选模型详解 正文： 阿里推出 Qwen4 系列首款开源模型 Qwen4-35B-A3B，因为兼顾高能力、百万长上下文、量化后单卡可跑，被很多开发者称作本地部署新选择。它采用稀疏 MoE 混合专家架构，总参数量 350 亿，推理时只激活约 30 亿参数，原生支持文本、图片、视频多模态输入，上下文窗口最高 100 万 token，同时支持工具调用、深度思考、结构化输出。在公开评测里，它不少项目超过 Qwen3.8-27B，部分专业场景甚至对标千亿级别的 Qwen3.8-Flash。之所以适合本地私有化搭建，一方面是 Ap …
+- 回答：{"topic":"阿里开源Qwen4-35B-A3B模型","entities":["阿里","Qwen4-35B-A3B","Apache 2.0","Ollama","vLLM"],"key_claim":"阿里开源Qwen4-35B-A3B，采用MoE架构，激活约30亿参数，支持百万上下文与多模态，Apache 2.0协议可商用。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:43:36 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:36
+- tokens：输入 1976（缓存命中 256）/ 输出 111
+- 费用：¥0.002169（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：Qwen4开源了,普通显卡能跑动吗? 正文： 开源的神回来了！ 自从 2026 年 11 月中旬阿里启动云端的 Qwen4-Max 之后，本地部署玩家就一直在等千问 4 家族的开源权重。按过往的迭代节奏，大家原本普遍押注打头阵的会是 270 亿参数的稠密版本，但结果跟大家预想的不一样。 12 月 4 日，阿里千问团队以 Apache 2.0 商用友好协议直接发布 Qwen4-35B-A3B 稀疏混合专家模型，没有先发稠密主力。它的总参数量达到 350 亿，实际推理吐字时每次只动态唤醒其中大约 30 亿个活跃参数，同时把原生上下文窗口拉到了 100 万词元。 官方公 …
+- 回答：{"topic":"阿里开源Qwen4稀疏MoE模型","entities":["阿里千问","Qwen4-35B-A3B","Qwen 3.8 Flash Next","Unsloth","No place like localhost"],"key_claim":"阿里以Apache 2.0协议发布Qwen4-35B-A3B稀疏MoE模型，总参350亿、激活约30亿，上下文100万词元。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:43:38 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:38
+- tokens：输入 1956（缓存命中 256）/ 输出 119
+- 费用：¥0.002181（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：Qwen4-35B-A3B 跑上 vLLM:扛满 1M 上下文,飙到 514 tok/s 正文： 大家好，我是 Ai 学习的老章 前两天聊 Qwen4-35B-A3B 时，我重点测了 llama.cpp、Strata，刻意绕开了 vLLM 现在 vLLM 官方放出了 Day-0 技术拆解和全硬件配方，我逐行看完，先给结论：个人小显存显卡和普通 Mac 别硬折腾 vLLM，继续用 llama.cpp 或 Unsloth 动态量化最省心；手里有 H100、H200、B300、DGX Spark，或者机房配了华为昇腾 910B、平头哥真武、AMD MI350X 的团队， …
+- 回答：{"topic":"vLLM 为 Qwen4-35B-A3B 提供 Day-0 支持","entities":["vLLM","Qwen4-35B-A3B","NVIDIA B300","SkyRL","Megatron-LM"],"key_claim":"vLLM 发布当天支持 Qwen4-35B-A3B，单卡实现 1M 上下文、B300 上 514 tok/s 及零偏差 RL。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:43:39 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:39
+- tokens：输入 866（缓存命中 256）/ 输出 103
+- 费用：¥0.001027（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：阿里开源Qwen4中等尺寸模型,单显卡也能跑,可本地化部署 正文： 阿里开源Qwen4中等尺寸模型，单显卡也能跑，可本地化部署  钱江晚报  2026-12-04 11:41钱江晚报官方账号  关注  潮新闻客户端 记者 张云山  12月4日，阿里开源Qwen4系列首款中小尺寸模型Qwen4-35B-A3B。新模型基于Qwen4新一代架构打造，原生支持多模态理解与百万上下文，在智能水平增强的同时进一步提升了推理速度，量化版模型单显卡也能跑得丝滑，将为开发者和企业在本地构建AI应用提供新的高效选择。  模型性能  Qwen4-35B-A3B采用混合专家（MoE）架构 …
+- 回答：{"topic":"阿里开源Qwen4中等尺寸MoE模型","entities":["阿里","Qwen4-35B-A3B","魔搭社区","HuggingFace","Apache 2.0"],"key_claim":"阿里开源Qwen4-35B-A3B，MoE架构激活30亿参数，量化后单显卡可跑，Apache 2.0协议可商用。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:43:40 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:40
+- tokens：输入 1925（缓存命中 256）/ 输出 105
+- 费用：¥0.002094（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：从35B到3B:Qwen4-35B-A3B开源,稀疏激活重写推理降本与算力网络逻辑 正文： 从35B到3B：Qwen4-35B-A3B开源，稀疏激活重写推理降本与算力网络逻辑  通信世界  2026-12-04 10:55北京优质科技领域创作者  关注  阿里开源 Qwen4-35B-A3B 模型：每次推理仅激活 3B，部分能力可媲美千亿参数 Qwen3.8-Flash。文章内容：从35B到3B：Qwen4 35B A3B开源，稀疏激活重写推理降本与算力网络逻辑  2026年12月4日上午，阿里千问宣布开源Qwen4 35B A3B。模型采用新一代架构，具备原生多 …
+- 回答：{"topic":"阿里开源Qwen4稀疏激活模型","entities":["阿里千问","Qwen4-35B-A3B","Hugging Face","魔搭社区","Qwen3.8-27B"],"key_claim":"阿里开源Qwen4-35B-A3B，总参数35B、单次推理仅激活约3B，Apache2.0协议可免费商用。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:43:48 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:48
+- tokens：输入 691（缓存命中 128）/ 输出 36
+- 费用：¥0.000710（标准时段）
+- 关联：raw_id=748
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布开源多模态模型M4｜MiniMax发布2.74万亿参数原生多模态旗舰模型M4，开放权重并支持国产芯片推理部署。  【候选报道】 MiniMax发布3T级开源旗舰M4,推动国产模型智能前沿｜MiniMax发布3T级开源旗舰M4,推动国产模型智能前沿 12月3日,MiniMax发布新一代原生多模态旗舰模型M4。M4拥有2.74万亿总参数,单Token激活660亿参数,支持百万Token上下文及原生多模态能力,在编程、Computer Use、金融和芯片设计等多项任务中处于旗舰模型领先水平。同时,通过对国产芯片进行推理部署与优化,MiniMax在算力受限的背景下,依然 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax发布同一款M4模型，参数与开源信息一致", "confidence": 0.97}
+
+### 2026-12-08 14:43:51 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:43:51
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：http://baijiahao.baidu.com/s?id=1883699799192828996&wfr=spider&for=pc
+
+### 2026-12-08 14:43:52 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:52
+- tokens：输入 830（缓存命中 256）/ 输出 36
+- 费用：¥0.000723（标准时段）
+- 关联：raw_id=748
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布开源多模态模型M4｜MiniMax发布2.74万亿参数原生多模态旗舰模型M4，开放权重并支持国产芯片推理部署。  【候选报道】 MiniMax发布3T级开源旗舰M4,推动国产模型智能前沿｜MiniMax发布3T级开源旗舰M4，推动国产模型智能前沿  工人日报  2026-12-05 10:01工人日报社  关注  12月3日，MiniMax发布新一代原生多模态旗舰模型M4。M4拥有2.74万亿总参数，单Token激活660亿参数，支持百万Token上下文及原生多模态能力，在编程、Computer Use、金融和芯片设计等多项任务中处于旗舰模型领先水平。同时，通过 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax发布同一款M4模型，媒体转述官方发布", "confidence": 0.95}
+
+### 2026-12-08 14:43:53 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:53
+- tokens：输入 560（缓存命中 256）/ 输出 36
+- 费用：¥0.000453（标准时段）
+- 关联：raw_id=748
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布开源多模态模型M4｜MiniMax发布2.74万亿参数原生多模态旗舰模型M4，开放权重并支持国产芯片推理部署。  【候选报道】 MiniMax M4模型上架百度词元所｜MiniMax M4模型上架百度词元所 12月4日,MiniMax新模型M4已正式上线百度词元所模型市场。据了解,百度词元所已与MiniMax开展深度合作,开发者在词元所上接入原厂供应资源,享受可信、可靠的模型服务。 据MiniMax官方介绍,M4是一个拥有2.74万亿参数、单Token激活660亿参数、支持百万Token上下文的原生多模态模型。在编程、专业知识、RSI、芯片设计、金融和商业、设计 …
+- 回答：{"relation": "same_thread", "reason": "同一模型M4，前者发布，后者上架平台，属后续进展", "confidence": 0.9}
+
+### 2026-12-08 14:43:54 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:54
+- tokens：输入 729（缓存命中 256）/ 输出 36
+- 费用：¥0.000622（标准时段）
+- 关联：raw_id=748
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布开源多模态模型M4｜MiniMax发布2.74万亿参数原生多模态旗舰模型M4，开放权重并支持国产芯片推理部署。  【候选报道】 全球开源模型第一!Minimax M4发布,带动华为昇腾出海?｜Minimax M4发布,带动华为昇腾出海? 12月3日深夜,稀宇科技(Minimax)发布了新一代模型M4。第二天港股开盘,公司股价一度涨超45%,收盘时涨幅收窄至27.38%,成交额超过140亿港元。八个月的下跌,被一个模型发布打断。模型发布到股价反应,中间隔着不到一个交易日。 在此之前,这只股票已经低迷了八个月。11月25日收盘报87.40港元,相比3月18日的高点回 …
+- 回答：{"relation": "same_event", "reason": "均为MiniMax发布M4模型，候选为同一发布事件的媒体详述", "confidence": 0.95}
+
+### 2026-12-08 14:43:57 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:43:57
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：http://baijiahao.baidu.com/s?id=1883972979826429874&wfr=spider&for=pc
+
+### 2026-12-08 14:43:58 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:58
+- tokens：输入 1320（缓存命中 256）/ 输出 39
+- 费用：¥0.001225（标准时段）
+- 关联：raw_id=748
+- 备注：backfill judge
+- 提示词：【种子事件】 MiniMax发布开源多模态模型M4｜MiniMax发布2.74万亿参数原生多模态旗舰模型M4，开放权重并支持国产芯片推理部署。  【候选报道】 全球开源模型第一!Minimax M4发布,带动华为昇腾出海?｜全球开源模型第一！Minimax M4发布，带动华为昇腾出海？  言小晓国际  2026-12-08 10:24福建  关注  导读  八个月回撤九成，一份模型发布却让股价单日一度涨超45%。国产芯片上的推理吞吐、开源出海的成本账，文章用一组可查数据拆开来看。  内容由AI智能生成  有用  12月3日深夜，稀宇科技（Minimax）发布了新一代模型M4。第二天港股开盘，公 …
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax发布同一款M4模型，候选为媒体转述同一发布事件", "confidence": 0.95}
+
+### 2026-12-08 14:43:59 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:43:59
+- tokens：输入 836（缓存命中 256）/ 输出 100
+- 费用：¥0.000985（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：MiniMax发布3T级开源旗舰M4,推动国产模型智能前沿 正文： MiniMax发布3T级开源旗舰M4，推动国产模型智能前沿  工人日报  2026-12-05 10:01工人日报社  关注  12月3日，MiniMax发布新一代原生多模态旗舰模型M4。M4拥有2.74万亿总参数，单Token激活660亿参数，支持百万Token上下文及原生多模态能力，在编程、Computer Use、金融和芯片设计等多项任务中处于旗舰模型领先水平。同时，通过对国产芯片进行推理部署与优化，MiniMax在算力受限的背景下，依然探索出了一条能够持续扩大强化学习规模的全新技术路径。  …
+- 回答：{"topic":"MiniMax发布开源多模态模型M4","entities":["MiniMax","M4","华为昇腾950DT","阿里平头哥真武M890","Kimi-K3.1"],"key_claim":"MiniMax发布2.74万亿总参数的原生多模态旗舰模型M4，支持百万Token上下文，并已在国产芯片上完成推理部署优化。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:44:00 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:00
+- tokens：输入 1933（缓存命中 256）/ 输出 87
+- 费用：¥0.002030（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：全球开源模型第一!Minimax M4发布,带动华为昇腾出海? 正文： 全球开源模型第一！Minimax M4发布，带动华为昇腾出海？  言小晓国际  2026-12-08 10:24福建  关注  导读  八个月回撤九成，一份模型发布却让股价单日一度涨超45%。国产芯片上的推理吞吐、开源出海的成本账，文章用一组可查数据拆开来看。  内容由AI智能生成  有用  12月3日深夜，稀宇科技（Minimax）发布了新一代模型M4。第二天港股开盘，公司股价一度涨超45%，收盘时涨幅收窄至27.38%，成交额超过140亿港元。八个月的下跌，被一个模型发布打断。模型发布到股 …
+- 回答：{"topic":"Minimax发布M4开源模型","entities":["Minimax","M4","华为昇腾","昇腾950DT","稀宇科技"],"key_claim":"稀宇科技发布M4模型，总参数2.74万亿、激活660亿，并披露昇腾950DT推理吞吐数据。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:44:03 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:03
+- tokens：输入 704（缓存命中 128）/ 输出 35
+- 费用：¥0.000719（标准时段）
+- 关联：raw_id=771
+- 备注：backfill judge
+- 提示词：【种子事件】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【候选报道】 深拆Amazon Ergo:用 55B 激活参数,撬动 1.1T 参数,旗舰级 Coding 能力只卖 1 美元?｜ 刚刚,亚马逊正式发布了开放权重模型 Amazon Ergo。 这次发布有一组很有意思的数字:模型总参数达到 1.1 万亿,但每个 Token 实际激活的参数只有 550 亿,上下文窗口达到 100 万 Token,标准服务生成速度超过每秒 400 Token,面向软件工程和 Agent  …
+- 回答：{"relation": "same_event", "reason": "同一主体AWS发布同一模型Ergo，候选为同一发布的深度解读", "confidence": 0.95}
+
+### 2026-12-08 14:44:04 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:04
+- tokens：输入 1260（缓存命中 256）/ 输出 31
+- 费用：¥0.001133（标准时段）
+- 关联：raw_id=771
+- 备注：backfill judge
+- 提示词：【种子事件】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【候选报道】 深拆Amazon Ergo:用 55B 激活参数,撬动 1.1T 参数,旗舰级 Coding 能力只卖 1 美元?｜0 作者丨郑佳美 编辑丨岑 峰 这次发布有一组很有意思的数字：模型总参数达到 1.1 万亿，但每个 Token 实际激活的参数只有 550 亿，上下文窗口达到 100 万 Token，标准服务生成速度超过每秒 400 Token，面向软件工程和 Agent 工作流提供服务。 亚马逊给它的定 …
+- 回答：{"relation": "same_event", "reason": "同一发布事件，候选为种子模型的深度技术解读", "confidence": 0.95}
+
+### 2026-12-08 14:44:05 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:05
+- tokens：输入 491（缓存命中 256）/ 输出 40
+- 费用：¥0.000400（标准时段）
+- 关联：raw_id=771
+- 备注：backfill judge
+- 提示词：【种子事件】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【候选报道】 亚马逊云科技:AI的价值不只在Token里,企业开始重估智能体成本｜ 近日,云巨头亚马逊云科技(AWS)在 re:Invent 2026大会上推出一系列更新,集中发布开放权重模型Amazon Ergo等新品,并在企业服务层面,宣布通过开源数据分析引擎DuckDB革新其数据分析服务、加强与OpenAI合作等。
+- 回答：{"relation": "same_event", "reason": "同一主体AWS在re:Invent发布Ergo模型，候选为同一发布会的媒体转述", "confidence": 0.95}
+
+### 2026-12-08 14:44:06 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:06
+- tokens：输入 1176（缓存命中 384）/ 输出 39
+- 费用：¥0.000956（标准时段）
+- 关联：raw_id=771
+- 备注：backfill judge
+- 提示词：【种子事件】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【候选报道】 亚马逊云科技:AI的价值不只在Token里,企业开始重估智能体成本｜来源：澎湃新闻 亚马逊云科技：AI的价值不只在Token里，企业开始重估智能体成本 从模型调用成本到任务完成成本，企业如何衡量AI带来的真实产出？ 近日，云巨头亚马逊云科技（AWS）在 re:Invent 2026大会上推出一系列更新，集中发布开放权重模型Amazon Ergo等新品，并在企业服务层面，宣布通过开源数据分析引擎DuckD …
+- 回答：{"relation": "same_thread", "reason": "同一AWS re:Invent大会，但候选侧重成本议题，非Ergo模型发布本身", "confidence": 0.8}
+
+### 2026-12-08 14:44:06 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:06
+- tokens：输入 704（缓存命中 512）/ 输出 34
+- 费用：¥0.000338（标准时段）
+- 关联：raw_id=771
+- 备注：backfill judge
+- 提示词：【种子事件】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【候选报道】 深拆Amazon Ergo:用 55B 激活参数,撬动 1.1T 参数,旗舰级 Coding 能力只卖 1 美元?｜ 刚刚,亚马逊正式发布了开放权重模型 Amazon Ergo。 这次发布有一组很有意思的数字:模型总参数达到 1.1 万亿,但每个 Token 实际激活的参数只有 550 亿,上下文窗口达到 100 万 Token,标准服务生成速度超过每秒 400 Token,面向软件工程和 Agent  …
+- 回答：{"relation": "same_event", "reason": "均为AWS发布Ergo模型的报道，候选为同一发布的深度解读", "confidence": 0.95}
+
+### 2026-12-08 14:44:08 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:08
+- tokens：输入 1265（缓存命中 384）/ 输出 33
+- 费用：¥0.001021（标准时段）
+- 关联：raw_id=771
+- 备注：backfill judge
+- 提示词：【种子事件】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【候选报道】 深拆Amazon Ergo:用 55B 激活参数,撬动 1.1T 参数,旗舰级 Coding 能力只卖 1 美元?｜深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？ 16 层读取完整历史支撑百万上下文，DSpark 将生成速度提升近 3 倍。 作者丨郑佳美 编辑丨岑 峰 刚刚，亚马逊正式发布了开放权重模型 Amazon Ergo。 这次 …
+- 回答：{"relation": "same_event", "reason": "同一模型Amazon Ergo发布的媒体深度解读，属同一事件", "confidence": 0.95}
+
+### 2026-12-08 14:44:09 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:09
+- tokens：输入 578（缓存命中 384）/ 输出 30
+- 费用：¥0.000322（标准时段）
+- 关联：raw_id=771
+- 备注：backfill judge
+- 提示词：【种子事件】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【候选报道】 国内外 CSP 厂商与大模型厂商最新动向｜ 12 月 3 日,MiniMax 发布原生多模态模型 M4,总参数 2.74 万亿、单 token 激活 660 亿参数,支持百万 token 上下文。模型已接入 API、M Plan 和 MiniMax Code,国内 API 每百万 token 输入、输出及缓存读取价格分别为 5 元、20 元和 0.3 元。 公司计划在完成内部及第三方安全评测后开放模型权 …
+- 回答：{"relation": "unrelated", "reason": "主体不同：AWS与MiniMax各自发布模型", "confidence": 0.95}
+
+### 2026-12-08 14:44:10 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:10
+- tokens：输入 707（缓存命中 384）/ 输出 35
+- 费用：¥0.000471（标准时段）
+- 关联：raw_id=771
+- 备注：backfill judge
+- 提示词：【种子事件】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【候选报道】 1.1万亿参数只激活550亿,亚马逊把旗舰编程模型卖到1美元｜ 亚马逊发布了一款叫 Ergo 的模型,参数表上有一组反差极大的数字:总参数1.1 万亿,但每个 Token 实际激活的参数只有550 亿。上下文窗口100 万 Token,标准服务生成速度超过每秒400 Token,面向软件工程和 Agent 工作流提供服务。 亚马逊给它的定位很明确:让模型承担过去需要旗舰级模型才能完成的复杂编程、工具调用 …
+- 回答：{"relation": "same_event", "reason": "同一主体亚马逊发布同一款Ergo模型，候选为详细技术报道", "confidence": 0.95}
+
+### 2026-12-08 14:44:11 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:11
+- tokens：输入 1281（缓存命中 384）/ 输出 31
+- 费用：¥0.001029（标准时段）
+- 关联：raw_id=771
+- 备注：backfill judge
+- 提示词：【种子事件】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【候选报道】 1.1万亿参数只激活550亿,亚马逊把旗舰编程模型卖到1美元｜亚马逊发布了一款叫 Ergo 的模型，参数表上有一组反差极大的数字：总参数 1.1 万亿，但每个 Token 实际激活的参数只有 550 亿。上下文窗口 100 万 Token，标准服务生成速度超过每秒 400 Token，面向软件工程和 Agent 工作流提供服务。 亚马逊给它的定位很明确：让模型承担过去需要旗舰级模型才能完成的复杂编程、工 …
+- 回答：{"relation": "same_event", "reason": "同一Ergo模型发布，候选为技术细节展开", "confidence": 0.95}
+
+### 2026-12-08 14:44:12 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:12
+- tokens：输入 690（缓存命中 384）/ 输出 30
+- 费用：¥0.000434（标准时段）
+- 关联：raw_id=771
+- 备注：backfill judge
+- 提示词：【种子事件】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【候选报道】 亚马逊杀入开源赛道,万亿参数模型编程跑分超越Claude｜ 当地时间 12 月 1 日,在美国拉斯维加斯举行的年度云计算大会 AWS re:Invent 上,亚马逊正式发布了首款自主研发的开放权重模型 Amazon Ergo。该模型拥有 1.1 万亿总参数和 550 亿激活参数,主要面向软件工程、智能体(Agent)及其他复杂的专业工作场景。 在亚马逊公布的七项编程基准测试中,Ergo 的成绩均位列美国 …
+- 回答：{"relation": "same_event", "reason": "同一发布会同一模型Ergo的媒体转述", "confidence": 0.97}
+
+### 2026-12-08 14:44:16 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:44:16
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：http://baijiahao.baidu.com/s?id=1883585792785193279&wfr=spider&for=pc
+
+### 2026-12-08 14:44:17 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:17
+- tokens：输入 1212（缓存命中 384）/ 输出 35
+- 费用：¥0.000976（标准时段）
+- 关联：raw_id=771
+- 备注：backfill judge
+- 提示词：【种子事件】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【候选报道】 亚马逊杀入开源赛道,万亿参数模型编程跑分超越Claude｜亚马逊杀入开源赛道，万亿参数模型编程跑分超越Claude  DeepTech深科技  2026-12-03 14:59DeepTech深科技官方账号  关注  导读  亚马逊发布首款自研开放权重模型 Ergo，1.1 万亿参数，编程能力位列美国开放权重模型第一，推理速度最高每秒 2200 个 Token。这家云计算巨头正用“开放模型 + 自研芯片 …
+- 回答：{"relation": "same_event", "reason": "同一主体亚马逊发布同一款Ergo模型，媒体转述官方发布", "confidence": 0.97}
+
+### 2026-12-08 14:44:17 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:17
+- tokens：输入 696（缓存命中 384）/ 输出 30
+- 费用：¥0.000440（标准时段）
+- 关联：raw_id=771
+- 备注：backfill judge
+- 提示词：【种子事件】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【候选报道】 美国开源模型追上来了:亚马逊杀入开源赛道,万亿参数模型编程跑分超越Claude｜ 当地时间 12 月 1 日,在美国拉斯维加斯举行的年度云计算大会 AWS re:Invent 上,亚马逊正式发布了首款自主研发的开放权重模型 Amazon Ergo。该模型拥有 1.1 万亿总参数和 550 亿激活参数,主要面向软件工程、智能体(Agent)及其他复杂的专业工作场景。 在亚马逊公布的七项编程基准测试中,Er …
+- 回答：{"relation": "same_event", "reason": "同一发布会同一模型Ergo的媒体转述", "confidence": 0.97}
+
+### 2026-12-08 14:44:22 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:44:22
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1883471631878937416&wfr=spider&for=pc
+
+### 2026-12-08 14:44:22 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:22
+- tokens：输入 1216（缓存命中 384）/ 输出 31
+- 费用：¥0.000964（标准时段）
+- 关联：raw_id=771
+- 备注：backfill judge
+- 提示词：【种子事件】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【候选报道】 美国开源模型追上来了:亚马逊杀入开源赛道,万亿参数模型编程跑分超越Claude｜美国开源模型追上来了：亚马逊杀入开源赛道，万亿参数模型编程跑分超越Claude  新浪财经  2026-12-02 21:35河北新浪财经官方账号  关注  导读  亚马逊发布1.1万亿参数开放权重模型Ergo，编程跑分超过Claude Opus 5.5，推理速度最高达每秒2200个Token。这家云计算巨头为何此时杀入开源 …
+- 回答：{"relation": "same_event", "reason": "同一发布会同一模型Ergo的媒体转述报道", "confidence": 0.97}
+
+### 2026-12-08 14:44:23 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:23
+- tokens：输入 694（缓存命中 384）/ 输出 32
+- 费用：¥0.000446（标准时段）
+- 关联：raw_id=771
+- 备注：backfill judge
+- 提示词：【种子事件】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【候选报道】 开源万亿参数模型、加码自研芯片,亚马逊加入智能体争夺战｜ 开源万亿参数模型为哪般 一系列产品发布中,亚马逊万亿参数开源模型Amazon Ergo最受关注。 据介绍,Amazon Ergo总参数量达1.1万亿,主要面向编程与企业级智能体场景。该模型采用混合专家架构,每处理一个token(词元)约激活550亿参数。与此前的自研Nova系列模型相比,Ergo新增自部署选项,开发者可从Hugging Face下 …
+- 回答：{"relation": "same_event", "reason": "同一发布事件，媒体转述AWS Ergo模型细节", "confidence": 0.95}
+
+### 2026-12-08 14:44:27 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:44:27
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：https://baijiahao.baidu.com/s?id=1883455538630153093&wfr=spider&for=pc
+
+### 2026-12-08 14:44:28 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:28
+- tokens：输入 1234（缓存命中 384）/ 输出 33
+- 费用：¥0.000990（标准时段）
+- 关联：raw_id=771
+- 备注：backfill judge
+- 提示词：【种子事件】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【候选报道】 开源万亿参数模型、加码自研芯片,亚马逊加入智能体争夺战｜开源万亿参数模型、加码自研芯片，亚马逊加入智能体争夺战  21世纪经济报道  2026-12-02 17:18  关注  21世纪经济报道记者 彭新 张伟贤  “在亚马逊云科技（AWS），我们正在构建面向Agentic时代的技术底座，”美国当地时间12月1日，在拉斯维加斯举办的AWS re:Invent大会的主题演讲环节，亚马逊云科技CEO马特·加 …
+- 回答：{"relation": "same_event", "reason": "媒体转述AWS同一场re:Invent发布Ergo模型", "confidence": 0.95}
+
+### 2026-12-08 14:44:29 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:29
+- tokens：输入 1794（缓存命中 256）/ 输出 89
+- 费用：¥0.001899（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：深拆Amazon Ergo:用 55B 激活参数,撬动 1.1T 参数,旗舰级 Coding 能力只卖 1 美元? 正文： 0 作者丨郑佳美 编辑丨岑 峰 这次发布有一组很有意思的数字：模型总参数达到 1.1 万亿，但每个 Token 实际激活的参数只有 550 亿，上下文窗口达到 100 万 Token，标准服务生成速度超过每秒 400 Token，面向软件工程和 Agent 工作流提供服务。 亚马逊给它的定位也相当明确，希望让模型承担过去需要旗舰级模型才能完成的复杂编程、工具调用和长流程任务，同时把持续运行的成本降下来。而这件事放在 Coding Agent  …
+- 回答：{"topic":"亚马逊发布Ergo稀疏MoE编程模型","entities":["Amazon","Ergo","Kimi K2 Base","MoE","Coding Agent"],"key_claim":"亚马逊发布Ergo模型，总参数1.1万亿、每Token激活550亿，支持100万Token上下文，面向编程与Agent工作流。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:44:30 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:30
+- tokens：输入 1631（缓存命中 256）/ 输出 88
+- 费用：¥0.001732（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：亚马逊云科技:AI的价值不只在Token里,企业开始重估智能体成本 正文： 来源：澎湃新闻 亚马逊云科技：AI的价值不只在Token里，企业开始重估智能体成本 从模型调用成本到任务完成成本，企业如何衡量AI带来的真实产出？ 近日，云巨头亚马逊云科技（AWS）在 re:Invent 2026大会上推出一系列更新，集中发布开放权重模型Amazon Ergo等新品，并在企业服务层面，宣布通过开源数据分析引擎DuckDB革新其数据分析服务、加强与OpenAI合作等。 记者在大会现场观察到，相较于模型能力和算力规模，企业如何衡量AI投入、如何将技术能力转化为实际业务回报，也 …
+- 回答：{"topic":"AWS发布新品并重估智能体成本","entities":["亚马逊云科技","Amazon Ergo","DuckDB","OpenAI","Sam Altman"],"key_claim":"AWS在re:Invent 2026发布开放权重模型Amazon Ergo等新品，并强调企业应关注任务完成成本而非Token消耗。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:44:31 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:31
+- tokens：输入 1714（缓存命中 256）/ 输出 88
+- 费用：¥0.001815（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：亚马逊杀入开源赛道,万亿参数模型编程跑分超越Claude 正文： 亚马逊杀入开源赛道，万亿参数模型编程跑分超越Claude  DeepTech深科技  2026-12-03 14:59DeepTech深科技官方账号  关注  导读  亚马逊发布首款自研开放权重模型 Ergo，1.1 万亿参数，编程能力位列美国开放权重模型第一，推理速度最高每秒 2200 个 Token。这家云计算巨头正用“开放模型 + 自研芯片 + 云服务”的组合拳，重新调整自己的 AI 战略。  内容由AI智能生成  有用  过去两年，全球大模型的竞争逐渐形成了一种格局：美国公司在最先进的闭源模 …
+- 回答：{"topic":"亚马逊发布开源万亿参数模型Ergo","entities":["亚马逊","Amazon Ergo","Trainium3","Hugging Face","Kimi K3.1 Pro"],"key_claim":"亚马逊发布首款自研开放权重模型Ergo，1.1万亿参数，编程能力位列美国开放权重模型第一。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:44:32 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:32
+- tokens：输入 1765（缓存命中 256）/ 输出 86
+- 费用：¥0.001858（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：开源万亿参数模型、加码自研芯片,亚马逊加入智能体争夺战 正文： 开源万亿参数模型、加码自研芯片，亚马逊加入智能体争夺战  21世纪经济报道  2026-12-02 17:18  关注  21世纪经济报道记者 彭新 张伟贤  “在亚马逊云科技（AWS），我们正在构建面向Agentic时代的技术底座，”美国当地时间12月1日，在拉斯维加斯举办的AWS re:Invent大会的主题演讲环节，亚马逊云科技CEO马特·加曼（Matt Garman）向现场观众表示，这一底座的底层是芯片与算力，其上是数据底座，让智能体（Agent）能够调用企业全部数据进行推理，同时兼顾成本与治 …
+- 回答：{"topic":"亚马逊发布开源万亿参数模型Ergo","entities":["亚马逊云科技","Amazon Ergo","Trainium3","AWS","马特·加曼"],"key_claim":"AWS发布1.1万亿参数开源模型Amazon Ergo，面向编程与企业智能体场景，可从Hugging Face下载权重。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:44:39 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:39
+- tokens：输入 705（缓存命中 128）/ 输出 39
+- 费用：¥0.000736（标准时段）
+- 关联：raw_id=770
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊云科技发布开源万亿参数模型Ergo｜亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。  【候选报道】 20 年后,发明了云的亚马逊云科技,要开始为 Agent 重新做云｜20 年后,发明了云的亚马逊云科技,要开始为 Agent 重新做云 围绕Agent 重构一切。 20 年前,2006 年的春天。在那个还以自建机房为主流的年代里,亚马逊云科技推出了 Amazon S3,几个月后,Amazon EC2 也正式上线。 在当时看来,这两项服务做了一项突破性的尝试:把存储和计算从企业 …
+- 回答：{"relation": "unrelated", "reason": "种子讲发布Ergo模型，候选讲围绕Agent重构云技术栈，主体动作不同", "confidence": 0.9}
+
+### 2026-12-08 14:44:40 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:40
+- tokens：输入 496（缓存命中 256）/ 输出 33
+- 费用：¥0.000377（标准时段）
+- 关联：raw_id=770
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊云科技发布开源万亿参数模型Ergo｜亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。  【候选报道】 亚马逊云科技:AI的价值不只在Token里,企业开始重估智能体成本｜ 近日,云巨头亚马逊云科技(AWS)在 re:Invent 2026大会上推出一系列更新,集中发布开放权重模型Amazon Ergo等新品,并在企业服务层面,宣布通过开源数据分析引擎DuckDB革新其数据分析服务、加强与OpenAI合作等。
+- 回答：{"relation": "same_event", "reason": "同一大会同一批次发布Ergo模型，候选为综合报道", "confidence": 0.9}
+
+### 2026-12-08 14:44:40 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:40
+- tokens：输入 1187（缓存命中 384）/ 输出 34
+- 费用：¥0.000947（标准时段）
+- 关联：raw_id=770
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊云科技发布开源万亿参数模型Ergo｜亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。  【候选报道】 亚马逊云科技:AI的价值不只在Token里,企业开始重估智能体成本｜从模型调用成本到任务完成成本，企业如何衡量AI带来的真实产出？ 近日，云巨头亚马逊 记者在大会现场观察到，相较于模型能力和算力规模，企业如何衡量AI投入、如何将技术能力转化为实际业务回报，也成为云服务商及其客户关注的议题。 随着企业开始将Agent（智能体）引入真实业务流程，单纯计算消耗了多少Token（词元 …
+- 回答：{"relation": "unrelated", "reason": "种子讲模型发布，候选讲AI成本衡量，主体动作不同", "confidence": 0.9}
+
+### 2026-12-08 14:44:41 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:41
+- tokens：输入 709（缓存命中 384）/ 输出 31
+- 费用：¥0.000457（标准时段）
+- 关联：raw_id=770
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊云科技发布开源万亿参数模型Ergo｜亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。  【候选报道】 深拆Amazon Ergo:用 55B 激活参数,撬动 1.1T 参数,旗舰级 Coding 能力只卖 1 美元?｜ 刚刚,亚马逊正式发布了开放权重模型 Amazon Ergo。 这次发布有一组很有意思的数字:模型总参数达到 1.1 万亿,但每个 Token 实际激活的参数只有 550 亿,上下文窗口达到 100 万 Token,标准服务生成速度超过每秒 400 Token, …
+- 回答：{"relation": "same_event", "reason": "同一发布事件，候选为种子事件的深度解读报道", "confidence": 0.95}
+
+### 2026-12-08 14:44:42 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:42
+- tokens：输入 1270（缓存命中 384）/ 输出 31
+- 费用：¥0.001018（标准时段）
+- 关联：raw_id=770
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊云科技发布开源万亿参数模型Ergo｜亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。  【候选报道】 深拆Amazon Ergo:用 55B 激活参数,撬动 1.1T 参数,旗舰级 Coding 能力只卖 1 美元?｜深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？ 16 层读取完整历史支撑百万上下文，DSpark 将生成速度提升近 3 倍。 作者丨郑佳美 编辑丨岑 峰 刚刚，亚马逊正式发布了开放权重模型 A …
+- 回答：{"relation": "same_event", "reason": "同一发布事件，候选为深度解读同一模型发布", "confidence": 0.95}
+
+### 2026-12-08 14:44:43 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:43
+- tokens：输入 713（缓存命中 384）/ 输出 41
+- 费用：¥0.000501（标准时段）
+- 关联：raw_id=770
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊云科技发布开源万亿参数模型Ergo｜亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。  【候选报道】 “外界有些低估了我们的芯片业务” 亚马逊加码AI全栈竞争,计划未来两年再部署200万块GPU｜ 文| 《北美前哨》康路 发自美国拉斯维加斯 “过去,我们设计和优化技术,主要围绕人与软件的交互。但AI智能体改变了这一点。它们正在成为我们服务的新一代超级用户,带来的流量模式和工作负载,是现有系统最初没有为之设计的。” 近日,亚马逊云科技(AWS)首席执行官马特·加尔曼(Matt  …
+- 回答：{"relation": "same_thread", "reason": "同一大会同一主体，但候选报道聚焦全栈布局与GPU部署，非Ergo发布本身", "confidence": 0.85}
+
+### 2026-12-08 14:44:45 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:45
+- tokens：输入 1248（缓存命中 384）/ 输出 40
+- 费用：¥0.001032（标准时段）
+- 关联：raw_id=770
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊云科技发布开源万亿参数模型Ergo｜亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。  【候选报道】 “外界有些低估了我们的芯片业务” 亚马逊加码AI全栈竞争,计划未来两年再部署200万块GPU｜“外界有些低估了我们的芯片业务” 亚马逊加码AI全栈竞争，计划未来两年再部署200万块GPU 文 | 《北美前哨》康路 发自美国拉斯维加斯 “过去，我们设计和优化技术，主要围绕人与软件的交互。但AI智能体改变了这一点。它们正在成为我们服务的新一代超级用户，带来的流量模式和工作负载，是 …
+- 回答：{"relation": "same_thread", "reason": "同一大会同一主体，但候选报道聚焦芯片与GPU部署，非Ergo模型发布本身", "confidence": 0.85}
+
+### 2026-12-08 14:44:46 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:46
+- tokens：输入 484（缓存命中 256）/ 输出 39
+- 费用：¥0.000389（标准时段）
+- 关联：raw_id=770
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊云科技发布开源万亿参数模型Ergo｜亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。  【候选报道】 亚马逊发布更快的AI推理芯片Trainium3SR,并公布Trainium、Graviton和Nitro系列新进展｜ Ergo显示出Trainium3SR的速度优势 亚马逊全新发布的Ergo模型中,展示了Trainium3SR所能实现的性能。Ergo是一款面向编程与软件工程的Agentic推理模型。
+- 回答：{"relation": "same_thread", "reason": "同一主体亚马逊云科技，但候选报道聚焦芯片发布，Ergo仅作性能展示", "confidence": 0.85}
+
+### 2026-12-08 14:44:50 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-08 22:44:50
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（标准时段）
+- 关联：无
+- 备注：backfill fallback
+- 提示词：http://baijiahao.baidu.com/s?id=1883979684644780760&wfr=spider&for=pc
+
+### 2026-12-08 14:44:50 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:50
+- tokens：输入 1201（缓存命中 384）/ 输出 40
+- 费用：¥0.000985（标准时段）
+- 关联：raw_id=770
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊云科技发布开源万亿参数模型Ergo｜亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。  【候选报道】 亚马逊发布更快的AI推理芯片Trainium3SR,并公布Trainium、Graviton和Nitro系列新进展｜亚马逊发布更快的AI推理芯片Trainium3SR，并公布Trainium、Graviton和Nitro系列新进展  美通社  2026-12-08 11:24美速通商务咨询（上海）有限公司北京分公司官方账号  关注  导读  Trainium3SR把预填充和解 …
+- 回答：{"relation": "same_thread", "reason": "同一主体亚马逊云科技在re:Invent的后续发布，涉及Ergo模型与芯片进展", "confidence": 0.85}
+
+### 2026-12-08 14:44:52 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:52
+- tokens：输入 576（缓存命中 384）/ 输出 37
+- 费用：¥0.000348（标准时段）
+- 关联：raw_id=770
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊云科技发布开源万亿参数模型Ergo｜亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。  【候选报道】 亚马逊发布AI推理芯片Trainium3SR｜ 亚马逊全新发布的Ergo模型中,展示了Trainium3SR所能实现的性能。Ergo是一款面向编程与软件工程的Agentic推理模型。当仅使用Trainium3时,每秒可生成400个以上token,而能力相近的模型通常不到这一速度的一半。Trainium3与Trainium3SR协同工作时,Ergo的输出速度最高可达每秒2200 …
+- 回答：{"relation": "same_thread", "reason": "同一主体亚马逊，Ergo发布后配套芯片性能披露，属同一线索后续", "confidence": 0.85}
+
+### 2026-12-08 14:44:53 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:53
+- tokens：输入 842（缓存命中 384）/ 输出 35
+- 费用：¥0.000606（标准时段）
+- 关联：raw_id=770
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊云科技发布开源万亿参数模型Ergo｜亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。  【候选报道】 亚马逊发布AI推理芯片Trainium3SR｜亚马逊发布AI推理芯片Trainium3SR 【TechWeb】12月8日消息，在2026亚马逊云科技re:Invent全球大会上，亚马逊宣布推进其三大自研芯片家族：推出Trainium3SR，这是一套将Trainium3与全新静态随机存取存储器（SRAM）的芯片相结合的新系统，旨在提升AI推理速度和能效。 Trainium3SR …
+- 回答：{"relation": "unrelated", "reason": "同一大会但不同发布：一为开源模型，一为推理芯片", "confidence": 0.9}
+
+### 2026-12-08 14:44:54 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:54
+- tokens：输入 558（缓存命中 384）/ 输出 36
+- 费用：¥0.000326（标准时段）
+- 关联：raw_id=770
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊云科技发布开源万亿参数模型Ergo｜亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。  【候选报道】 亚马逊发布更快的AI推理芯片Trainium3SR,并公布Trainium、Graviton和Nitro系列新进展｜ Ergo显示出Trainium3SR的速度优势 亚马逊全新发布的Ergo模型中,展示了Trainium3SR所能实现的性能。Ergo是一款面向编程与软件工程的Agentic推理模型。当仅使用Trainium3时,每秒可生成400个以上token,而能力相近的模 …
+- 回答：{"relation": "unrelated", "reason": "主体不同：种子为Ergo模型发布，候选为Trainium芯片发布", "confidence": 0.9}
+
+### 2026-12-08 14:44:54 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:54
+- tokens：输入 1798（缓存命中 256）/ 输出 79
+- 费用：¥0.001863（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：深拆Amazon Ergo:用 55B 激活参数,撬动 1.1T 参数,旗舰级 Coding 能力只卖 1 美元? 正文： 深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？ 16 层读取完整历史支撑百万上下文，DSpark 将生成速度提升近 3 倍。 作者丨郑佳美 编辑丨岑 峰 刚刚，亚马逊正式发布了开放权重模型 Amazon Ergo。 这次发布有一组很有意思的数字：模型总参数达到 1.1 万亿，但每个 Token 实际激活的参数只有 550 亿，上下文窗口达到 100 万 Token，标准服务 …
+- 回答：{"topic":"亚马逊发布开放权重模型Ergo","entities":["Amazon Ergo","亚马逊","Kimi K2 Base","DSpark"],"key_claim":"亚马逊发布开放权重模型Ergo，总参数1.1万亿、每Token激活550亿，支持100万Token上下文。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:44:56 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:56
+- tokens：输入 1734（缓存命中 256）/ 输出 82
+- 费用：¥0.001811（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：“外界有些低估了我们的芯片业务” 亚马逊加码AI全栈竞争,计划未来两年再部署200万块GPU 正文： “外界有些低估了我们的芯片业务” 亚马逊加码AI全栈竞争，计划未来两年再部署200万块GPU 文 | 《北美前哨》康路 发自美国拉斯维加斯 “过去，我们设计和优化技术，主要围绕人与软件的交互。但AI智能体改变了这一点。它们正在成为我们服务的新一代超级用户，带来的流量模式和工作负载，是现有系统最初没有为之设计的。” 近日，亚马逊云科技（AWS）首席执行官马特·加尔曼（Matt Garman）在美国拉斯维加斯举行的年度全球大会re：Invent上表示，“这意味着软件的 …
+- 回答：{"topic":"亚马逊加码AI芯片与开放模型","entities":["亚马逊云科技","Trainium 4","Ergo","贝索斯","OpenAI"],"key_claim":"亚马逊云科技发布开放权重大模型Ergo，并计划未来两年再部署200万块英伟达GPU。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:44:57 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:44:57
+- tokens：输入 1672（缓存命中 256）/ 输出 90
+- 费用：¥0.001781（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：亚马逊发布更快的AI推理芯片Trainium3SR,并公布Trainium、Graviton和Nitro系列新进展 正文： 亚马逊发布更快的AI推理芯片Trainium3SR，并公布Trainium、Graviton和Nitro系列新进展  美通社  2026-12-08 11:24美速通商务咨询（上海）有限公司北京分公司官方账号  关注  导读  Trainium3SR把预填充和解码拆给两种芯片，Ergo模型生成速度冲到每秒2200个token。亚马逊自研芯片年化营收已超250亿美元，Trainium4、Graviton5和Nitro v7也在同步推进，这条技术 …
+- 回答：{"topic":"亚马逊发布Trainium3SR推理芯片","entities":["亚马逊","Trainium3SR","Trainium4","Graviton5","Nitro v7"],"key_claim":"亚马逊推出Trainium3SR系统，将预填充与解码拆分至两种芯片，Ergo模型生成速度最高达每秒2200个token。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:45:00 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:00
+- tokens：输入 492（缓存命中 128）/ 输出 36
+- 费用：¥0.000511（标准时段）
+- 关联：raw_id=783
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊发布万亿参数开放权重模型Ergo｜亚马逊发布首个前沿开放权重模型Ergo，1.1万亿参数MoE架构，权重已上Hugging Face，但许可证禁止模型即服务转卖。  【候选报道】 亚马逊云科技:AI的价值不只在Token里,企业开始重估智能体成本｜ 近日,云巨头亚马逊云科技(AWS)在 re:Invent 2026大会上推出一系列更新,集中发布开放权重模型Amazon Ergo等新品,并在企业服务层面,宣布通过开源数据分析引擎DuckDB革新其数据分析服务、加强与OpenAI合作等。
+- 回答：{"relation": "same_event", "reason": "同一主体亚马逊发布同一模型Ergo，候选为同一发布会的综合报道", "confidence": 0.9}
+
+### 2026-12-08 14:45:01 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:01
+- tokens：输入 1177（缓存命中 384）/ 输出 41
+- 费用：¥0.000965（标准时段）
+- 关联：raw_id=783
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊发布万亿参数开放权重模型Ergo｜亚马逊发布首个前沿开放权重模型Ergo，1.1万亿参数MoE架构，权重已上Hugging Face，但许可证禁止模型即服务转卖。  【候选报道】 亚马逊云科技:AI的价值不只在Token里,企业开始重估智能体成本｜亚马逊云科技：AI的价值不只在Token里，企业开始重估智能体成本 从模型调用成本到任务完成成本，企业如何衡量AI带来的真实产出？ 近日，云巨头亚马逊云科技（AWS）在 re:Invent 2026大会上推出一系列更新，集中发布开放权重模型Amazon Ergo等新品，并在企业服务层面，宣布通过开源数据分析引擎DuckDB革新其数 …
+- 回答：{"relation": "same_thread", "reason": "候选报道提及同一大会发布Ergo，但主体内容为AI成本讨论，属同一线索后续", "confidence": 0.85}
+
+### 2026-12-08 14:45:02 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:02
+- tokens：输入 528（缓存命中 384）/ 输出 41
+- 费用：¥0.000316（标准时段）
+- 关联：raw_id=783
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊发布万亿参数开放权重模型Ergo｜亚马逊发布首个前沿开放权重模型Ergo，1.1万亿参数MoE架构，权重已上Hugging Face，但许可证禁止模型即服务转卖。  【候选报道】 亚马逊发布AI推理芯片Trainium3SR｜ 亚马逊全新发布的Ergo模型中,展示了Trainium3SR所能实现的性能。Ergo是一款面向编程与软件工程的Agentic推理模型。当仅使用Trainium3时,每秒可生成400个以上token,而能力相近的模型通常不到这一速度的一半。Trainium3与Trainium3SR协同工作时,Ergo的输出速度最高可达每秒2200个Token,接近Er …
+- 回答：{"relation": "same_thread", "reason": "同一主体亚马逊，但候选聚焦Trainium3SR芯片发布，是Ergo模型后的另一动作", "confidence": 0.85}
+
+### 2026-12-08 14:45:03 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:03
+- tokens：输入 838（缓存命中 384）/ 输出 33
+- 费用：¥0.000594（标准时段）
+- 关联：raw_id=783
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊发布万亿参数开放权重模型Ergo｜亚马逊发布首个前沿开放权重模型Ergo，1.1万亿参数MoE架构，权重已上Hugging Face，但许可证禁止模型即服务转卖。  【候选报道】 亚马逊发布AI推理芯片Trainium3SR｜亚马逊发布AI推理芯片Trainium3SR 【TechWeb】12月8日消息，在2026亚马逊云科技re:Invent全球大会上，亚马逊宣布推进其三大自研芯片家族：推出Trainium3SR，这是一套将Trainium3与全新静态随机存取存储器（SRAM）的芯片相结合的新系统，旨在提升AI推理速度和能效。 Trainium3SR是一套配备专用SRAM …
+- 回答：{"relation": "unrelated", "reason": "亚马逊发布芯片与发布模型是不同动作，非同一事件", "confidence": 0.9}
+
+### 2026-12-08 14:45:05 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:05
+- tokens：输入 554（缓存命中 384）/ 输出 41
+- 费用：¥0.000342（标准时段）
+- 关联：raw_id=783
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊发布万亿参数开放权重模型Ergo｜亚马逊发布首个前沿开放权重模型Ergo，1.1万亿参数MoE架构，权重已上Hugging Face，但许可证禁止模型即服务转卖。  【候选报道】 亚马逊发布更快的AI推理芯片Trainium3SR,并公布Trainium、Graviton和Nitro系列新进展｜ Ergo显示出Trainium3SR的速度优势 亚马逊全新发布的Ergo模型中,展示了Trainium3SR所能实现的性能。Ergo是一款面向编程与软件工程的Agentic推理模型。当仅使用Trainium3时,每秒可生成400个以上token,而能力相近的模型通常不到这一速度的一 …
+- 回答：{"relation": "same_thread", "reason": "同一主体亚马逊，但候选报道聚焦芯片发布，Ergo仅作性能展示，属后续进展", "confidence": 0.85}
+
+### 2026-12-08 14:45:06 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:06
+- tokens：输入 1190（缓存命中 384）/ 输出 36
+- 费用：¥0.000958（标准时段）
+- 关联：raw_id=783
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊发布万亿参数开放权重模型Ergo｜亚马逊发布首个前沿开放权重模型Ergo，1.1万亿参数MoE架构，权重已上Hugging Face，但许可证禁止模型即服务转卖。  【候选报道】 亚马逊发布更快的AI推理芯片Trainium3SR,并公布Trainium、Graviton和Nitro系列新进展｜亚马逊发布更快的AI推理芯片Trainium3SR，并公布Trainium、Graviton和Nitro系列新进展 核心要点 北京——2026年12月8日，在2026亚马逊云科技re:Invent全球大会上，亚马逊宣布推进其三大自研芯片家族：推出Trainium3SR，这是一套将Tr …
+- 回答：{"relation": "unrelated", "reason": "亚马逊发布Ergo模型与发布Trainium3SR芯片是不同产品动作", "confidence": 0.95}
+
+### 2026-12-08 14:45:07 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:07
+- tokens：输入 708（缓存命中 384）/ 输出 35
+- 费用：¥0.000472（标准时段）
+- 关联：raw_id=783
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊发布万亿参数开放权重模型Ergo｜亚马逊发布首个前沿开放权重模型Ergo，1.1万亿参数MoE架构，权重已上Hugging Face，但许可证禁止模型即服务转卖。  【候选报道】 1.1万亿参数只激活550亿,亚马逊把旗舰编程模型卖到1美元｜ 亚马逊发布了一款叫 Ergo 的模型,参数表上有一组反差极大的数字:总参数1.1 万亿,但每个 Token 实际激活的参数只有550 亿。上下文窗口100 万 Token,标准服务生成速度超过每秒400 Token,面向软件工程和 Agent 工作流提供服务。 亚马逊给它的定位很明确:让模型承担过去需要旗舰级模型才能完成的复杂编程、工 …
+- 回答：{"relation": "same_event", "reason": "同一Ergo模型发布，候选为技术细节与定价的补充报道", "confidence": 0.95}
+
+### 2026-12-08 14:45:08 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:08
+- tokens：输入 1282（缓存命中 384）/ 输出 32
+- 费用：¥0.001034（标准时段）
+- 关联：raw_id=783
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊发布万亿参数开放权重模型Ergo｜亚马逊发布首个前沿开放权重模型Ergo，1.1万亿参数MoE架构，权重已上Hugging Face，但许可证禁止模型即服务转卖。  【候选报道】 1.1万亿参数只激活550亿,亚马逊把旗舰编程模型卖到1美元｜亚马逊发布了一款叫 Ergo 的模型，参数表上有一组反差极大的数字：总参数 1.1 万亿，但每个 Token 实际激活的参数只有 550 亿。上下文窗口 100 万 Token，标准服务生成速度超过每秒 400 Token，面向软件工程和 Agent 工作流提供服务。 亚马逊给它的定位很明确：让模型承担过去需要旗舰级模型才能完成的复杂编 …
+- 回答：{"relation": "same_event", "reason": "同一Ergo模型发布，候选为技术细节展开报道", "confidence": 0.95}
+
+### 2026-12-08 14:45:09 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:09
+- tokens：输入 1626（缓存命中 256）/ 输出 91
+- 费用：¥0.001739（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：亚马逊云科技:AI的价值不只在Token里,企业开始重估智能体成本 正文： 亚马逊云科技：AI的价值不只在Token里，企业开始重估智能体成本 从模型调用成本到任务完成成本，企业如何衡量AI带来的真实产出？ 近日，云巨头亚马逊云科技（AWS）在 re:Invent 2026大会上推出一系列更新，集中发布开放权重模型Amazon Ergo等新品，并在企业服务层面，宣布通过开源数据分析引擎DuckDB革新其数据分析服务、加强与OpenAI合作等。 记者在大会现场观察到，相较于模型能力和算力规模，企业如何衡量AI投入、如何将技术能力转化为实际业务回报，也成为云服务商及其 …
+- 回答：{"topic":"AWS发布新品并重估AI智能体成本","entities":["亚马逊云科技","Amazon Ergo","DuckDB","OpenAI","Sam Altman"],"key_claim":"AWS在re:Invent 2026发布开放权重模型Amazon Ergo等新品，并倡导企业从Token消耗转向任务完成成本衡量AI价值。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:45:10 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:10
+- tokens：输入 1815（缓存命中 256）/ 输出 83
+- 费用：¥0.001896（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：1.1万亿参数只激活550亿,亚马逊把旗舰编程模型卖到1美元 正文： 亚马逊发布了一款叫 Ergo 的模型，参数表上有一组反差极大的数字：总参数 1.1 万亿，但每个 Token 实际激活的参数只有 550 亿。上下文窗口 100 万 Token，标准服务生成速度超过每秒 400 Token，面向软件工程和 Agent 工作流提供服务。 亚马逊给它的定位很明确：让模型承担过去需要旗舰级模型才能完成的复杂编程、工具调用和长流程任务，同时把持续运行的成本降下来。这个定位放在 Coding Agent 场景里更好理解——一个 Agent 完成开发任务，可能要读取整个代码 …
+- 回答：{"topic":"亚马逊发布万亿参数编程模型Ergo","entities":["亚马逊","Ergo","vLLM","Amazon Bedrock","Trainium3"],"key_claim":"亚马逊发布Ergo稀疏MoE模型，总参数1.1万亿、每Token激活550亿，支持100万Token上下文。","event_type":"模型发布","importance":5,"relevance":0.95}
+
+### 2026-12-08 14:45:13 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:13
+- tokens：输入 537（缓存命中 128）/ 输出 38
+- 费用：¥0.000564（标准时段）
+- 关联：raw_id=757
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊发布开源权重模型Ergo｜亚马逊发布开源权重智能体推理模型Ergo，主打快速低成本，在多项编码基准上领先美国开源模型。  【候选报道】 花旗:美国前沿模型月均发布量降至17个,开源权重新增数量下降近四成｜ 开源权重供给收缩:安全防护与部署成本双重施压 开源权重模型的新增数量正在减少。花旗数据显示,过去90天新增的开放权重模型数量已从五周前的58个降至36个。与此同时,开源模型与专有模型之间的能力差距有所扩大:开放权重模型的最高得分停留在47分,而专有模型得分持续提高,前者得分相当于后者的比例已从10月底的80%降至72%。 花旗认为,模型蒸馏风险正在推动头部实验室加强模型访 …
+- 回答：{"relation": "unrelated", "reason": "种子是亚马逊发布模型，候选是花旗报告开源模型整体趋势，主体不同", "confidence": 0.95}
+
+### 2026-12-08 14:45:14 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:14
+- tokens：输入 559（缓存命中 256）/ 输出 39
+- 费用：¥0.000464（标准时段）
+- 关联：raw_id=757
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊发布开源权重模型Ergo｜亚马逊发布开源权重智能体推理模型Ergo，主打快速低成本，在多项编码基准上领先美国开源模型。  【候选报道】 亚马逊发布AI推理芯片Trainium3SR｜ 亚马逊全新发布的Ergo模型中,展示了Trainium3SR所能实现的性能。Ergo是一款面向编程与软件工程的Agentic推理模型。当仅使用Trainium3时,每秒可生成400个以上token,而能力相近的模型通常不到这一速度的一半。Trainium3与Trainium3SR协同工作时,Ergo的输出速度最高可达每秒2200个Token,接近Ergo原本已处于行业领先水平的标准运行速度的5 …
+- 回答：{"relation": "same_thread", "reason": "同一主体亚马逊，但候选报道聚焦Trainium3SR芯片发布，属后续不同事件", "confidence": 0.85}
+
+### 2026-12-08 14:45:15 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:15
+- tokens：输入 825（缓存命中 256）/ 输出 36
+- 费用：¥0.000718（标准时段）
+- 关联：raw_id=757
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊发布开源权重模型Ergo｜亚马逊发布开源权重智能体推理模型Ergo，主打快速低成本，在多项编码基准上领先美国开源模型。  【候选报道】 亚马逊发布AI推理芯片Trainium3SR｜亚马逊发布AI推理芯片Trainium3SR 【TechWeb】12月8日消息，在2026亚马逊云科技re:Invent全球大会上，亚马逊宣布推进其三大自研芯片家族：推出Trainium3SR，这是一套将Trainium3与全新静态随机存取存储器（SRAM）的芯片相结合的新系统，旨在提升AI推理速度和能效。 Trainium3SR是一套配备专用SRAM芯片的新系统，与Trainium3协同工作。 …
+- 回答：{"relation": "unrelated", "reason": "主体同为亚马逊但动作不同：一为发布模型，一为发布芯片", "confidence": 0.9}
+
+### 2026-12-08 14:45:16 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:16
+- tokens：输入 541（缓存命中 256）/ 输出 37
+- 费用：¥0.000438（标准时段）
+- 关联：raw_id=757
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊发布开源权重模型Ergo｜亚马逊发布开源权重智能体推理模型Ergo，主打快速低成本，在多项编码基准上领先美国开源模型。  【候选报道】 亚马逊发布更快的AI推理芯片Trainium3SR,并公布Trainium、Graviton和Nitro系列新进展｜ Ergo显示出Trainium3SR的速度优势 亚马逊全新发布的Ergo模型中,展示了Trainium3SR所能实现的性能。Ergo是一款面向编程与软件工程的Agentic推理模型。当仅使用Trainium3时,每秒可生成400个以上token,而能力相近的模型通常不到这一速度的一半。Trainium3与Trainium3S …
+- 回答：{"relation": "same_thread", "reason": "同一主体亚马逊的另一次发布，芯片与模型进展相关但非同一事件", "confidence": 0.85}
+
+### 2026-12-08 14:45:17 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:17
+- tokens：输入 1177（缓存命中 256）/ 输出 43
+- 费用：¥0.001098（标准时段）
+- 关联：raw_id=757
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊发布开源权重模型Ergo｜亚马逊发布开源权重智能体推理模型Ergo，主打快速低成本，在多项编码基准上领先美国开源模型。  【候选报道】 亚马逊发布更快的AI推理芯片Trainium3SR,并公布Trainium、Graviton和Nitro系列新进展｜亚马逊发布更快的AI推理芯片Trainium3SR，并公布Trainium、Graviton和Nitro系列新进展 核心要点 北京——2026年12月8日，在2026亚马逊云科技re:Invent全球大会上，亚马逊宣布推进其三大自研芯片家族：推出Trainium3SR，这是一套将Trainium3与全新静态随机存取存储器（SR …
+- 回答：{"relation": "same_thread", "reason": "同一主体亚马逊，但动作不同：前者发布Ergo模型，后者发布芯片，属同一线索不同事件", "confidence": 0.85}
+
+### 2026-12-08 14:45:18 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:18
+- tokens：输入 697（缓存命中 256）/ 输出 35
+- 费用：¥0.000586（标准时段）
+- 关联：raw_id=757
+- 备注：backfill judge
+- 提示词：【种子事件】 亚马逊发布开源权重模型Ergo｜亚马逊发布开源权重智能体推理模型Ergo，主打快速低成本，在多项编码基准上领先美国开源模型。  【候选报道】 亚马逊首款开放权重大模型Ergo发布,主打企业数据隐私保护｜亚马逊首款开放权重大模型Ergo发布,主打企业数据隐私保护 【环球网科技综合报道】12月2日,据外媒TechCrunch消息,亚马逊日前正式推出自研首款开放权重大模型Ergo,主打企业级AI智能体与软件开发场景,核心卖点是帮助企业保护业务提示词与内部数据,避免企业数据流向外部AI服务商。 Ergo参数规模达到1.1万亿,面向长周期任务优化,适配AI智能体工作流。作为开放权重模型,企 …
+- 回答：{"relation": "same_event", "reason": "同一主体亚马逊发布同一款Ergo模型，媒体转述官方发布", "confidence": 0.95}
+
+### 2026-12-08 14:45:19 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:19
+- tokens：输入 1671（缓存命中 256）/ 输出 86
+- 费用：¥0.001764（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：亚马逊发布更快的AI推理芯片Trainium3SR,并公布Trainium、Graviton和Nitro系列新进展 正文： 亚马逊发布更快的AI推理芯片Trainium3SR，并公布Trainium、Graviton和Nitro系列新进展 核心要点 北京——2026年12月8日，在2026亚马逊云科技re:Invent全球大会上，亚马逊宣布推进其三大自研芯片家族：推出Trainium3SR，这是一套将Trainium3与全新静态随机存取存储器（SRAM）的芯片相结合的新系统，旨在提升AI推理速度和能效；同时推出六款全新Graviton5实例与Nitro v7，为云 …
+- 回答：{"topic":"亚马逊发布Trainium3SR推理芯片","entities":["亚马逊","Trainium3SR","Trainium4","Graviton5","Nitro v7"],"key_claim":"亚马逊推出Trainium3SR系统，将Trainium3与专用SRAM芯片结合以加速AI推理，现已限量预览。","event_type":"产品上线","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:45:24 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:24
+- tokens：输入 702（缓存命中 128）/ 输出 42
+- 费用：¥0.000745（标准时段）
+- 关联：raw_id=683
+- 备注：backfill judge
+- 提示词：【种子事件】 Hugging Face 发布代理运行时 LoRA 适配器｜Hugging Face 开源在真实代理框架内用强化学习训练的 LoRA 适配器，Pi 下 Terminal-Bench 通过率从 39% 升至 55%。  【候选报道】 Hugging Face 开源 Harness Adapters 训练配方,编码智能体省 38% token｜ 12月7日,Hugging Face 发布 Harness Adapters 训练配方,探索通过轻量级适配器训练,让开放权重模型更好地适应不同 AI 智能体框架。该方案冻结基础模型权重,仅训练 LoRA 适配器,并采用 TRL 提供的异步 G …
+- 回答：{"relation": "same_event", "reason": "同一发布：Hugging Face 开源 LoRA 适配器训练配方，Pi 框架数据一致", "confidence": 0.95}
+
+### 2026-12-08 14:45:25 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:25
+- tokens：输入 1185（缓存命中 256）/ 输出 39
+- 费用：¥0.001090（标准时段）
+- 关联：raw_id=683
+- 备注：backfill judge
+- 提示词：【种子事件】 Hugging Face 发布代理运行时 LoRA 适配器｜Hugging Face 开源在真实代理框架内用强化学习训练的 LoRA 适配器，Pi 下 Terminal-Bench 通过率从 39% 升至 55%。  【候选报道】 Hugging Face 开源 Harness Adapters 训练配方,编码智能体省 38% token｜���Hugging Face ���� Harness Adapters ѵ���䷽��̽��ͨ��������������ѵ�����ÿ���Ȩ��ģ���õ���Ӧ��ͬ AI �������ܡ� 12��7�գ�Hugging Face …
+- 回答：{"relation": "same_event", "reason": "同一主体Hugging Face发布同一LoRA适配器/训练配方，属同一批次", "confidence": 0.9}
+
+### 2026-12-08 14:45:26 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:26
+- tokens：输入 710（缓存命中 256）/ 输出 37
+- 费用：¥0.000607（标准时段）
+- 关联：raw_id=683
+- 备注：backfill judge
+- 提示词：【种子事件】 Hugging Face 发布代理运行时 LoRA 适配器｜Hugging Face 开源在真实代理框架内用强化学习训练的 LoRA 适配器，Pi 下 Terminal-Bench 通过率从 39% 升至 55%。  【候选报道】 冲到HF趋势第二后,Hugging Face把定制模型配方开源了｜冲到HF趋势第二后,Hugging Face把定制模型配方开源了 定制模型这条路,Hugging Face 选择把配方直接摊开。官方给出的说法是:面向最高性能、成本与自主可控的定制模型,未来属于开源。 上周,团队发布了Qwen3.8-27B-pi-adapted,这款模型冲到了 Hugg …
+- 回答：{"relation": "same_thread", "reason": "同一主体Hugging Face的后续动作，先发适配模型再开源配方", "confidence": 0.85}
+
+### 2026-12-08 14:45:27 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:27
+- tokens：输入 806（缓存命中 256）/ 输出 37
+- 费用：¥0.000703（标准时段）
+- 关联：raw_id=683
+- 备注：backfill judge
+- 提示词：【种子事件】 Hugging Face 发布代理运行时 LoRA 适配器｜Hugging Face 开源在真实代理框架内用强化学习训练的 LoRA 适配器，Pi 下 Terminal-Bench 通过率从 39% 升至 55%。  【候选报道】 冲到HF趋势第二后,Hugging Face把定制模型配方开源了｜定制模型这条路，Hugging Face 选择把配方直接摊开。官方给出的说法是：面向最高性能、成本与自主可控的定制模型，未来属于开源。 上周，团队发布了 Qwen3.8-27B-pi-adapted，这款模型冲到了 Hugging Face 趋势榜第二位。同一批还放出了一组经过 harn …
+- 回答：{"relation": "same_thread", "reason": "同一主体Hugging Face的后续动作，先发适配器后开源配方", "confidence": 0.85}
+
+### 2026-12-08 14:45:28 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:28
+- tokens：输入 745（缓存命中 256）/ 输出 34
+- 费用：¥0.000630（标准时段）
+- 关联：raw_id=683
+- 备注：backfill judge
+- 提示词：【种子事件】 Hugging Face 发布代理运行时 LoRA 适配器｜Hugging Face 开源在真实代理框架内用强化学习训练的 LoRA 适配器，Pi 下 Terminal-Bench 通过率从 39% 升至 55%。  【候选报道】 35B!阿里Qwen4开源首发:1/6成本更强性能,比肩千亿旗舰,18GB内存能跑｜ 智东西12月4日报道,刚刚,阿里正式开源Qwen4-35B-A3B,这是Qwen4系列首款开源模型。 千问上一代中小尺寸模型Qwen3.8-27B一度被开发者称为:“同级别模型之王”。在Qwen4-Max发布之前,不少开发者便开始期待Qwen4-27B的到来。此次阿里 …
+- 回答：{"relation": "unrelated", "reason": "主体不同：Hugging Face 与阿里各自发布不同产品", "confidence": 0.97}
+
+### 2026-12-08 14:45:28 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:28
+- tokens：输入 560（缓存命中 256）/ 输出 38
+- 费用：¥0.000461（标准时段）
+- 关联：raw_id=683
+- 备注：backfill judge
+- 提示词：【种子事件】 Hugging Face 发布代理运行时 LoRA 适配器｜Hugging Face 开源在真实代理框架内用强化学习训练的 LoRA 适配器，Pi 下 Terminal-Bench 通过率从 39% 升至 55%。  【候选报道】 Qwen3.8新模型发布:3B激活参数配1M上下文｜Qwen3.8新模型发布:3B激活参数配1M上下文 Qwen3.8系列新模型正式发布。从跑分看,它的位置正好落在Qwen3.8-Flash-Next与Qwen3.8-27B之间。 规格上有几个关键点:原生1M上下文窗口,支持图像与视频,激活参数仅3B。架构采用混合线性/稀疏注意力MoE,外加20B的n …
+- 回答：{"relation": "unrelated", "reason": "主体不同：Hugging Face发布LoRA适配器 vs Qwen发布新模型", "confidence": 0.95}
+
+### 2026-12-08 14:45:29 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:29
+- tokens：输入 766（缓存命中 256）/ 输出 38
+- 费用：¥0.000667（标准时段）
+- 关联：raw_id=683
+- 备注：backfill judge
+- 提示词：【种子事件】 Hugging Face 发布代理运行时 LoRA 适配器｜Hugging Face 开源在真实代理框架内用强化学习训练的 LoRA 适配器，Pi 下 Terminal-Bench 通过率从 39% 升至 55%。  【候选报道】 Qwen3.8-27B 挂 pi LoRA:8 题实测与参数｜ Hugging Face 给 Qwen3.8-27B 放出了一个 319MB 的 LoRA 补丁,官方说 SWE-bench Pro 提升 25.5 个百分点。我用本机双卡(RTX 2080 Ti 22G + 4060 Ti 16G)做了同一套配对实测:准确率没有提升,但同样的题它更少步数 …
+- 回答：{"relation": "same_thread", "reason": "同一LoRA适配器，候选为第三方实测与参数补充，非同一发布事件", "confidence": 0.85}
+
+### 2026-12-08 14:45:31 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:31
+- tokens：输入 766（缓存命中 512）/ 输出 33
+- 费用：¥0.000396（标准时段）
+- 关联：raw_id=683
+- 备注：backfill judge
+- 提示词：【种子事件】 Hugging Face 发布代理运行时 LoRA 适配器｜Hugging Face 开源在真实代理框架内用强化学习训练的 LoRA 适配器，Pi 下 Terminal-Bench 通过率从 39% 升至 55%。  【候选报道】 Qwen3.8-27B 挂 pi LoRA:8 题实测与参数｜ Hugging Face 给 Qwen3.8-27B 放出了一个 319MB 的 LoRA 补丁,官方说 SWE-bench Pro 提升 25.5 个百分点。我用本机双卡(RTX 2080 Ti 22G + 4060 Ti 16G)做了同一套配对实测:准确率没有提升,但同样的题它更少步数 …
+- 回答：{"relation": "same_thread", "reason": "同一LoRA适配器的后续实测报道，非同一批次发布", "confidence": 0.9}
+
+### 2026-12-08 14:45:33 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:33
+- tokens：输入 742（缓存命中 256）/ 输出 43
+- 费用：¥0.000663（标准时段）
+- 关联：raw_id=683
+- 备注：backfill judge
+- 提示词：【种子事件】 Hugging Face 发布代理运行时 LoRA 适配器｜Hugging Face 开源在真实代理框架内用强化学习训练的 LoRA 适配器，Pi 下 Terminal-Bench 通过率从 39% 升至 55%。  【候选报道】 不重训 Qwen3.8-27B,只让 16 层循环三遍:代码能力涨了也不雷霆大思考了｜ 2026 年 11 月,Jason Titus 借鉴Inkling-2-Mini的循环计算思路,开源了Looped-Qwen3.8-27B:在冻结的Qwen/Qwen3.8-27B基座上外挂约240 MB、共62,853,632个参数的适配器,让中间层在单次生成中多 …
+- 回答：{"relation": "unrelated", "reason": "主体不同：Hugging Face 发布代理 LoRA 适配器，Jason Titus 开源循环适配器", "confidence": 0.95}
+
+### 2026-12-08 14:45:34 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:34
+- tokens：输入 711（缓存命中 256）/ 输出 36
+- 费用：¥0.000604（标准时段）
+- 关联：raw_id=683
+- 备注：backfill judge
+- 提示词：【种子事件】 Hugging Face 发布代理运行时 LoRA 适配器｜Hugging Face 开源在真实代理框架内用强化学习训练的 LoRA 适配器，Pi 下 Terminal-Bench 通过率从 39% 升至 55%。  【候选报道】 自己找Bug/改代码,强化学习LoRA让Qwen3.8-27B化身编程智能体;Google DeepMind发布多模态知识智能体评测数据集｜Qwen3.8-27B-pi-adapted 就是为这类任务专门训练的模型适配器。它通过强化学习优化模型在 Pi 编程智能体中的表现,让 AI 不只是生成代码,还能更有效地调用工具、完成软件工程任务。 该适配器基于 …
+- 回答：{"relation": "same_event", "reason": "同一Hugging Face LoRA适配器发布，候选为详细转述", "confidence": 0.95}
+
+### 2026-12-08 14:45:35 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:35
+- tokens：输入 1272（缓存命中 256）/ 输出 36
+- 费用：¥0.001165（标准时段）
+- 关联：raw_id=683
+- 备注：backfill judge
+- 提示词：【种子事件】 Hugging Face 发布代理运行时 LoRA 适配器｜Hugging Face 开源在真实代理框架内用强化学习训练的 LoRA 适配器，Pi 下 Terminal-Bench 通过率从 39% 升至 55%。  【候选报道】 自己找Bug/改代码,强化学习LoRA让Qwen3.8-27B化身编程智能体;Google DeepMind发布多模态知识智能体评测数据集｜写代码只是编程 Agent 工作的一部分。真正的考验在于：当测试报错时，它能不能读懂项目结构、找到问题所在，调用终端执行命令，再根据反馈一步步修复？Qwen3.8-27B-pi-adapted 就是为这类任务专门训 …
+- 回答：{"relation": "same_event", "reason": "候选报道是对种子事件同一适配器发布的详细转述，主体动作一致", "confidence": 0.9}
+
+### 2026-12-08 14:45:36 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:36
+- tokens：输入 1445（缓存命中 256）/ 输出 88
+- 费用：¥0.001546（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：Hugging Face 开源 Harness Adapters 训练配方,编码智能体省 38% token 正文： ���Hugging Face ���� Harness Adapters ѵ���䷽��̽��ͨ��������������ѵ�����ÿ���Ȩ��ģ���õ���Ӧ��ͬ AI �������ܡ� 12��7�գ�Hugging Face ���� Harness Adapters ѵ���䷽��̽��ͨ��������������ѵ�����ÿ���Ȩ��ģ���õ���Ӧ��ͬ AI �������ܡ��÷����������ģ��Ȩ�أ …
+- 回答：{"topic":"Hugging Face开源智能体训练配方","entities":["Hugging Face","Harness Adapters","LoRA","TRL","Pi"],"key_claim":"Hugging Face开源Harness Adapters训练配方，用LoRA微调让模型适配不同编码智能体框架，token消耗降低38%。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:45:37 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:37
+- tokens：输入 794（缓存命中 256）/ 输出 85
+- 费用：¥0.000883（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：冲到HF趋势第二后,Hugging Face把定制模型配方开源了 正文： 定制模型这条路，Hugging Face 选择把配方直接摊开。官方给出的说法是：面向最高性能、成本与自主可控的定制模型，未来属于开源。 上周，团队发布了 Qwen3.8-27B-pi-adapted，这款模型冲到了 Hugging Face 趋势榜第二位。同一批还放出了一组经过 harness 适配的模型，官方称其在性能和成本上都有大幅改善。 这周的动作更进一步：把可完整复用的配方公开，让使用者能在自己的任务、harness 和模型组合上复现同样的结果。 几个关键信息值得记下： - 已发布模 …
+- 回答：{"topic":"Hugging Face开源定制模型配方","entities":["Hugging Face","Qwen3.8-27B-pi-adapted","harness"],"key_claim":"Hugging Face发布Qwen3.8-27B-pi-adapted并开源可复用的定制模型配方。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:45:38 UTC · extract · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:38
+- tokens：输入 1816（缓存命中 256）/ 输出 111
+- 费用：¥0.002009（标准时段）
+- 关联：无
+- 备注：backfill extract
+- 提示词：来源：backfill 标题：自己找Bug/改代码,强化学习LoRA让Qwen3.8-27B化身编程智能体;Google DeepMind发布多模态知识智能体评测数据集 正文： 写代码只是编程 Agent 工作的一部分。真正的考验在于：当测试报错时，它能不能读懂项目结构、找到问题所在，调用终端执行命令，再根据反馈一步步修复？Qwen3.8-27B-pi-adapted 就是为这类任务专门训练的模型适配器。它通过强化学习优化模型在 Pi 编程智能体中的表现，让 AI 不只是生成代码，还能更有效地调用工具、完成软件工程任务。 该适配器基于 Qwen3.8-27B 构建，采用 LoRA 方式进行参数 …
+- 回答：{"topic":"Qwen3.8-27B编程智能体LoRA适配器发布","entities":["Qwen3.8-27B","Pi Coding Agent","SWE-bench Pro","Terminal-Bench 2.1","HyperAI"],"key_claim":"基于Qwen3.8-27B的强化学习LoRA适配器在SWE-bench Pro得分从39.2%提升至64.7%。","event_type":"模型发布","importance":4,"relevance":0.9}
+
+### 2026-12-08 14:45:47 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:47
+- tokens：输入 690（缓存命中 128）/ 输出 39
+- 费用：¥0.000721（标准时段）
+- 关联：raw_id=610
+- 备注：backfill judge
+- 提示词：【种子事件】 提出零超参token级信用分配方法ARG｜提出零超参数token级信用分配规则ARG，在252次运行中较Uniform提升准确率7.42个百分点。  【候选报道】 大模型推理强化学习算法解析:GRPO(Group Relative Policy Optimization)2026终极指南｜ 当我们站在2026年5月的时间节点回望,人工智能领域在过去两年间经历了堪称地质运动般的剧变。如果说2024年是推理模型(Reasoning Model)的“寒武纪大爆发”,那么2025年至2026年则是这场爆发的“造山运动期”。在这场重塑AI基础设施的宏大进程中,GRPO(Group Rela …
+- 回答：{"relation": "unrelated", "reason": "种子讲ARG信用分配方法，候选讲GRPO算法指南，主体与动作均不同", "confidence": 0.95}
+
+### 2026-12-08 14:45:48 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:48
+- tokens：输入 685（缓存命中 256）/ 输出 39
+- 费用：¥0.000590（标准时段）
+- 关联：raw_id=610
+- 备注：backfill judge
+- 提示词：【种子事件】 提出零超参token级信用分配方法ARG｜提出零超参数token级信用分配规则ARG，在252次运行中较Uniform提升准确率7.42个百分点。  【候选报道】 Agentic RL 正在重新定义 AI 的下限｜而 Agentic RL 要做的,是让这支笔拥有自主意识:它能感知你的需求、拆解任务、调用搜索引擎和代码工具、发现中间步骤出了错、自我反思并调整策略,最终交付一个完整的成果。 这种从“文本生成器”到“自主智能体”的跃迁,看似只是训练方法的迭代,实则意味着 AI 能力的维度被彻底打开。从 DeepSeek-R1 的推理能力到 GLM-5.2 的长程任务优化,再到字节跳动  …
+- 回答：{"relation": "unrelated", "reason": "种子是ARG信用分配方法，候选是Agentic RL综述，主体与动作均不同", "confidence": 0.95}
+
+### 2026-12-08 14:45:49 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:49
+- tokens：输入 707（缓存命中 256）/ 输出 37
+- 费用：¥0.000604（标准时段）
+- 关联：raw_id=610
+- 备注：backfill judge
+- 提示词：【种子事件】 提出零超参token级信用分配方法ARG｜提出零超参数token级信用分配规则ARG，在252次运行中较Uniform提升准确率7.42个百分点。  【候选报道】 2026 年面向 LLM 的 RL方法总结:从 PPO 到 DPO 到 GRPO,再到多智能体 RL｜ 现在训练模型要回答的问题已经不是“要不要用 RL”,而是:哪一种 RL,基于什么信号,配多大的基础设施预算。会用一点篇幅讲历史,更多篇幅留给 PPO、DPO、GRPO 和 MARL——它们是什么、各自适合什么场景、实际中会在哪里坏掉,以及今天的开源技术栈大概长什么样。 1992 年——REINFORCE,策略梯度 R …
+- 回答：{"relation": "unrelated", "reason": "种子是提出ARG方法，候选是RL方法综述，主体与动作均不同", "confidence": 0.95}
+
+### 2026-12-08 14:45:49 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:49
+- tokens：输入 685（缓存命中 256）/ 输出 31
+- 费用：¥0.000558（标准时段）
+- 关联：raw_id=610
+- 备注：backfill judge
+- 提示词：【种子事件】 提出零超参token级信用分配方法ARG｜提出零超参数token级信用分配规则ARG，在252次运行中较Uniform提升准确率7.42个百分点。  【候选报道】 伯克利团队提出「上下文价值学习」ICVL:让RL微调实现token级信用分配｜ 用强化学习(RL)微调 大语言模型 (LLM),在对齐人类偏好和激发推理能力上都非常有效。 然而, 在为 长程任务 训练策略时,稀疏的结果奖励只能提供很差的 信用分配 ,导致学习不稳定且效率低下 。在这类设置下, 价值函数 是提供 token 级训练信号并稳定学习的有效工具。 在这项工作中, 加州大学伯克利分校 教授、Physical In …
+- 回答：{"relation": "unrelated", "reason": "不同团队提出不同方法，主体与动作均不同", "confidence": 0.95}
+
+### 2026-12-08 14:45:50 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:50
+- tokens：输入 576（缓存命中 256）/ 输出 38
+- 费用：¥0.000477（标准时段）
+- 关联：raw_id=610
+- 备注：backfill judge
+- 提示词：【种子事件】 提出零超参token级信用分配方法ARG｜提出零超参数token级信用分配规则ARG，在252次运行中较Uniform提升准确率7.42个百分点。  【候选报道】 价值模型不是没用,是架构不对!生成式Critic重新定义LLM强化学习信用分配｜ 经典RL 算法 PPO(Proximal Policy Optimization)的解法是训练一个价值模型(Critic),估计序列中每个 token 的价值(Value),借此将信用精确分配到每一步。然而在 LLM 的实践中,随着生成序列越来越长、任务越来越复杂,Critic 的训练逐渐变得不稳定,效果也难以保证。 于是,研究者转向更简 …
+- 回答：{"relation": "unrelated", "reason": "候选讨论生成式Critic架构，种子提出ARG方法，主体与动作均不同", "confidence": 0.9}
+
+### 2026-12-08 14:45:50 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:50
+- tokens：输入 680（缓存命中 256）/ 输出 36
+- 费用：¥0.000573（标准时段）
+- 关联：raw_id=610
+- 备注：backfill judge
+- 提示词：【种子事件】 提出零超参token级信用分配方法ARG｜提出零超参数token级信用分配规则ARG，在252次运行中较Uniform提升准确率7.42个百分点。  【候选报道】 信用分配｜ 信用分配,在计算机领域常称作信用赋值,是人工智能尤其是深度学习中的核心问题,旨在将系统最终输出或奖励的成败归因到内部各个组件或步骤的贡献上。 该问题在强化学习、多智能体协同、联邦学习等多个领域受到关注。针对稀疏奖励、训练不稳定等挑战,研究者提出了如关键点信用分配、时间调度、生成式Critic等多种方法以提升信用分配的精度。 中文名:信用分配 外文名:Credit Assignment 定义:将系统输出成败归 …
+- 回答：{"relation": "unrelated", "reason": "种子是具体方法ARG，候选是信用分配概念科普，非同一事件", "confidence": 0.95}
+
+### 2026-12-08 14:45:51 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:51
+- tokens：输入 596（缓存命中 256）/ 输出 37
+- 费用：¥0.000493（标准时段）
+- 关联：raw_id=610
+- 备注：backfill judge
+- 提示词：【种子事件】 提出零超参token级信用分配方法ARG｜提出零超参数token级信用分配规则ARG，在252次运行中较Uniform提升准确率7.42个百分点。  【候选报道】 大模型后训练中的GRPO算法剖析｜ 这些任务有比较明确的: 状态 s 动作 a 每一步奖励  r t 状态转移 而在LLM 后训练里,情况不太一样。 对LLM 来说: 状态:可以理解为“当前已经生成的上下文” 动作:下一个 token 轨迹:整段输出文本 奖励:很多时候只在最后给一个整体分数 例如: 这道数学题答对了吗? 这段代码能跑通吗? 这条回答是否更符合人类偏好? 这就带来一个问题: 奖励通常是稀疏的、长程的、  …
+- 回答：{"relation": "unrelated", "reason": "种子讲ARG方法，候选讲GRPO算法剖析，主体与动作均不同", "confidence": 0.95}
+
+### 2026-12-08 14:45:52 UTC · judge · deepseek-flash
+- 时间（本地）：2026-12-08 22:45:52
+- tokens：输入 704（缓存命中 256）/ 输出 37
+- 费用：¥0.000601（标准时段）
+- 关联：raw_id=610
+- 备注：backfill judge
+- 提示词：【种子事件】 提出零超参token级信用分配方法ARG｜提出零超参数token级信用分配规则ARG，在252次运行中较Uniform提升准确率7.42个百分点。  【候选报道】 2026 年面向 LLM 的 RL方法总结:从 PPO 到 DPO 到 GRPO,再到多智能体 RL｜ (来源:DeepHub IMBA)会用一点篇幅讲历史,更多篇幅留给 PPO、DPO、GRPO 和 MARL——它们是什么、各自适合什么场景、实际中会在哪里坏掉,以及今天的开源技术栈大概长什么样。 1989 年——Q-learning,基于价值的 RL 的基石。 1992 年——REINFORCE,策略梯度 RL 的基 …
+- 回答：{"relation": "unrelated", "reason": "种子是ARG方法提出，候选是RL方法综述，主体与动作均不同", "confidence": 0.95}
+
+### 2026-12-08 14:46:15 UTC · dedupe · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:15
+- tokens：输入 448（缓存命中 128）/ 输出 32
+- 费用：¥0.000451（标准时段）
+- 关联：无
+- 备注：dedupe 8-9
+- 提示词：【已有事件 A】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。  【已有事件 B】 MiniMax发布多模态旗舰模型M4｜MiniMax发布原生多模态旗舰模型M4，总参数2.74万亿，单Token激活660亿，支持百万Token上下文。
+- 回答：{"relation": "same_event", "reason": "同一主体同一动作，均为MiniMax发布M4模型", "confidence": 0.97}
+
+### 2026-12-08 14:46:15 UTC · dedupe · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:15
+- tokens：输入 438（缓存命中 128）/ 输出 34
+- 费用：¥0.000449（标准时段）
+- 关联：无
+- 备注：dedupe 7-11
+- 提示词：【已有事件 A】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【已有事件 B】 MiniMax发布开源多模态模型M4｜MiniMax发布2.74万亿参数原生多模态旗舰模型M4，开放权重并支持国产芯片推理部署。
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax发布同一款M4模型，属同一批次", "confidence": 0.95}
+
+### 2026-12-08 14:46:16 UTC · dedupe · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:16
+- tokens：输入 465（缓存命中 128）/ 输出 31
+- 费用：¥0.000464（标准时段）
+- 关联：无
+- 备注：dedupe 12-13
+- 提示词：【已有事件 A】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【已有事件 B】 亚马逊云科技发布开源万亿参数模型Ergo｜亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。
+- 回答：{"relation": "same_event", "reason": "同一主体同一发布动作，媒体转述同一事件", "confidence": 0.97}
+
+### 2026-12-08 14:46:17 UTC · dedupe · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:17
+- tokens：输入 461（缓存命中 256）/ 输出 33
+- 费用：¥0.000342（标准时段）
+- 关联：无
+- 备注：dedupe 12-14
+- 提示词：【已有事件 A】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【已有事件 B】 亚马逊发布万亿参数开放权重模型Ergo｜亚马逊发布首个前沿开放权重模型Ergo，1.1万亿参数MoE架构，权重已上Hugging Face，但许可证禁止模型即服务转卖。
+- 回答：{"relation": "same_event", "reason": "同一模型Ergo的发布，AWS即亚马逊，同一批次", "confidence": 0.95}
+
+### 2026-12-08 14:46:18 UTC · dedupe · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:18
+- tokens：输入 444（缓存命中 128）/ 输出 34
+- 费用：¥0.000455（标准时段）
+- 关联：无
+- 备注：dedupe 9-11
+- 提示词：【已有事件 A】 MiniMax发布多模态旗舰模型M4｜MiniMax发布原生多模态旗舰模型M4，总参数2.74万亿，单Token激活660亿，支持百万Token上下文。  【已有事件 B】 MiniMax发布开源多模态模型M4｜MiniMax发布2.74万亿参数原生多模态旗舰模型M4，开放权重并支持国产芯片推理部署。
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax发布同一款M4模型，属同一批次", "confidence": 0.95}
+
+### 2026-12-08 14:46:18 UTC · dedupe · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:18
+- tokens：输入 444（缓存命中 256）/ 输出 34
+- 费用：¥0.000329（标准时段）
+- 关联：无
+- 备注：dedupe 8-11
+- 提示词：【已有事件 A】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。  【已有事件 B】 MiniMax发布开源多模态模型M4｜MiniMax发布2.74万亿参数原生多模态旗舰模型M4，开放权重并支持国产芯片推理部署。
+- 回答：{"relation": "same_event", "reason": "同一主体MiniMax发布同一款M4模型，属同一批次", "confidence": 0.95}
+
+### 2026-12-08 14:46:19 UTC · dedupe · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:19
+- tokens：输入 442（缓存命中 256）/ 输出 31
+- 费用：¥0.000315（标准时段）
+- 关联：无
+- 备注：dedupe 7-9
+- 提示词：【已有事件 A】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【已有事件 B】 MiniMax发布多模态旗舰模型M4｜MiniMax发布原生多模态旗舰模型M4，总参数2.74万亿，单Token激活660亿，支持百万Token上下文。
+- 回答：{"relation": "same_event", "reason": "同一主体同一动作，同一模型发布，参数一致", "confidence": 0.98}
+
+### 2026-12-08 14:46:20 UTC · dedupe · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:20
+- tokens：输入 442（缓存命中 256）/ 输出 33
+- 费用：¥0.000323（标准时段）
+- 关联：无
+- 备注：dedupe 7-8
+- 提示词：【已有事件 A】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【已有事件 B】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。
+- 回答：{"relation": "same_event", "reason": "同一主体同一动作，同一M4模型发布，参数一致", "confidence": 0.97}
+
+### 2026-12-08 14:46:21 UTC · dedupe · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:21
+- tokens：输入 466（缓存命中 128）/ 输出 31
+- 费用：¥0.000465（标准时段）
+- 关联：无
+- 备注：dedupe 13-14
+- 提示词：【已有事件 A】 亚马逊云科技发布开源万亿参数模型Ergo｜亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。  【已有事件 B】 亚马逊发布万亿参数开放权重模型Ergo｜亚马逊发布首个前沿开放权重模型Ergo，1.1万亿参数MoE架构，权重已上Hugging Face，但许可证禁止模型即服务转卖。
+- 回答：{"relation": "same_event", "reason": "同一主体同一模型发布，媒体转述同一事件", "confidence": 0.95}
+
+### 2026-12-08 14:46:27 UTC · dedupe · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:27
+- tokens：输入 448（缓存命中 256）/ 输出 34
+- 费用：¥0.000333（标准时段）
+- 关联：无
+- 备注：dedupe 8-9
+- 提示词：【已有事件 A】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。  【已有事件 B】 MiniMax发布多模态旗舰模型M4｜MiniMax发布原生多模态旗舰模型M4，总参数2.74万亿，单Token激活660亿，支持百万Token上下文。
+- 回答：{"relation": "same_event", "reason": "同一主体同一动作，同一模型M4的发布，参数一致", "confidence": 0.97}
+
+### 2026-12-08 14:46:28 UTC · dedupe · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:28
+- tokens：输入 438（缓存命中 256）/ 输出 34
+- 费用：¥0.000323（标准时段）
+- 关联：无
+- 备注：dedupe 7-11
+- 提示词：【已有事件 A】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【已有事件 B】 MiniMax发布开源多模态模型M4｜MiniMax发布2.74万亿参数原生多模态旗舰模型M4，开放权重并支持国产芯片推理部署。
+- 回答：{"relation": "same_event", "reason": "同一主体同一动作：MiniMax发布M4模型，参数一致", "confidence": 0.95}
+
+### 2026-12-08 14:46:29 UTC · dedupe · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:29
+- tokens：输入 465（缓存命中 256）/ 输出 31
+- 费用：¥0.000338（标准时段）
+- 关联：无
+- 备注：dedupe 12-13
+- 提示词：【已有事件 A】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【已有事件 B】 亚马逊云科技发布开源万亿参数模型Ergo｜亚马逊云科技在re:Invent 2026发布首个开源前沿模型Ergo，采用MoE架构，总参数1.1万亿，权重已在Hugging Face开放下载。
+- 回答：{"relation": "same_event", "reason": "同一主体同一发布动作，媒体转述同一事件", "confidence": 0.97}
+
+### 2026-12-08 14:46:30 UTC · dedupe · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:30
+- tokens：输入 461（缓存命中 256）/ 输出 35
+- 费用：¥0.000350（标准时段）
+- 关联：无
+- 备注：dedupe 12-14
+- 提示词：【已有事件 A】 AWS发布万亿参数开放权重模型Ergo｜AWS在re:Invent发布1.1万亿参数MoE开放权重模型Ergo，编程任务完成率65.4%，单任务成本1.41美元。  【已有事件 B】 亚马逊发布万亿参数开放权重模型Ergo｜亚马逊发布首个前沿开放权重模型Ergo，1.1万亿参数MoE架构，权重已上Hugging Face，但许可证禁止模型即服务转卖。
+- 回答：{"relation": "same_event", "reason": "同一模型Ergo的同一发布，AWS即亚马逊，媒体转述", "confidence": 0.97}
+
+### 2026-12-08 14:46:31 UTC · dedupe · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:31
+- tokens：输入 442（缓存命中 256）/ 输出 33
+- 费用：¥0.000323（标准时段）
+- 关联：无
+- 备注：dedupe 7-8
+- 提示词：【已有事件 A】 MiniMax发布M4多模态模型｜MiniMax发布总参数2.74万亿、单Token激活660亿、百万上下文的多模态模型M4。  【已有事件 B】 MiniMax发布M4旗舰模型｜MiniMax推出M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，权重拟数周内开放。
+- 回答：{"relation": "same_event", "reason": "同一主体同一动作，同一M4模型发布，参数一致", "confidence": 0.97}
+
+### 2026-12-08 14:46:37 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:37
+- tokens：输入 12430（缓存命中 384）/ 输出 1482
+- 费用：¥0.017982（标准时段）
+- 关联：raw_id=7
+- 备注：event 7 / 12 篇
+- 提示词：【报道 1】 来源：history 站点：feng.ifeng.com 时间：2026-12-04T01:08:50+00:00 链接：https://feng.ifeng.com/c/8yZkObpEHGa 标题：MiniMax 发布 3T 级开源旗舰 M4，推动国产模型智能前沿_大风号_凤凰网 正文： 12 月 3 日，MiniMax 发布新一代原生多模态旗舰模型 M4。M4 拥有 2.74 万亿总参数，单 Token 激活 660 亿参数，支持百万 Token 上下文及原生多模态能力，在编程、Computer Use、金融和芯片设计等多项任务中处于旗舰模型领先水平，并于针对真实软件工程、 …
+- 回答：{"title":"MiniMax 发布开源多模态旗舰 M4","summary":"12月3日，MiniMax 发布原生多模态模型 M4，总参数 2.74 万亿、单 Token 激活 660 亿，支持百万 Token 上下文，已在华为昇腾 950DT 与阿里平头哥真武 M890 上完成推理部署；官方测试称 100 Token/秒 单用户速度下昇腾 950DT 单芯片解码吞吐 1589 Token/秒。","why_it_matters":"权重开放且 API 已上线，国内每百万 Token 输入/输出/缓存读取 5/20/0.3 元，可直接接入或做后训练；MSA2 把 KV 缓存压到上一代约 …
+
+### 2026-12-08 14:46:42 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:42
+- tokens：输入 11037（缓存命中 384）/ 输出 1272
+- 费用：¥0.015749（标准时段）
+- 关联：raw_id=12
+- 备注：event 12 / 8 篇
+- 提示词：【报道 1】 来源：backfill 站点：baijiahao.baidu.com 时间：2026-12-02T17:18:43 链接：https://baijiahao.baidu.com/s?id=1883455538630153093&wfr=spider&for=pc 标题：开源万亿参数模型、加码自研芯片,亚马逊加入智能体争夺战 正文： 开源万亿参数模型、加码自研芯片，亚马逊加入智能体争夺战  21世纪经济报道  2026-12-02 17:18  关注  21世纪经济报道记者 彭新 张伟贤  “在亚马逊云科技（AWS），我们正在构建面向Agentic时代的技术底座，”美国当地时间12 …
+- 回答：{"title":"亚马逊发布1.1万亿参数开放权重模型Ergo","summary":"AWS在re:Invent 2026发布开放权重模型Amazon Ergo，MoE架构总参数1.1万亿、每token激活550亿，权重已在Hugging Face开放下载；官方称内部AI SWE测试单任务14.3分钟、1.41美元，DeepSWE得分74.2%。","why_it_matters":"权重可下载、支持vLLM/SGLang自部署，但许可证禁止模型即服务转卖，且2200 token/s的Turbo速度依赖Trainium3+Trainium3SR，在英伟达卡上难复现；官方基准为自报且任务集未 …
+
+### 2026-12-08 14:46:56 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 22:46:56
+- tokens：输入 6565（缓存命中 384）/ 输出 1051
+- 费用：¥0.010393（标准时段）
+- 关联：raw_id=6
+- 备注：event 6 / 7 篇
+- 提示词：【报道 1】 来源：qbitai 站点：qbitai.com 时间：2026-12-08T00:50:07+00:00 链接：https://www.qbitai.com/2026/12/515883.html 标题：KV Cache成本狂降99.4%！MiniMax源神启动 正文： KV Cache成本狂降99.4%！MiniMax源神启动 MiniMax M4还在发力 鱼羊 发自 凹非寺 量子位 | 公众号 QbitAI MiniMax M4还在发力。 深夜，MiniMax官宣开源M4背后核心基础设施组件：MFlashKV。 一出手，直接把AI推理对昂贵显存的依赖，又撕开一道口子： 把长上 …
+- 回答：{"title":"MiniMax 开源 MFlashKV，KV Cache 下沉 SSD","summary":"MiniMax 于 12 月 7 日晚开源 M4 依赖的推理组件 MFlashKV，在 PD 分离架构下把冷 KV Cache 放到远端 NVMe SSD，官方称 M4 实验中每输出 token 耗时与全显存方案一致，按 2026 年 11 月单价计成本降约 99.4%。","why_it_matters":"把长上下文 KV Cache 从 HBM 迁到 SSD，并用 MSA2 提前两层预取把 I/O 延迟藏进计算窗口，等于用存储换显存；代码与论文已开源，且同时给出 NVIDI …
+
+### 2026-12-08 14:47:01 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 22:47:01
+- tokens：输入 5812（缓存命中 512）/ 输出 1145
+- 费用：¥0.009890（标准时段）
+- 关联：raw_id=10
+- 备注：event 10 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：baijiahao.baidu.com 时间：2026-12-04T10:55:28 链接：https://baijiahao.baidu.com/s?id=1883612567294581927&wfr=spider&for=pc 标题：从35B到3B:Qwen4-35B-A3B开源,稀疏激活重写推理降本与算力网络逻辑 正文： 从35B到3B：Qwen4-35B-A3B开源，稀疏激活重写推理降本与算力网络逻辑  通信世界  2026-12-04 10:55北京优质科技领域创作者  关注  阿里开源 Qwen4-35B-A3B 模型：每次推理仅激活  …
+- 回答：{"title":"阿里开源 Qwen4-35B-A3B 稀疏 MoE 模型","summary":"2026年12月4日，阿里千问开源 Qwen4-35B-A3B，总参数350亿、单次推理激活约30亿，原生多模态、支持百万上下文，权重以 Apache 2.0 协议上线魔搭与 Hugging Face。","why_it_matters":"MoE 稀疏激活把单次计算量压到 3B 量级，量化后单卡可跑，Apache 2.0 允许直接商用与二次开发；但显存占用、专家路由通信和长上下文 KV cache 仍是部署瓶颈，官方跑分需结合第三方实测判断。","importance":4,"timelin …
+
+### 2026-12-08 14:47:07 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 22:47:07
+- tokens：输入 4300（缓存命中 384）/ 输出 1367
+- 费用：¥0.009392（标准时段）
+- 关联：raw_id=15
+- 备注：event 15 / 3 篇
+- 提示词：【报道 1】 来源：backfill 站点：hub.baai.ac.cn 时间：2026-12-05T15:30:00 链接：https://hub.baai.ac.cn/view/60370 标题：自己找Bug/改代码,强化学习LoRA让Qwen3.8-27B化身编程智能体;Google DeepMind发布多模态知识智能体评测数据集 正文： 写代码只是编程 Agent 工作的一部分。真正的考验在于：当测试报错时，它能不能读懂项目结构、找到问题所在，调用终端执行命令，再根据反馈一步步修复？Qwen3.8-27B-pi-adapted 就是为这类任务专门训练的模型适配器。它通过强化学习优化模型 …
+- 回答：{"title":"Hugging Face 开源 Harness 适配器训练方案","summary":"Hugging Face 发布可复现的 Harness 适配器训练方案：冻结基座模型，用强化学习训练 rank-32 LoRA，覆盖 Pi、OpenCode、Hermes Agent 等框架；在 Pi 框架的 Terminal-Bench 2.1 上，通过率从 39% 提升到 55%，每任务 token 从约 2.9K 降到 1.5K。","why_it_matters":"适配器、训练脚本、交互记录和 GGUF 构建均已公开在 Hugging Face Hub，可直接接入现有 agen …
+
+### 2026-12-08 14:47:11 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 22:47:11
+- tokens：输入 5506（缓存命中 5372）/ 输出 773
+- 费用：¥0.003333（标准时段）
+- 关联：raw_id=1
+- 备注：event 1 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：InfiX.ai 时间：2026-11-29T16:00:00+00:00 链接：https://infix.io/model?utm_source=Minds#1 标题：InfiX - Decentralized GenAI 正文： Less Compute.More Intelligence.Built to Grow.Less Compute. More Intelligence. Built to Grow. Nov 30, 2026InfiX Team InfiX-V1 is a mixture-of-experts (MoE) model …
+- 回答：{"title":"InfiX发布209B开源MoE模型InfiX-V1","summary":"InfiX发布InfiX-V1，MoE架构209B总参数、14B激活参数，官方称从零预训练算力成本约100万美元；基座模型在23项中英文基准平均80.59分，权重以MIT协议在Hugging Face开源。","why_it_matters":"基座权重已可下载，256K上下文可扩至1M，预训练用13.36万亿token；但数据与代码仅承诺12月上旬陆续开源，目前尚未完整放出，复现训练路径仍需等待。IPC 2.54与80.59均为官方自评口径，尚无第三方复现。","importance":4,"t …
+
+### 2026-12-08 14:47:17 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 22:47:17
+- tokens：输入 6126（缓存命中 5888）/ 输出 1304
+- 费用：¥0.005572（标准时段）
+- 关联：raw_id=2
+- 备注：event 2 / 7 篇
+- 提示词：【报道 1】 来源：backfill 站点：Ars Technica 时间：2026-11-09T16:00:00+00:00 链接：https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/?lang=it#1 标题：DeepMind reveals Gemini Robotics 2.5 and open safety benchmark "ASIMOV-jailbreak" 正文： Skip to conten …
+- 回答：{"title":"DeepMind发布Gemini Robotics 2.5并开源安全基准","summary":"谷歌DeepMind发布VLA模型Gemini Robotics 2.5，在200多项任务上评测，成功率较上一代提升30%至100%、速度快20%至30%；与Apptronik、奔驰在匈牙利和德国产线做概念验证，Apollo 2分拣零件成功率达96%。","why_it_matters":"模型原生适配Apollo 2、Franka Duo等多种机器人平台，但仅向合作伙伴开放，无公开API或权重；96%来自产线概念验证而非量产指标，最后4%的差距官方称仍难弥合。","impor …
+
+### 2026-12-08 14:47:22 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 22:47:22
+- tokens：输入 6872（缓存命中 6656）/ 输出 939
+- 费用：¥0.004105（标准时段）
+- 关联：raw_id=3
+- 备注：event 3 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：Microsoft Open Source 时间：未知 链接：https://microsoft.github.io/FreeHand/#1 标题：Freehand: The Bitter Lesson Comes to Agent Harnesses 正文： Freehand: The Bitter Lesson Comes to Agent Harnesses Zezi Zeng1,*,† · Yuke Zhao2,*,† · Muzhao Tian3,† · Yifan Yang4,‡ · Qi Dai4 Bei Liu4 · Kai Qiu4 …
+- 回答：{"title":"MSRA 开源极简 Agent Harness Freehand","summary":"微软亚洲研究院联合多校发布预印本 Freehand，只给模型约 200 词提示、单一 bash 工具和可编辑的 transcript.json 记忆文件；作者自报在 5 个基准、3 个模型家族的 11 个设置上平均比 Codex、Claude Code、Gemini CLI 高 5.1 分、成本低 49%。","why_it_matters":"把系统提示、工具集、超时和上下文压缩策略全部交给模型，静态前缀压到约 0.35K token，可直接用 pip 安装（freehand-ai， …
+
+### 2026-12-08 14:47:25 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 22:47:25
+- tokens：输入 4786（缓存命中 4608）/ 输出 808
+- 费用：¥0.003502（标准时段）
+- 关联：raw_id=4
+- 备注：event 4 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：Microsoft Azure 时间：2026-11-16T16:00:00+00:00 链接：https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/#1 标题：Continuous improvement comes to Microsoft Foundry 正文： New models ship every few weeks, and your customers ask questions no one planned  …
+- 回答：{"title":"微软Foundry上线智能体持续改进闭环","summary":"微软在Ignite大会上为Foundry加入智能体持续改进能力，将运行追踪、专家标注和评估分数汇入优化器生成配置建议，由开发者审批后发布；同时发布Decision-1.1及MAI系列新模型。","why_it_matters":"闭环把评估、诊断、候选配置搜索和部署串成可编程流程（azd ai agent eval/optimize），并支持对开放权重模型做监督微调或强化学习；但优化器、标注、黄金数据集等核心能力仍处预览，且每次运行需在项目中部署两个模型。","importance":4,"timeline" …
+
+### 2026-12-08 14:47:28 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 22:47:28
+- tokens：输入 2481（缓存命中 2304）/ 输出 585
+- 费用：¥0.002563（标准时段）
+- 关联：raw_id=5
+- 备注：event 5 / 3 篇
+- 提示词：【报道 1】 来源：backfill 站点：InfoQ 时间：2026-11-27T16:00:00+00:00 链接：https://www.infoq.com/news/2026/11/google-long-context-training/?topicPageSponsorship=b0e30aac-0bff-4989-94d2-7025546a78ff#1 标题：Google Enhances its Open-Source MaxText Training Framework for Long-Context Training 正文： Live Webinar and Q&A: G …
+- 回答：{"title":"谷歌为MaxText加入四种上下文并行策略","summary":"谷歌在开源JAX训练框架MaxText中集成All-Gather、All-to-All、P2P、A2A+P2P四种上下文并行策略，官方称在Cloud TPU上支持最长1400万token的上下文训练。","why_it_matters":"长上下文训练从单点优化变成框架层可复用实现，序列切分、KV传输和显存管理有公开代码可参考；MaxText 0.2.4已通过PyPI、DockerHub和GitHub发布，可直接接入。","importance":4,"timeline":[{"ts":"2026-12-0 …
+
+### 2026-12-08 14:47:34 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 22:47:34
+- tokens：输入 6565（缓存命中 6400）/ 输出 1224
+- 费用：¥0.005189（标准时段）
+- 关联：raw_id=6
+- 备注：event 6 / 7 篇
+- 提示词：【报道 1】 来源：qbitai 站点：qbitai.com 时间：2026-12-08T00:50:07+00:00 链接：https://www.qbitai.com/2026/12/515883.html 标题：KV Cache成本狂降99.4%！MiniMax源神启动 正文： KV Cache成本狂降99.4%！MiniMax源神启动 MiniMax M4还在发力 鱼羊 发自 凹非寺 量子位 | 公众号 QbitAI MiniMax M4还在发力。 深夜，MiniMax官宣开源M4背后核心基础设施组件：MFlashKV。 一出手，直接把AI推理对昂贵显存的依赖，又撕开一道口子： 把长上 …
+- 回答：{"title":"MiniMax 开源 MFlashKV，KV Cache 迁至 SSD","summary":"MiniMax 开源 M4 依赖的推理组件 MFlashKV，将冷 KV Cache 从 HBM 下沉到 NVMe SSD；在 M4 实验中，768 并发下每输出 token 耗时中位数 14.2ms，与全 HBM 方案持平，按 2026 年 11 月单价计算成本降低约 99.4%。","why_it_matters":"它把长上下文推理的显存瓶颈换成存储瓶颈，并给出可复用的工程路径：MSA2 提前两层预取、加速器直控 NVMe、NVIDIA 走 RoCEv2、昇腾走 AIV+U …
+
+### 2026-12-08 14:47:41 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 22:47:41
+- tokens：输入 12430（缓存命中 12288）/ 输出 1650
+- 费用：¥0.006988（标准时段）
+- 关联：raw_id=7
+- 备注：event 7 / 12 篇
+- 提示词：【报道 1】 来源：history 站点：feng.ifeng.com 时间：2026-12-04T01:08:50+00:00 链接：https://feng.ifeng.com/c/8yZkObpEHGa 标题：MiniMax 发布 3T 级开源旗舰 M4，推动国产模型智能前沿_大风号_凤凰网 正文： 12 月 3 日，MiniMax 发布新一代原生多模态旗舰模型 M4。M4 拥有 2.74 万亿总参数，单 Token 激活 660 亿参数，支持百万 Token 上下文及原生多模态能力，在编程、Computer Use、金融和芯片设计等多项任务中处于旗舰模型领先水平，并于针对真实软件工程、 …
+- 回答：{"title":"MiniMax 发布开源多模态模型 M4","summary":"12月3日，MiniMax 发布原生多模态模型 M4，总参数 2.74 万亿、单 Token 激活 660 亿，支持百万 Token 上下文，已在华为昇腾 950DT 与阿里平头哥真武 M890 上完成推理部署；官方测试称单用户 100 Token/秒时昇腾 950DT 单芯片解码吞吐 1589 Token/秒。","why_it_matters":"权重开放、API 已上线（国内每百万 Token 输入 5 元/输出 20 元），企业可在其上做后训练；MSA2 把每 Token KV 缓存降到上代约四分之一 …
+
+### 2026-12-08 14:47:44 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 22:47:44
+- tokens：输入 5812（缓存命中 5632）/ 输出 893
+- 费用：¥0.003865（标准时段）
+- 关联：raw_id=10
+- 备注：event 10 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：baijiahao.baidu.com 时间：2026-12-04T10:55:28 链接：https://baijiahao.baidu.com/s?id=1883612567294581927&wfr=spider&for=pc 标题：从35B到3B:Qwen4-35B-A3B开源,稀疏激活重写推理降本与算力网络逻辑 正文： 从35B到3B：Qwen4-35B-A3B开源，稀疏激活重写推理降本与算力网络逻辑  通信世界  2026-12-04 10:55北京优质科技领域创作者  关注  阿里开源 Qwen4-35B-A3B 模型：每次推理仅激活  …
+- 回答：{"title":"阿里开源Qwen4-35B-A3B稀疏MoE模型","summary":"12月4日，阿里千问开源Qwen4-35B-A3B，总参数350亿、单次推理激活约30亿，原生多模态、支持百万token上下文，权重以Apache 2.0协议上线魔搭与Hugging Face。","why_it_matters":"稀疏激活把单次计算量压到3B量级，量化后单卡可跑，本地私有化门槛明显下降；但显存仍需容纳全部权重与长上下文KV cache，且第三方实测显示其代码自查能力弱于同代大模型，适合当生成端而非审查端。","importance":4,"timeline":[{"ts":"202 …
+
+### 2026-12-08 14:47:50 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 22:47:50
+- tokens：输入 11037（缓存命中 10880）/ 输出 1593
+- 费用：¥0.006747（标准时段）
+- 关联：raw_id=12
+- 备注：event 12 / 8 篇
+- 提示词：【报道 1】 来源：backfill 站点：baijiahao.baidu.com 时间：2026-12-02T17:18:43 链接：https://baijiahao.baidu.com/s?id=1883455538630153093&wfr=spider&for=pc 标题：开源万亿参数模型、加码自研芯片,亚马逊加入智能体争夺战 正文： 开源万亿参数模型、加码自研芯片，亚马逊加入智能体争夺战  21世纪经济报道  2026-12-02 17:18  关注  21世纪经济报道记者 彭新 张伟贤  “在亚马逊云科技（AWS），我们正在构建面向Agentic时代的技术底座，”美国当地时间12 …
+- 回答：{"title":"亚马逊发布1.1万亿参数开放权重模型Ergo","summary":"2026年12月1日AWS re:Invent大会发布Amazon Ergo，MoE架构总参数1.1万亿、每token激活550亿，上下文100万token，权重已在Hugging Face开放下载，Bedrock定价输入1美元/百万token、输出3美元/百万token。","why_it_matters":"权重可下载并支持SGLang/vLLM自部署，但许可证禁止模型即服务转卖；2200 token/s的Turbo速度依赖Trainium3+Trainium3SR，在英伟达卡上难以复现，工程选型需先 …
+
+### 2026-12-08 14:47:55 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 22:47:55
+- tokens：输入 4300（缓存命中 4096）/ 输出 1015
+- 费用：¥0.004346（标准时段）
+- 关联：raw_id=15
+- 备注：event 15 / 3 篇
+- 提示词：【报道 1】 来源：backfill 站点：hub.baai.ac.cn 时间：2026-12-05T15:30:00 链接：https://hub.baai.ac.cn/view/60370 标题：自己找Bug/改代码,强化学习LoRA让Qwen3.8-27B化身编程智能体;Google DeepMind发布多模态知识智能体评测数据集 正文： 写代码只是编程 Agent 工作的一部分。真正的考验在于：当测试报错时，它能不能读懂项目结构、找到问题所在，调用终端执行命令，再根据反馈一步步修复？Qwen3.8-27B-pi-adapted 就是为这类任务专门训练的模型适配器。它通过强化学习优化模型 …
+- 回答：{"title":"Hugging Face 开源 Harness 适配器训练配方","summary":"Hugging Face 发布可复现的 Harness 适配器训练方案：冻结基座模型，用强化学习训练 rank-32 LoRA，覆盖 Pi、OpenCode、Hermes Agent 等框架；在 Pi 上 Terminal-Bench 2.1 通过率由 39% 升至 55%，SWE-bench Pro hard-51 由 39.2% 升至 64.7%。","why_it_matters":"适配器与训练脚本、交互记录、GGUF 构建均已公开，可直接在真实 harness 中替换基座模型而 …

@@ -5,7 +5,7 @@
     python scripts/daily.py --seeds 5 --extract-limit 20   # 小规模验证
 
 顺序是有讲究的，不能调换：
-    collect → extract → merge → backfill → build_cards
+    collect → extract → embed → merge → backfill → build_cards
     · merge 必须在 backfill 之前：先把"已经在库里的事件"认出来，
       否则同一件事会被重新建一张卡
     · build_cards 放最后：并入新成员后卡片需要重建，统一在收尾做一次
@@ -50,17 +50,20 @@ def main() -> None:
     args = ap.parse_args()
 
     started = time.perf_counter()
-    run("1/5 采集", "collect.py")
+    run("1/6 采集", "collect.py")
 
     if args.dry:
         print("\n[dry] 采集已完成，未调用任何模型。")
         return
 
     ext_args = ["--limit", str(args.extract_limit)] if args.extract_limit else []
-    run("2/5 结构化抽取", "extract.py", *ext_args)
-    run("3/5 事件归并", "merge_events.py", "--apply", "--limit", str(args.merge_limit))
-    run("4/5 补源建事件", "backfill.py", "--seeds", str(args.seeds))
-    run("5/5 生成事件卡", "build_cards.py", "--missing")
+    run("2/6 结构化抽取", "extract.py", *ext_args)
+    # 向量化必须显式跑：归并靠向量召回，缺向量的条目会被当作"无候选"直接新建事件，
+    # 结果就是同一件事第二天被建成新卡。之前漏了这步，379 条没有向量。
+    run("3/6 向量化", "embed_all.py")
+    run("4/6 事件归并", "merge_events.py", "--apply", "--limit", str(args.merge_limit))
+    run("5/6 补源建事件", "backfill.py", "--seeds", str(args.seeds))
+    run("6/6 生成事件卡", "build_cards.py", "--missing")
 
     total = time.perf_counter() - started
     print(f"\n{'=' * 62}")

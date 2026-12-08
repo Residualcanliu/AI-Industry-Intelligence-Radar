@@ -92,7 +92,6 @@ def backfill_official(conn: sqlite3.Connection, event_id: int, max_hits: int = 2
     只在这个事件还没有任何官方来源时才跑，避免每次都多花一次搜索。
     """
     from . import backfill as bf
-    from . import deepseek_tools as tools
 
     if has_official(conn, event_id):
         return 0
@@ -112,7 +111,8 @@ def backfill_official(conn: sqlite3.Connection, event_id: int, max_hits: int = 2
     for domain in domains[:2]:
         query = f"{ev['title']} site:{domain}"
         try:
-            hits = tools.search(query, count=max_hits, note=f"official {domain}", conn=conn)
+            hits = bf.search_hits(query, count=max_hits, conn=conn,
+                                  note=f"official {domain}")
         except Exception as e:  # 搜索失败不影响主流程
             print(f"    官方源搜索失败 {domain}: {type(e).__name__}")
             continue

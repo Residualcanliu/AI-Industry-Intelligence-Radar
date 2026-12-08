@@ -26,7 +26,7 @@ from datetime import UTC, datetime
 
 import httpx
 
-from . import config, embed, ledger, llm, prompts, threads
+from . import config, embed, ledger, llm, prompts, sites, threads
 from . import deepseek_tools as tools
 from .normalize import normalize_url, simhash64, to_signed64
 
@@ -77,6 +77,7 @@ class BackfillStats:
     duplicate: int = 0
     inserted_event: int = 0
     inserted_thread: int = 0
+    merged_into_existing: int = 0
 
 
 def _seed_text(row) -> str:
@@ -90,6 +91,49 @@ def _query_for(row) -> str:
     parts += [str(e) for e in entities[:2]]
     q = " ".join(p for p in parts if p)
     return q[:120]
+
+
+@dataclass
+class _Hit:
+    """把 app.search 的 Hit 适配成补源流程原本认识的字段形状。"""
+
+    url: str
+    title: str
+    summary: str = ""
+    snippet: str = ""
+    site_name: str = ""
+    published: str | None = None
+    authority: int = 0
+
+
+def search_hits(query: str, count: int = 8, *, conn=None, note: str = "") -> list:
+    """统一走 app.search 的 provider 层，失败时回退到 DeepSeek。
+
+    为什么要这一层：补源一天要搜 15–30 次，走 DeepSeek 是 ¥0.005/次；
+    换成百度（每天 50 次免费）后这块归零。但百度可能抽风，
+    所以保留 DeepSeek 作为兜底，不让一次失败断掉整轮补源。
+    """
+    from . import search as search_layer
+
+    try:
+        provider = search_layer.get_provider()
+        raw = provider.search(query, count=count)
+        if raw:
+            return [
+                _Hit(
+                    url=h.url,
+                    title=h.title,
+                    summary=h.snippet,
+                    snippet=h.snippet,
+                    site_name=h.site or sites.host_of(h.url),
+                    published=h.published,
+                )
+                for h in raw
+            ]
+    except Exception as e:  # 换服务商失败不该中断补源
+        print(f"    {type(e).__name__}，回退 DeepSeek 搜索")
+
+    return tools.search(query, count=count, note=note, conn=conn)
 
 
 def judge_relation(seed_text: str, candidate_text: str, *, ref_id=None, conn=None):
@@ -204,8 +248,28 @@ def _store(conn, hit, body: str, relation: str, now: str, event_id: int | None) 
 
 def backfill_one(conn: sqlite3.Connection, seed, stats: BackfillStats, max_candidates: int = 8) -> None:
     stats.seeds += 1
+
+    # 建事件之前先问一次"这件事是不是已经在库里了"。
+    # 为什么必须在这里做，而不是只靠批量跑一次 merge：
+    # 同一批 12 个种子里可能有好几条讲同一件事（MiniMax M4 出现 4 次），
+    # 批量 merge 跑的时候这些事件还不存在，只有在逐个建事件时才拦得住。
+    from . import merge as merge_mod
+
+    try:
+        ctx = merge_mod.load_context(conn)
+        decision = merge_mod.evaluate(conn, ctx, seed)
+        if decision.action == "merged":
+            merge_mod.apply_merge(conn, seed, decision)
+            conn.commit()
+            stats.merged_into_existing += 1
+            print(f"    并入已有事件 #{decision.event_id}（相似度 {decision.sim:.3f}）")
+            return
+    except Exception as e:  # 归并出错不应阻断建新事件
+        print(f"    归并检查失败 {type(e).__name__}，按新事件处理")
+
     query = _query_for(seed)
-    hits = tools.search(query, count=max_candidates, note=f"seed={seed['raw_id']}", conn=conn)
+    hits = search_hits(query, count=max_candidates, conn=conn,
+                       note=f"seed={seed['raw_id']}")
     stats.searched += 1
 
     seen: list[tuple[set[str], int]] = [(_title_key(seed["title"]), simhash64(seed["title"]))]
@@ -338,6 +402,7 @@ def summarize_stats(stats: BackfillStats) -> str:
         f"种子 {stats.seeds} / 搜索 {stats.searched} / 候选 {stats.candidates}\n"
         f"  判定同事件 {stats.same_event} / 同线索 {stats.same_thread} / "
         f"正文终审拒 {stats.body_rejected} / 转载重复 {stats.duplicate}\n"
-        f"  入库：进事件卡 {stats.inserted_event} 条，进线索 {stats.inserted_thread} 条\n"
+        f"  入库：进事件卡 {stats.inserted_event} 条，进线索 {stats.inserted_thread} 条；"
+        f"并入已有事件 {stats.merged_into_existing} 个种子\n"
         f"  累计账本花费 ¥{total:.4f}"
     )
