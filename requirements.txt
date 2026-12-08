@@ -1,0 +1,13 @@
+# D2 运行所需（采集层）
+httpx==0.29.0
+feedparser>=6.0
+trafilatura>=1.8
+pydantic>=2.5
+
+# D3 起使用（LLM 抽取）
+# openai>=1.40
+
+# 后续使用
+# apscheduler>=3.10
+# fastapi>=0.110
+# uvicorn[standard]>=0.30

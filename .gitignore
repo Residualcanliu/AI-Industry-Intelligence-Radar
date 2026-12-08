@@ -1,0 +1,19 @@
+# 环境与依赖
+.venv/
+__pycache__/
+*.py[cod]
+
+# 数据与密钥（绝不能进仓库）
+data/
+.env
+*.db
+*.db-wal
+*.db-shm
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+
+# 测试与构建产物
+.pytest_cache/
