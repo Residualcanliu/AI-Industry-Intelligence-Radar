@@ -255,3 +255,19 @@
 **结果**：推送 58 个文件。远程核验确认无 `.env`、无 `data/`、无 `*.db`、无 `.venv`。
 
 **踩到的坑**：`git fetch` 报 `schannel: server closed abruptly`，`git push` 报 `CONNECT tunnel failed, response 502`。都是本机代理抖动，不是权限问题——重试即通过。用 `git -c http.version=HTTP/1.1` 可绕开 schannel 的 TLS 问题。
+
+---
+
+### CI 建立
+
+**做了什么**：
+- `pyproject.toml`：显式配 ruff 规则集（E4/E7/E9/F/I/UP/B），不追满分风格
+- `requirements.txt` 补全（原来缺 openai 与 numpy）+ 新增 `requirements-dev.txt`
+- `.github/workflows/backend-ci.yml`：ruff + unittest，按路径过滤触发
+- `.github/workflows/frontend-ci.yml`：给前端协作者的模板，前端未就绪时自动跳过
+
+**结果**：两个工作流均 **success**。前端那个 4 个步骤 skipped，是"跳过"不是"假通过"。
+
+**踩到的坑**：`hashFiles()` 不能写在 job 级 `if` 里。GitHub 在解析阶段直接拒绝整个工作流文件，表现为"0 秒失败 + 没有 job + 工作流名显示成文件路径"。改成 step 级守卫后正常。已记入 PITFALLS 第 24 条。
+
+**顺带**：ruff 自动修复 75 处（多为 `timezone.utc` → `UTC`），4 处手工修；改完跑了模块导入与事件卡读取冒烟，确认运行时没坏。
