@@ -223,6 +223,8 @@ def main() -> None:
         for c in checks:
             if c.status == FAIL:
                 print(f"  [{c.stage}] {c.name}：{c.value}（期望 {c.expect}）— {c.hint}")
+        # 非零退出：定时任务据此判断"这一轮跑坏了"，而不是只看进程有没有崩
+        sys.exit(1)
 
 
 if __name__ == "__main__":

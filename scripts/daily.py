@@ -50,20 +50,22 @@ def main() -> None:
     args = ap.parse_args()
 
     started = time.perf_counter()
-    run("1/6 采集", "collect.py")
+    run("1/7 采集", "collect.py")
 
     if args.dry:
         print("\n[dry] 采集已完成，未调用任何模型。")
         return
 
     ext_args = ["--limit", str(args.extract_limit)] if args.extract_limit else []
-    run("2/6 结构化抽取", "extract.py", *ext_args)
+    run("2/7 结构化抽取", "extract.py", *ext_args)
     # 向量化必须显式跑：归并靠向量召回，缺向量的条目会被当作"无候选"直接新建事件，
     # 结果就是同一件事第二天被建成新卡。之前漏了这步，379 条没有向量。
-    run("3/6 向量化", "embed_all.py")
-    run("4/6 事件归并", "merge_events.py", "--apply", "--limit", str(args.merge_limit))
-    run("5/6 补源建事件", "backfill.py", "--seeds", str(args.seeds))
-    run("6/6 生成事件卡", "build_cards.py", "--missing")
+    run("3/7 向量化", "embed_all.py")
+    run("4/7 事件归并", "merge_events.py", "--apply", "--limit", str(args.merge_limit))
+    run("5/7 补源建事件", "backfill.py", "--seeds", str(args.seeds))
+    run("6/7 生成事件卡", "build_cards.py", "--missing")
+    # 最后一步体检：链路"没报错"不等于"数据对"，这一轮已经吃过两次静默失效的亏
+    run("7/7 链路体检", "health.py")
 
     total = time.perf_counter() - started
     print(f"\n{'=' * 62}")
