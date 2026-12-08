@@ -19,6 +19,8 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE))
 
+from app import official, sites  # noqa: E402
+
 TPL = """<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -56,8 +58,35 @@ TPL = """<!DOCTYPE html>
   .hd { padding: 16px 18px; cursor: pointer; display: flex; gap: 14px; align-items: flex-start; }
   .hd:hover { background: var(--soft); }
   .imp {
-    flex: 0 0 auto; font-size: 12px; color: var(--muted); padding-top: 2px;
-    min-width: 46px; font-variant-numeric: tabular-nums;
+    flex: 0 0 auto; font-size: 11.5px; padding: 2px 7px; border-radius: 4px;
+    min-width: 52px; text-align: center; font-variant-numeric: tabular-nums;
+    font-weight: 500; line-height: 1.5;
+  }
+  /* 重要度色阶：只用蓝灰，不用红绿——红绿在中文语境是涨跌，会读成好坏 */
+  .imp-5 { background: #16336e; color: #ffffff; }
+  .imp-4 { background: #2a5596; color: #ffffff; }
+  .imp-3 { background: #557fbe; color: #ffffff; }
+  .imp-2 { background: #9bafc9; color: #1a1a1a; }
+  .imp-1 { background: #cfd7e2; color: #1a1a1a; }
+  @media (prefers-color-scheme: dark) {
+    .imp-5 { background: #2f5fa8; color: #ffffff; }
+    .imp-4 { background: #3a6fbd; color: #ffffff; }
+    .imp-3 { background: #4a7fc9; color: #ffffff; }
+    .imp-2 { background: #46586f; color: #ededed; }
+    .imp-1 { background: #3a4553; color: #ededed; }
+  }
+  .tag {
+    display: inline-block; font-size: 11px; padding: 1px 5px; border-radius: 3px;
+    border: 1px solid var(--line); color: var(--muted); margin-left: 6px;
+    vertical-align: 1px;
+  }
+  .tag-official { border-color: #7ba4d9; color: #4a76b8; }
+  @media (prefers-color-scheme: dark) {
+    .tag-official { border-color: #4a76b8; color: #8fb4e0; }
+  }
+  .tl-item.is-latest {
+    background: rgba(90, 140, 210, 0.08); border-radius: 5px;
+    padding: 4px 6px; margin-left: -6px;
   }
   .hd-main { flex: 1 1 auto; min-width: 0; }
   .title { font-size: 15px; font-weight: 500; margin: 0 0 4px; line-height: 1.45; }
@@ -121,16 +150,20 @@ function esc(s) {
 
 function renderTimeline(t) {
   if (!t || !t.length) return '<p class="empty">无</p>';
-  return '<div class="tl">' + t.map(n =>
-    `<div class="tl-item"><span class="tl-ts">${esc(fmt(n.ts))}</span>${esc(n.text)}` +
-    (n.source ? ` <span class="tl-src">· ${esc(n.source)}</span>` : "") + `</div>`
+  // 数据已按最近在前排好，第一条加底色，让"最新进展"一眼可见
+  return '<div class="tl">' + t.map((n, i) =>
+    `<div class="tl-item${i === 0 ? " is-latest" : ""}">` +
+    `<span class="tl-ts">${esc(fmt(n.ts))}</span>${esc(n.text)}` +
+    (n.source ? ` <span class="tl-src">· ${esc(n.source)}</span>` : "") +
+    (i === 0 ? '<span class="tag">最新</span>' : "") + `</div>`
   ).join("") + "</div>";
 }
 
 function renderSources(s) {
   if (!s || !s.length) return '<p class="empty">无</p>';
   return s.map(x =>
-    `<div class="src"><span class="src-site">${esc(x.site)} · ${esc(fmt(x.published_at))}</span><br>` +
+    `<div class="src"><span class="src-site">${esc(x.site)} · ${esc(fmt(x.published_at))}</span>` +
+    (x.is_official ? '<span class="tag tag-official">官方</span>' : "") + `<br>` +
     `<span class="src-title"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></span></div>`
   ).join("");
 }
@@ -155,7 +188,7 @@ function renderDis(d) {
 document.getElementById("list").innerHTML = DATA.map((c, i) => `
   <div class="ev${i === 0 ? " open" : ""}" data-i="${i}">
     <div class="hd">
-      <div class="imp">重要 ${c.importance}</div>
+      <div class="imp imp-${c.importance}">重要度 ${c.importance}</div>
       <div class="hd-main">
         <p class="title">${esc(c.title)}</p>
         <div class="meta">
@@ -200,13 +233,22 @@ def main() -> None:
     args = ap.parse_args()
 
     data = json.loads(Path(args.src).read_text(encoding="utf-8"))
+
+    # 标出官方来源：渲染层需要一个布尔值，不想让前端自己去维护域名表
+    official_domains = [d for ds in official.OFFICIAL.values() for d in ds]
+    for card in data:
+        for s in card.get("sources", []):
+            host = sites.host_of(s.get("url", ""))
+            s["is_official"] = any(
+                host == d or host.endswith("." + d) for d in official_domains
+            )
     total_sources = sum(len(c["sources"]) for c in data)
-    sites = {s["site"] for c in data for s in c["sources"]}
+    site_names = {s["site"] for c in data for s in c["sources"]}
     dis = sum(len(c["disagreements"]) for c in data)
     nodes = sum(len(c["timeline"]) for c in data)
 
     sub = (
-        f"{len(data)} 个事件 · {total_sources} 篇来源（{len(sites)} 个站点） · "
+        f"{len(data)} 个事件 · {total_sources} 篇来源（{len(site_names)} 个站点） · "
         f"{nodes} 个时间线节点 · {dis} 处分歧"
     )
     html = (

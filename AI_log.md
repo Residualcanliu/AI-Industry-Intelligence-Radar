@@ -6690,3 +6690,93 @@
 - 备注：event 5 / 3 篇
 - 提示词：【报道 1】 来源：backfill 站点：InfoQ 时间：2026-11-27T16:00:00+00:00 链接：https://www.infoq.com/news/2026/11/google-long-context-training/?topicPageSponsorship=b0e30aac-0bff-4989-94d2-7025546a78ff#1 标题：Google Enhances its Open-Source MaxText Training Framework for Long-Context Training 正文： Live Webinar and Q&A: G …
 - 回答：{"title":"谷歌为MaxText加入四种上下文并行策略","summary":"谷歌在开源JAX训练框架MaxText中集成All-Gather、All-to-All、P2P和A2A+P2P四种上下文并行策略，称可在云端TPU上支持最长1400万令牌的上下文训练。","why_it_matters":"长上下文此前多停留在推理侧或单点优化，这次把序列切分、通信与显存管理做成框架层可复用实现，并公开了MFU数据，对使用开源框架训练长序列模型的团队有直接参考价值。","importance":4,"timeline":[{"ts":"2026-12-07","text":"InfoQ中文版 …
+
+### 2026-12-08 11:57:47 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:57:47
+- tokens：输入 5506（缓存命中 0）/ 输出 788
+- 费用：¥0.008658（标准时段）
+- 关联：raw_id=1
+- 备注：event 1 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：InfiX.ai 时间：2026-11-29T16:00:00+00:00 链接：https://infix.io/model?utm_source=Minds#1 标题：InfiX - Decentralized GenAI 正文： Less Compute.More Intelligence.Built to Grow.Less Compute. More Intelligence. Built to Grow. Nov 30, 2026InfiX Team InfiX-V1 is a mixture-of-experts (MoE) model …
+- 回答：{"title":"InfiX发布209B开源MoE模型InfiX-V1","summary":"InfiX发布InfiX-V1，MoE架构209B总参数、14B激活参数，官方称从零预训练算力成本约100万美元；基座模型在23项中英文基准平均80.59分，IPC为2.54。","why_it_matters":"基座权重以MIT协议在Hugging Face开放，256K上下文可扩至1M，预训练用13.36万亿token；但数据与代码目前只是分阶段开源计划，IPC为自定义指标，80.59分等成绩均为官方自评，接入前需自行复测。","importance":4,"timeline":[{"ts" …
+
+### 2026-12-08 11:57:53 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:57:53
+- tokens：输入 6126（缓存命中 384）/ 输出 1206
+- 费用：¥0.010574（标准时段）
+- 关联：raw_id=2
+- 备注：event 2 / 7 篇
+- 提示词：【报道 1】 来源：backfill 站点：Ars Technica 时间：2026-11-09T16:00:00+00:00 链接：https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/?lang=it#1 标题：DeepMind reveals Gemini Robotics 2.5 and open safety benchmark "ASIMOV-jailbreak" 正文： Skip to conten …
+- 回答：{"title":"DeepMind发布Gemini Robotics 2.5及安全基准","summary":"谷歌DeepMind发布VLA模型Gemini Robotics 2.5，在200多项任务评测中成功率较上一代提升30%至100%、速度快20%至30%；与Apptronik、奔驰在匈牙利和德国产线开展概念验证，Apollo 2分拣零件成功率达96%。","why_it_matters":"模型原生适配Apollo 2、Franka Duo等多种机器人平台，但仅向合作伙伴开放，无公开API或权重；96%来自产线概念验证而非规模化部署，官方未披露试验次数与节拍，工程可用性仍需自行验证 …
+
+### 2026-12-08 11:57:57 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:57:57
+- tokens：输入 6872（缓存命中 384）/ 输出 908
+- 费用：¥0.010128（标准时段）
+- 关联：raw_id=3
+- 备注：event 3 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：Microsoft Open Source 时间：未知 链接：https://microsoft.github.io/FreeHand/#1 标题：Freehand: The Bitter Lesson Comes to Agent Harnesses 正文： Freehand: The Bitter Lesson Comes to Agent Harnesses Zezi Zeng1,*,† · Yuke Zhao2,*,† · Muzhao Tian3,† · Yifan Yang4,‡ · Qi Dai4 Bei Liu4 · Kai Qiu4 …
+- 回答：{"title":"MSRA 等开源 Freehand：仅留 bash 的 Agent 框架","summary":"微软亚洲研究院联合多校发布预印本 Freehand，只给模型约 200 词提示、单一 bash 工具和可编辑的 transcript.json；作者自报在 5 个基准、3 个模型家族的 11 个设置上平均比第一方 harness 高 5.1 分、成本低 49%。","why_it_matters":"把策略、工具、上下文压缩三处预设全部交给模型，静态前缀压到约 0.35K token，可直接用 PyPI 包接入；但无内置沙箱，且作者自己的反转实验显示弱模型上第一方 harnes …
+
+### 2026-12-08 11:58:01 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:58:01
+- tokens：输入 4786（缓存命中 384）/ 输出 825
+- 费用：¥0.007710（标准时段）
+- 关联：raw_id=4
+- 备注：event 4 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：Microsoft Azure 时间：2026-11-16T16:00:00+00:00 链接：https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/#1 标题：Continuous improvement comes to Microsoft Foundry 正文： New models ship every few weeks, and your customers ask questions no one planned  …
+- 回答：{"title":"微软Foundry上线智能体持续改进闭环","summary":"微软在Ignite大会上宣布升级企业AI平台Foundry，新增智能体持续改进闭环：将运行追踪、专家标注和评估分数汇入优化器，由优化器提出配置修改建议，再由开发者审批上线；同时发布Decision-1.1决策模型并扩充MAI模型系列。","why_it_matters":"闭环把生产流量变成优化信号，优化器可围绕系统指令、技能、工具描述和模型选择生成候选配置并排序；但优化器、运行追踪标注、黄金数据集等多数能力仍在预览阶段，且需在Foundry项目中部署两个模型，接入前要评估区域限制与审批流程。","impor …
+
+### 2026-12-08 11:58:05 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:58:05
+- tokens：输入 2481（缓存命中 384）/ 输出 895
+- 费用：¥0.005685（标准时段）
+- 关联：raw_id=5
+- 备注：event 5 / 3 篇
+- 提示词：【报道 1】 来源：backfill 站点：InfoQ 时间：2026-11-27T16:00:00+00:00 链接：https://www.infoq.com/news/2026/11/google-long-context-training/?topicPageSponsorship=b0e30aac-0bff-4989-94d2-7025546a78ff#1 标题：Google Enhances its Open-Source MaxText Training Framework for Long-Context Training 正文： Live Webinar and Q&A: G …
+- 回答：{"title":"谷歌为MaxText加入四种上下文并行策略","summary":"谷歌在开源JAX训练框架MaxText中集成All-Gather、All-to-All（Ulysses）、P2P（Ring Attention）和A2A+P2P（USP）四种上下文并行策略，官方称在Cloud TPU上支持最长1400万token的上下文训练。","why_it_matters":"长上下文训练从单点优化变成框架层可复用实现，序列切分、KV传输与显存管理有了公开代码路径；MaxText 0.2.4 已通过 PyPI、DockerHub、GitHub 发布，可直接接入。工程上需注意：1400万 …
+
+### 2026-12-08 11:58:14 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:58:14
+- tokens：输入 5506（缓存命中 5372）/ 输出 817
+- 费用：¥0.003509（标准时段）
+- 关联：raw_id=1
+- 备注：event 1 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：InfiX.ai 时间：2026-11-29T16:00:00+00:00 链接：https://infix.io/model?utm_source=Minds#1 标题：InfiX - Decentralized GenAI 正文： Less Compute.More Intelligence.Built to Grow.Less Compute. More Intelligence. Built to Grow. Nov 30, 2026InfiX Team InfiX-V1 is a mixture-of-experts (MoE) model …
+- 回答：{"title":"InfiX发布209B开源MoE模型InfiX-V1","summary":"InfiX发布InfiX-V1，MoE架构209B总参数、14B激活参数，官方称从零预训练算力成本约100万美元；基座模型在23项中英文基准平均80.59分，IPC自评2.54。","why_it_matters":"基座权重以MIT协议在Hugging Face开放，256K上下文可扩至1M，预训练用13.36万亿token；但数据与代码仅承诺12月上旬陆续开源，目前仍是计划而非已完成，复现训练路径需等后续放料。","importance":4,"timeline":[{"ts":"2026-1 …
+
+### 2026-12-08 11:58:19 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:58:19
+- tokens：输入 6126（缓存命中 5888）/ 输出 1194
+- 费用：¥0.005132（标准时段）
+- 关联：raw_id=2
+- 备注：event 2 / 7 篇
+- 提示词：【报道 1】 来源：backfill 站点：Ars Technica 时间：2026-11-09T16:00:00+00:00 链接：https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/?lang=it#1 标题：DeepMind reveals Gemini Robotics 2.5 and open safety benchmark "ASIMOV-jailbreak" 正文： Skip to conten …
+- 回答：{"title":"DeepMind发布Gemini Robotics 2.5并开源安全基准","summary":"谷歌DeepMind发布VLA模型Gemini Robotics 2.5，在200多项任务上评测，成功率较上一代提升30%至100%、速度快20%至30%；与Apptronik、奔驰在匈牙利和德国产线做概念验证，Apollo 2分拣零件成功率达96%。","why_it_matters":"模型原生适配Apollo 2、Franka Duo等多种机器人平台，但仅向合作伙伴开放，无公开API或权重；96%来自产线概念验证而非量产指标，工程接入前需自行验证节拍与失败恢复。","im …
+
+### 2026-12-08 11:58:24 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:58:24
+- tokens：输入 6872（缓存命中 6656）/ 输出 1007
+- 费用：¥0.004377（标准时段）
+- 关联：raw_id=3
+- 备注：event 3 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：Microsoft Open Source 时间：未知 链接：https://microsoft.github.io/FreeHand/#1 标题：Freehand: The Bitter Lesson Comes to Agent Harnesses 正文： Freehand: The Bitter Lesson Comes to Agent Harnesses Zezi Zeng1,*,† · Yuke Zhao2,*,† · Muzhao Tian3,† · Yifan Yang4,‡ · Qi Dai4 Bei Liu4 · Kai Qiu4 …
+- 回答：{"title":"MSRA 等开源极简 Agent Harness Freehand","summary":"微软亚洲研究院联合西安交大、浙大、复旦开源 Freehand，仅给模型约 200 词提示、单个可自设超时的 bash 工具和可编辑的 transcript.json 记忆文件；作者自报在 5 个基准、3 个模型家族的 11 个设置上平均比第一方 harness 高 5.1 分、成本低 49%。","why_it_matters":"把策略、工具、上下文压缩三轴预设全部移除，静态前缀压到约 0.35K token，模型可自行裁剪历史、自建脚本工具；但无内置沙箱、命令以当前用户权限执行， …
+
+### 2026-12-08 11:58:27 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:58:27
+- tokens：输入 4786（缓存命中 4608）/ 输出 677
+- 费用：¥0.002978（标准时段）
+- 关联：raw_id=4
+- 备注：event 4 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：Microsoft Azure 时间：2026-11-16T16:00:00+00:00 链接：https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/#1 标题：Continuous improvement comes to Microsoft Foundry 正文： New models ship every few weeks, and your customers ask questions no one planned  …
+- 回答：{"title":"微软Foundry上线智能体持续改进闭环","summary":"微软在Ignite大会上为Foundry加入智能体持续改进能力，将运行追踪、专家标注和评估分数汇总到优化器，由优化器提出配置修改建议，再由开发者审批上线；生产洞察与多轮评估已正式可用，优化器等多项功能处于预览阶段。","why_it_matters":"闭环把'改提示词/工具描述/模型选择'变成可自动搜索候选配置的流程，并提供azd CLI命令；但优化器仅支持Responses协议托管智能体，且每次运行需在项目中部署两个模型，接入前需评估区域与成本约束。","importance":4,"timeline": …
+
+### 2026-12-08 11:58:31 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-08 19:58:31
+- tokens：输入 2481（缓存命中 2304）/ 输出 857
+- 费用：¥0.003651（标准时段）
+- 关联：raw_id=5
+- 备注：event 5 / 3 篇
+- 提示词：【报道 1】 来源：backfill 站点：InfoQ 时间：2026-11-27T16:00:00+00:00 链接：https://www.infoq.com/news/2026/11/google-long-context-training/?topicPageSponsorship=b0e30aac-0bff-4989-94d2-7025546a78ff#1 标题：Google Enhances its Open-Source MaxText Training Framework for Long-Context Training 正文： Live Webinar and Q&A: G …
+- 回答：{"title":"谷歌为MaxText加入四种上下文并行策略","summary":"谷歌在开源JAX训练框架MaxText中集成All-Gather、All-to-All、P2P、A2A+P2P四种上下文并行策略，官方称在Cloud TPU上支持最长1400万token的上下文训练。","why_it_matters":"长上下文训练从单点优化变成框架层可复用实现，序列切分、KV传输和显存管理有了公开代码路径；MaxText 0.2.4可通过PyPI、DockerHub和GitHub获取，工程团队可直接接入验证。","importance":4,"timeline":[{"ts":"202 …
