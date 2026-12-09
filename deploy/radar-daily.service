@@ -1,0 +1,19 @@
+[Unit]
+Description=AI Radar daily pipeline (collect -> extract -> embed -> merge -> backfill -> cards -> health)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=gch
+Group=gch
+WorkingDirectory=/opt/radar
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONUTF8=1
+ExecStart=/opt/radar/.venv/bin/python scripts/daily.py
+
+# 跑批失败要留下痕迹：health.py 有 FAIL 时会非零退出，
+# 这里把状态记进 systemctl status，便于事后排查
+StandardOutput=append:/var/log/radar-daily.log
+StandardError=append:/var/log/radar-daily.log
+TimeoutStartSec=3600

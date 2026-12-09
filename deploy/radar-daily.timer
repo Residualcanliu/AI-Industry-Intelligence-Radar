@@ -1,0 +1,16 @@
+[Unit]
+Description=Run AI Radar pipeline every day at 12:30 Beijing time
+
+[Timer]
+# 04:30 UTC = 12:30 北京时间。
+# 为什么是 12:30：DeepSeek 的高峰时段是 9:00-12:00 与 14:00-18:00（2 倍价），
+# 12:30 落在空闲时段，同样的活只花一半钱。实测同一张卡 0.0065 vs 0.0103。
+# 直接用 UTC 写，不依赖服务器时区设置——云主机常见是 UTC，改了会影响别的服务。
+OnCalendar=*-*-* 04:30:00 UTC
+# Persistent：机器重启/关机错过了时间点，下次启动会补跑一次
+Persistent=true
+# 加一点随机延迟，避免和整点任务撞在一起
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

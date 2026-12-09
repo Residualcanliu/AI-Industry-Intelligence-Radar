@@ -1,0 +1,30 @@
+[Unit]
+Description=AI Radar API (read-only JSON over localhost)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=gch
+Group=gch
+WorkingDirectory=/opt/radar
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONUTF8=1
+
+# 只监听 127.0.0.1：公网入口只有 Caddy，绕过反代直连是不可能的
+ExecStart=/opt/radar/.venv/bin/uvicorn app.api:app --host 127.0.0.1 --port 8756 --workers 1
+
+Restart=always
+RestartSec=5
+# 1.7G 内存的机器，单 worker 够用；异常退出立刻重启，避免 502
+TimeoutStopSec=10
+
+# 收紧权限：服务本身只读，不需要写任何东西
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/opt/radar/data
+
+[Install]
+WantedBy=multi-user.target
