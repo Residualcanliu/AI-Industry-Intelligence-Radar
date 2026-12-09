@@ -27,3 +27,26 @@ def host_of(url: str) -> str:
     if host.startswith("www."):
         host = host[4:]
     return host
+
+
+# 抓不到正文的站点，直接放弃，不要调付费兜底。
+#
+# 依据（2026-12 实测 18 个 url）：
+#   zhuanlan.zhihu.com   403 反爬，换 Chrome UA、加 Referer 均无效，付费兜底也拿不到
+#   reddit.com           本地超时；付费兜底同样 0 字
+#   docs.cloud.google.com 网络层不通
+# 这三类占失败样本的 82%，都是"外部条件不具备"，不是抽取算法的问题。
+#
+# 后果：以前每个失败 url 都会调一次 DeepSeek Fetch（¥0.005），白花。
+UNFETCHABLE = (
+    "zhuanlan.zhihu.com",
+    "zhihu.com",
+    "reddit.com",
+    "docs.cloud.google.com",
+)
+
+
+def is_unfetchable(url_or_host: str) -> bool:
+    """判断这个站点是否值得尝试抓取。"""
+    host = host_of(url_or_host) if "://" in url_or_host else url_or_host
+    return any(host == d or host.endswith("." + d) for d in UNFETCHABLE)

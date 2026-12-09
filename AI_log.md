@@ -15204,3 +15204,11 @@
 - 备注：event 16 / 2 篇
 - 提示词：【报道 1】 来源：arxiv 站点：arxiv.org 时间：2026-12-05T22:58:43+00:00 链接：https://arxiv.org/abs/2612.09231v1 标题：OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling 正文： The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, …
 - 回答：{"title":"EPFL与苹果发布OmniDiMM任意模态基础模型","summary":"洛桑联邦理工学院、苹果与Lambda AI提出OmniDiMM，用统一tokenizer将文本、图像及mesh、NeRF、3DGS、体素等3D表示转为离散token做多模态掩码建模，训练规模为100万物体、1T token、1B参数模型。","why_it_matters":"模型权重、训练代码与数据集均已在项目页开源，可直接接入；能力覆盖图像到3D生成、3D表示间互转（如NeRF权重与UDF），并在抓取、分类、位姿预测等下游任务上报告了联合训练带来的迁移提升。","importance":4,"t …
+
+### 2026-12-09 06:46:41 UTC · fetch · deepseek-fetch
+- 时间（本地）：2026-12-09 14:46:41
+- tokens：输入 0（缓存命中 0）/ 输出 0
+- 费用：¥0.005000（高峰时段）
+- 关联：无
+- 备注：diagnose fallback
+- 提示词：https://www.oschina.net/news/504039

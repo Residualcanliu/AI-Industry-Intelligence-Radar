@@ -72,7 +72,7 @@ def main() -> None:
 
     seen_urls: set[str] = set()
     candidates = []
-    lost: dict[str, int] = {"无日期": 0, "太旧": 0, "重复": 0, "无正文": 0}
+    lost: dict[str, int] = {"无日期": 0, "太旧": 0, "重复": 0, "抓不到": 0, "无正文": 0}
 
     db.init_db()
     with db.session() as conn:
@@ -92,6 +92,9 @@ def main() -> None:
                     continue
                 if not h.published:
                     lost["无日期"] += 1
+                    continue
+                if sites.is_unfetchable(h.url):
+                    lost["抓不到"] += 1
                     continue
                 if h.published < cutoff:
                     lost["太旧"] += 1

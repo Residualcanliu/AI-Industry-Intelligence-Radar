@@ -152,6 +152,9 @@ def judge_relation(seed_text: str, candidate_text: str, *, ref_id=None, conn=Non
 
 def _fetch_body(url: str, *, conn=None) -> str:
     """本地抓正文，失败再降级到 DeepSeek Fetch（按次计费，只在必要时用）。"""
+    # 已知抓不到的站点直接放弃：付费兜底对它们同样无效，测过
+    if sites.is_unfetchable(url):
+        return ""
     try:
         resp = httpx.get(
             url,
