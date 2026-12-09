@@ -1,0 +1,29 @@
+[Unit]
+Description=AI Radar MCP (Streamable HTTP, bearer auth)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=gch
+Group=gch
+WorkingDirectory=/opt/radar
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONUTF8=1
+
+# 只监听 127.0.0.1:8757，公网入口只有 Caddy（/mcp 反代到这里）
+ExecStart=/opt/radar/.venv/bin/python -m mcp_server.http
+
+Restart=always
+RestartSec=5
+TimeoutStopSec=10
+
+# 没配 MCP_TOKEN 时进程会自己退出，避免以无鉴权方式暴露
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/opt/radar/data
+
+[Install]
+WantedBy=multi-user.target

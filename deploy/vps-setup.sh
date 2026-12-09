@@ -70,16 +70,24 @@ step "2. 初始化数据库结构（不会清空已有数据）"
 
 step "3. 安装 systemd 服务"
 install -m 644 deploy/radar-api.service   /etc/systemd/system/radar-api.service
+install -m 644 deploy/radar-mcp.service   /etc/systemd/system/radar-mcp.service
 install -m 644 deploy/radar-daily.service /etc/systemd/system/radar-daily.service
 install -m 644 deploy/radar-daily.timer   /etc/systemd/system/radar-daily.timer
 touch /var/log/radar-daily.log
 chown "$RUN_USER":"$RUN_USER" /var/log/radar-daily.log
 
 sed -i "s/^User=.*/User=$RUN_USER/;s/^Group=.*/Group=$RUN_USER/" /etc/systemd/system/radar-api.service
+sed -i "s/^User=.*/User=$RUN_USER/;s/^Group=.*/Group=$RUN_USER/" /etc/systemd/system/radar-mcp.service
 sed -i "s/^User=.*/User=$RUN_USER/;s/^Group=.*/Group=$RUN_USER/" /etc/systemd/system/radar-daily.service
 
 systemctl daemon-reload
 systemctl enable --now radar-api.service
+# MCP 需要 MCP_TOKEN；没配时它会自己退出并留下说明，不影响 API
+if grep -q "^MCP_TOKEN=" .env; then
+  systemctl enable --now radar-mcp.service
+else
+  echo "⚠ .env 里没有 MCP_TOKEN，跳过 radar-mcp（远程 MCP 不会启动）"
+fi
 systemctl enable --now radar-daily.timer
 green "服务已启动"
 
