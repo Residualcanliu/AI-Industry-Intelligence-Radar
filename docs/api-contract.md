@@ -29,6 +29,24 @@ const events = await fetch('/api/events').then(r => r.json())
 
 ---
 
+## 0.5 GET /
+
+自述，直接浏览器打开域名能看到，不用记路径。
+
+```json
+{
+  "service": "AI Industry Intelligence Radar",
+  "version": "0.1.0",
+  "description": "事件级 AI 热点：同一件事的多家报道合并成一张卡片，标出各家说法不一致的地方。",
+  "endpoints": ["GET /api/events?...", "GET /api/events/{id}", "..."],
+  "docs": "/docs"
+}
+```
+
+`/docs` 是 FastAPI 自动生成的交互式文档，可以在页面上直接点着试接口。
+
+---
+
 ## 1. GET /api/events
 
 事件列表。分页 + 筛选 + 排序。

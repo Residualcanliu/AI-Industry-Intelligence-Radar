@@ -46,6 +46,28 @@ def _cache(seconds: int = 300) -> dict[str, str]:
     return {"Cache-Control": f"public, max-age={seconds}"}
 
 
+@app.get("/")
+def index():
+    """根路径给一份自述。
+
+    没有它的话，浏览器打开域名会看到 404——虽然服务是正常的，
+    但任何人第一眼都会以为挂了。
+    """
+    return {
+        "service": "AI Industry Intelligence Radar",
+        "version": app.version,
+        "description": "事件级 AI 热点：同一件事的多家报道合并成一张卡片，标出各家说法不一致的地方。",
+        "endpoints": [
+            "GET /api/events?window=7d&sort=heat&page=1&page_size=20",
+            "GET /api/events/{id}",
+            "GET /api/threads/{thread_key}?days=30",
+            "GET /api/sources",
+            "GET /api/stats",
+        ],
+        "docs": "/docs",
+    }
+
+
 @app.get("/api/events")
 def list_events(
     response: Response,
