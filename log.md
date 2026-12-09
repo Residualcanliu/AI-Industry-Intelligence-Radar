@@ -412,3 +412,32 @@
    并把体检项从"重要度区分度"改成"排序区分度"（看 重要度×来源数 的组合是否分散）。
 
 **当前**：986 条、11 个事件、63 篇来源、37 个站点、47 个节点、28 处分歧、体检 20 项全通过。
+
+---
+
+## 2026-12-09 · MCP 远程化完成
+
+公网 `https://radar.gchcanliuweb.xyz/mcp` 已可用，Streamable HTTP + Bearer 鉴权。
+
+**验证（从外部机器打）**：
+```
+GET  /health                    → {"ok":true}
+POST /mcp 无 token               → 401
+POST /mcp 有 token（未 initialize）→ 400
+完整客户端链路                    → 握手 + 三工具 + 真实数据全通
+```
+
+**踩的两个坑**：
+
+1. `requirements.txt` 里没有 `mcp`。我本地手动 pip install 装的，没落进依赖清单，
+   服务器 venv 缺包，服务一启动就 `ModuleNotFoundError`，exit 1。
+   教训：**先写 requirements，再 pip install**，写反了必然漏。
+2. 装完依赖后 `Restart=always` 让服务自己起来了，手动再跑一次反而报
+   `address already in use` —— 这个报错本身说明服务已经在跑。
+
+**部署形态（三个消费面，同一份数据）**：
+| 面 | 入口 | 用途 |
+|---|---|---|
+| 网页 | `https://radar.gchcanliuweb.xyz/` | 人看 |
+| HTTP API | `/api/*` → 8756 | 前端（朋友的 Next.js） |
+| MCP | `/mcp` → 8757 | Claude 等 AI 客户端 |
