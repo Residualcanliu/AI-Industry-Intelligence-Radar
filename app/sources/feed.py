@@ -142,3 +142,18 @@ def _strip_tags(s: str) -> str:
     s = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", s, flags=re.S | re.I)
     s = re.sub(r"<[^>]+>", " ", s)
     return re.sub(r"\s+", " ", s).strip()
+
+
+# 社区综合站（掘金这类）的 RSS 是全站推荐流，AI 内容占比不到两成。
+# 直接全收的话，每条噪音都要过一次抽取（¥0.0016），一天白花一两毛。
+# 用标题/摘要关键词先筛一道，纯站内工具函数，不额外请求。
+_AI_HINTS = (
+    "ai", "llm", "大模型", "模型", "agent", "智能体", "rag", "推理", "训练", "微调",
+    "prompt", "提示词", "向量", "多模态", "开源", "gpt", "claude", "gemini", "qwen",
+    "deepseek", "transformer", "diffusion", "langchain", "mcp", "embedding",
+)
+
+
+def ai_keyword_ok(entry) -> bool:
+    blob = f"{entry.get('title', '')} {entry.get('summary', '')}".lower()
+    return any(k in blob for k in _AI_HINTS)

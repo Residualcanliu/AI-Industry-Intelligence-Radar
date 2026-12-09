@@ -12,7 +12,7 @@
 from __future__ import annotations
 
 from .base import SourceAdapter
-from .feed import FeedAdapter, arxiv_acceptable
+from .feed import FeedAdapter, ai_keyword_ok, arxiv_acceptable
 from .hn import HNAdapter
 
 ARXIV_QUERY = (
@@ -86,6 +86,14 @@ def build_adapters() -> list[SourceAdapter]:
             needs_body=False,
             max_items=40,
             note="硬件与推理栈的一手信息",
+        ),
+        FeedAdapter(
+            "juejin",
+            "https://juejin.cn/rss",
+            needs_body=True,
+            post_filter=ai_keyword_ok,
+            max_items=30,
+            note="国内工程社区，全站推荐流，只留 AI 相关（关键词前置过滤）",
         ),
         FeedAdapter(
             "lobsters",
