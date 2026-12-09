@@ -37,6 +37,22 @@ class Check:
     hint: str = ""
 
 
+def _dt_now():
+    return datetime.now(UTC)
+
+
+def _dt_of(value: str | None):
+    """解析库里的时间。格式混用带/不带时区，统一按 UTC 处理。"""
+    if not value:
+        return datetime(1970, 1, 1, tzinfo=UTC)
+    s = str(value).strip().replace("Z", "+00:00")
+    try:
+        dt = datetime.fromisoformat(s)
+    except ValueError:
+        return datetime(1970, 1, 1, tzinfo=UTC)
+    return dt if dt.tzinfo else dt.replace(tzinfo=UTC)
+
+
 def _fmt(n) -> str:
     return f"{n:,}" if isinstance(n, int) else str(n)
 
@@ -196,6 +212,15 @@ def run_checks(conn: sqlite3.Connection, verbose: bool = False) -> list[Check]:
     out.append(Check("S8 成卡", "分歧引文覆盖", f"{1 - ratio:.0%}（共 {tot_sides} 侧）", "> 50%",
                      PASS if tot_sides and ratio < 0.5 else WARN,
                      f"未说明 {blank} 侧，属正常形态"))
+
+    # 卡片新鲜度：抓"跑批成功但没产出"这种空转。
+    # 结构完整性全绿、但连续几天没有新事件卡，说明采集到了却聚不成事件
+    # ——这一轮就发生了：15 个种子全是论文，117 个候选 0 条同事件。
+    latest = conn.execute("SELECT MAX(last_updated) FROM event").fetchone()[0]
+    age_h = (_dt_now() - _dt_of(latest)).total_seconds() / 3600 if latest else 1e9
+    out.append(Check("S8 成卡", "最近一次成卡距今", f"{age_h:.0f} 小时", "< 72",
+                     PASS if age_h < 72 else WARN,
+                     "长期不变=采集有了但没聚成事件"))
 
     # ---- S9 输出 ----
     # 样例已移到 docs/（data/ 被 gitignore，协作者拿不到），检查路径要跟着改

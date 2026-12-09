@@ -176,14 +176,19 @@ def pick_seeds(conn: sqlite3.Connection, limit: int) -> list[sqlite3.Row]:
     return conn.execute(
         """
         SELECT e.raw_id, e.topic, e.entities, e.key_claim, e.importance, e.relevance,
-               r.title, r.source, r.published_at, r.url_norm
+               e.thread_key, r.title, r.source, r.published_at, r.url_norm
         FROM extracted e
         JOIN raw_item r ON r.id = e.raw_id
         WHERE r.status = 'extracted'
           AND e.relevance >= 0.5
           AND e.importance >= 3
           AND e.raw_id NOT IN (SELECT raw_id FROM event_item)
-        ORDER BY (e.importance * 2 + e.relevance) DESC, r.published_at DESC
+        -- 论文降权：单篇 arXiv 论文极少有媒体跟进，补源往往一条都搜不到，
+        -- 却因为 importance 打 4-5 分长期占据种子榜前列。
+        -- 实测 15 个种子全是论文时，117 个候选里 0 条判为同事件，整轮补源空转。
+        ORDER BY (e.importance * 2 + e.relevance
+                  + CASE WHEN r.source = 'arxiv' THEN -6 ELSE 0 END) DESC,
+                 r.published_at DESC
         LIMIT ?
         """,
         (limit,),
