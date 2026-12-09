@@ -9,6 +9,26 @@
 
 ---
 
+## 0. 怎么开始
+
+三步，不用等接口上线：
+
+1. **读第 6 节字段语义**（5 分钟）。重点看三件事：`heat` 怎么来的、`source_count` 按域名去重、`timeline` 已经是最近在前。
+2. **拿 `docs/sample_events.json` 写页面**。它是真实数据，字段与接口逐字段一致，直接 `import` 就能渲染。
+3. **接口上线后只改一处**：把数据来源从本地 JSON 换成 `fetch('/api/events')`。页面结构不用动。
+
+```ts
+// 开发期
+import events from '../docs/sample_events.json'
+
+// 上线后
+const events = await fetch('/api/events').then(r => r.json())
+```
+
+**现在接口还没部署**，不要在代码里写死远程地址；留一个 `const BASE = ''`（走同源），部署后配 rewrites 即可。
+
+---
+
 ## 1. GET /api/events
 
 事件列表。分页 + 筛选 + 排序。
@@ -263,7 +283,9 @@ async rewrites() {
 
 ### 开发期不依赖后端
 
-`data/sample_events.json` 是 11 张卡的**完整详情数组**，字段与 `GET /api/events/{id}` **逐字段一致**（已用脚本比对过）。他可以直接 `import` 这个文件写页面，等接口上线再换成 `fetch`。
+`docs/sample_events.json` 是 11 张卡的**完整详情数组**，字段与 `GET /api/events/{id}` **逐字段一致**（已用脚本比对过）。可以直接 `import` 它写页面，等接口上线再换成 `fetch`。
+
+**这是 2026-12-09 的快照**，不会自动更新；生产数据以接口为准。
 
 ```ts
 // 列表项 = 详情去掉 timeline/sources/disagreements/why_it_matters，加上 disagreement_count
