@@ -198,7 +198,8 @@ def run_checks(conn: sqlite3.Connection, verbose: bool = False) -> list[Check]:
                      f"未说明 {blank} 侧，属正常形态"))
 
     # ---- S9 输出 ----
-    sample = BASE / "data" / "sample_events.json"
+    # 样例已移到 docs/（data/ 被 gitignore，协作者拿不到），检查路径要跟着改
+    sample = BASE / "docs" / "sample_events.json"
     if sample.exists():
         try:
             cards_in_file = len(json.loads(sample.read_text(encoding="utf-8")))
