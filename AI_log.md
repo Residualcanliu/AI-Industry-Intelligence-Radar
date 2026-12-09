@@ -15105,3 +15105,102 @@
 - 备注：event 16 / 2 篇
 - 提示词：【报道 1】 来源：arxiv 站点：arxiv.org 时间：2026-12-05T22:58:43+00:00 链接：https://arxiv.org/abs/2612.09231v1 标题：OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling 正文： The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, …
 - 回答：{"title":"EPFL与苹果发布OmniDiMM任意模态基础模型","summary":"洛桑联邦理工学院、苹果与Lambda AI发布OmniDiMM，用统一tokenizer将1D文本、2D图像与mesh、NeRF、3DGS、体素等3D表示转为离散token做联合掩码建模，训练规模为100万物体、1T token、1B参数。","why_it_matters":"模型权重、训练代码与多模态数据集均已开源，可直接接入；能力边界在于原生支持3D表示之间的互转（如NeRF权重与UDF），并可从2D输入生成DINOv2特征与表面法线，但模型仅1B参数，规模有限。","importance": …
+
+### 2026-12-09 04:33:09 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-09 12:33:09
+- tokens：输入 5506（缓存命中 5372）/ 输出 775
+- 费用：¥0.003341（标准时段）
+- 关联：raw_id=1
+- 备注：event 1 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：InfiX.ai 时间：2026-11-29T16:00:00+00:00 链接：https://infix.io/model?utm_source=Minds#1 标题：InfiX - Decentralized GenAI 正文： Less Compute.More Intelligence.Built to Grow.Less Compute. More Intelligence. Built to Grow. Nov 30, 2026InfiX Team InfiX-V1 is a mixture-of-experts (MoE) model …
+- 回答：{"title":"InfiX发布209B开源MoE模型InfiX-V1","summary":"InfiX发布InfiX-V1，MoE架构209B总参数、14B激活参数，官方称从零预训练算力成本约100万美元；基座模型在23项中英文基准平均80.59分，权重以MIT协议在Hugging Face开放。","why_it_matters":"基座权重已可下载，256K上下文可扩至1M，预训练用13.36万亿token；但数据与代码目前只是分批开放计划，IPC 8倍与百万成本均为官方自评口径，接入前需自行复现验证。","importance":4,"timeline":[{"ts":"2026- …
+
+### 2026-12-09 04:33:14 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-09 12:33:14
+- tokens：输入 6126（缓存命中 5888）/ 输出 1174
+- 费用：¥0.005052（标准时段）
+- 关联：raw_id=2
+- 备注：event 2 / 7 篇
+- 提示词：【报道 1】 来源：backfill 站点：Ars Technica 时间：2026-11-09T16:00:00+00:00 链接：https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/?lang=it#1 标题：DeepMind reveals Gemini Robotics 2.5 and open safety benchmark "ASIMOV-jailbreak" 正文： Skip to conten …
+- 回答：{"title":"DeepMind发布Gemini Robotics 2.5并开源安全基准","summary":"谷歌DeepMind发布VLA模型Gemini Robotics 2.5，在200多项任务上评测，成功率较上一代提升30%至100%、速度快20%至30%；与Apptronik、奔驰在匈牙利和德国产线做概念验证，Apollo 2分拣零件成功率达96%。","why_it_matters":"模型原生适配Apollo 2、Franka Duo等多种机器人平台，但仅向合作伙伴开放，无公开API或权重；96%来自产线概念验证而非量产指标，最后4%的差距官方称仍难弥合，工程落地前需自行 …
+
+### 2026-12-09 04:33:18 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-09 12:33:18
+- tokens：输入 6872（缓存命中 6656）/ 输出 906
+- 费用：¥0.003973（标准时段）
+- 关联：raw_id=3
+- 备注：event 3 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：Microsoft Open Source 时间：未知 链接：https://microsoft.github.io/FreeHand/#1 标题：Freehand: The Bitter Lesson Comes to Agent Harnesses 正文： Freehand: The Bitter Lesson Comes to Agent Harnesses Zezi Zeng1,*,† · Yuke Zhao2,*,† · Muzhao Tian3,† · Yifan Yang4,‡ · Qi Dai4 Bei Liu4 · Kai Qiu4 …
+- 回答：{"title":"MSRA 开源极简 Agent 框架 Freehand","summary":"微软亚洲研究院联合多校发布预印本 Freehand，仅给模型约 200 词提示、单一 bash 工具和可编辑的 transcript.json 记忆文件；作者自报在 5 个基准、3 个模型家族的 11 个设置上平均比各模型第一方 harness 高 5.1 分、成本低 49%。","why_it_matters":"把系统提示、工具集、超时和上下文压缩策略全部交给模型运行时决定，静态前缀压到约 0.35K token；代码 MIT 开源、PyPI 可装，但无沙箱、默认以当前用户权限执行命令，且作 …
+
+### 2026-12-09 04:33:22 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-09 12:33:22
+- tokens：输入 4786（缓存命中 4608）/ 输出 920
+- 费用：¥0.003950（标准时段）
+- 关联：raw_id=4
+- 备注：event 4 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：Microsoft Azure 时间：2026-11-16T16:00:00+00:00 链接：https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/#1 标题：Continuous improvement comes to Microsoft Foundry 正文： New models ship every few weeks, and your customers ask questions no one planned  …
+- 回答：{"title":"微软 Foundry 上线智能体持续改进闭环","summary":"微软在 Ignite 大会上宣布升级企业级 AI 开发平台 Foundry，新增智能体持续改进闭环：汇总运行追踪、专家标注与评估分数，由优化器提出配置修改建议，再由开发者审批；同时发布 Decision-1.1 决策模型并扩充 MAI 模型系列。","why_it_matters":"闭环把评估、诊断、候选配置生成和部署串成可编程流水线（azd ai agent eval/optimize），并支持对开放权重模型做监督微调或强化学习；但优化器、黄金数据集、可编程训练等核心能力仍处于预览阶段，且每次优化运行 …
+
+### 2026-12-09 04:33:25 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-09 12:33:25
+- tokens：输入 2481（缓存命中 2304）/ 输出 852
+- 费用：¥0.003631（标准时段）
+- 关联：raw_id=5
+- 备注：event 5 / 3 篇
+- 提示词：【报道 1】 来源：backfill 站点：InfoQ 时间：2026-11-27T16:00:00+00:00 链接：https://www.infoq.com/news/2026/11/google-long-context-training/?topicPageSponsorship=b0e30aac-0bff-4989-94d2-7025546a78ff#1 标题：Google Enhances its Open-Source MaxText Training Framework for Long-Context Training 正文： Live Webinar and Q&A: G …
+- 回答：{"title":"谷歌为MaxText加入四种上下文并行策略","summary":"谷歌在开源JAX训练框架MaxText中集成All-Gather、All-to-All、P2P、A2A+P2P四种上下文并行策略，官方称在Cloud TPU上支持最长1400万token的上下文训练。","why_it_matters":"长上下文训练从单点优化变成框架层可复用实现，序列切分、KV传输和显存管理有了公开代码路径；MaxText 0.2.4已通过PyPI、DockerHub和GitHub发布，可直接接入。","importance":4,"timeline":[{"ts":"2026-12-0 …
+
+### 2026-12-09 04:33:30 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-09 12:33:30
+- tokens：输入 6565（缓存命中 6400）/ 输出 993
+- 费用：¥0.004265（标准时段）
+- 关联：raw_id=6
+- 备注：event 6 / 7 篇
+- 提示词：【报道 1】 来源：qbitai 站点：qbitai.com 时间：2026-12-08T00:50:07+00:00 链接：https://www.qbitai.com/2026/12/515883.html 标题：KV Cache成本狂降99.4%！MiniMax源神启动 正文： KV Cache成本狂降99.4%！MiniMax源神启动 MiniMax M4还在发力 鱼羊 发自 凹非寺 量子位 | 公众号 QbitAI MiniMax M4还在发力。 深夜，MiniMax官宣开源M4背后核心基础设施组件：MFlashKV。 一出手，直接把AI推理对昂贵显存的依赖，又撕开一道口子： 把长上 …
+- 回答：{"title":"MiniMax开源MFlashKV，KV Cache迁至SSD","summary":"MiniMax开源M4依赖的推理组件MFlashKV，在PD分离架构下把冷KV Cache放到远端NVMe SSD、解码时按需加载；M4实验中768并发下每输出Token耗时中位数14.2ms，与全HBM方案持平，按2026年11月单价计成本降约99.4%。","why_it_matters":"把KV Cache从HBM挪到SSD，意味着长上下文Agent会话的显存瓶颈可以靠加装SSD缓解，而不必加购HBM；代码与论文已开源，且同时给出NVIDIA（RoCEv2）与昇腾950DT（AI …
+
+### 2026-12-09 04:33:35 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-09 12:33:35
+- tokens：输入 12430（缓存命中 12288）/ 输出 1507
+- 费用：¥0.006416（标准时段）
+- 关联：raw_id=7
+- 备注：event 7 / 12 篇
+- 提示词：【报道 1】 来源：history 站点：feng.ifeng.com 时间：2026-12-04T01:08:50+00:00 链接：https://feng.ifeng.com/c/8yZkObpEHGa 标题：MiniMax 发布 3T 级开源旗舰 M4，推动国产模型智能前沿_大风号_凤凰网 正文： 12 月 3 日，MiniMax 发布新一代原生多模态旗舰模型 M4。M4 拥有 2.74 万亿总参数，单 Token 激活 660 亿参数，支持百万 Token 上下文及原生多模态能力，在编程、Computer Use、金融和芯片设计等多项任务中处于旗舰模型领先水平，并于针对真实软件工程、 …
+- 回答：{"title":"MiniMax 发布开源多模态模型 M4","summary":"12月3日，MiniMax 发布原生多模态模型 M4，总参数 2.74 万亿、单 Token 激活 660 亿，支持百万 Token 上下文，已在华为昇腾 950DT 与阿里平头哥真武 M890 上完成推理部署；官方测试称 100 Token/秒单用户速度下昇腾 950DT 单芯片解码吞吐 1589 Token/秒。","why_it_matters":"权重拟开放、API 已可用（国内每百万 Token 输入 5 元/输出 20 元），企业可在其底座上做后训练；MSA2 稀疏注意力把 KV 缓存压到上代约四 …
+
+### 2026-12-09 04:33:39 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-09 12:33:39
+- tokens：输入 5812（缓存命中 5632）/ 输出 885
+- 费用：¥0.003833（标准时段）
+- 关联：raw_id=10
+- 备注：event 10 / 5 篇
+- 提示词：【报道 1】 来源：backfill 站点：baijiahao.baidu.com 时间：2026-12-04T10:55:28 链接：https://baijiahao.baidu.com/s?id=1883612567294581927&wfr=spider&for=pc 标题：从35B到3B:Qwen4-35B-A3B开源,稀疏激活重写推理降本与算力网络逻辑 正文： 从35B到3B：Qwen4-35B-A3B开源，稀疏激活重写推理降本与算力网络逻辑  通信世界  2026-12-04 10:55北京优质科技领域创作者  关注  阿里开源 Qwen4-35B-A3B 模型：每次推理仅激活  …
+- 回答：{"title":"阿里开源 Qwen4-35B-A3B 稀疏 MoE 模型","summary":"2026年12月4日，阿里千问开源 Qwen4-35B-A3B，总参数350亿、单次推理激活约30亿，原生多模态、支持百万上下文，权重以 Apache 2.0 协议上线魔搭与 Hugging Face。","why_it_matters":"MoE 稀疏激活把单次计算量压到 3B 量级，量化后单卡可跑，适合本地私有化与高并发推理；但显存占用、专家路由通信和长上下文 KV cache 仍是部署瓶颈，官方跑分需结合第三方实测判断。","importance":4,"timeline":[{"ts" …
+
+### 2026-12-09 04:33:45 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-09 12:33:45
+- tokens：输入 11672（缓存命中 11520）/ 输出 1777
+- 费用：¥0.007490（标准时段）
+- 关联：raw_id=12
+- 备注：event 12 / 9 篇
+- 提示词：【报道 1】 来源：history 站点：aboutamazon.com 时间：2026-12-01T17:45:05+00:00 链接：https://www.aboutamazon.com/amazon-ergo 标题：Introducing Amazon Ergo: A fast, cost-effective open-weights model 正文： Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We’ve designed Ergo to ex …
+- 回答：{"title":"AWS 发布 1.1 万亿参数开放权重模型 Ergo","summary":"2026 年 12 月 1 日，AWS 在 re:Invent 发布 MoE 架构开放权重模型 Amazon Ergo，总参数 1.1 万亿、每 token 激活 550 亿，权重上线 Hugging Face；官方称内部 AI SWE 基准单任务平均 14.3 分钟、1.41 美元。","why_it_matters":"权重可下载，支持 SGLang/vLLM 自部署，Bedrock 定价为每百万输入 1 美元、输出 3 美元；但 2200 token/s 的 Turbo 速度依赖 Train …
+
+### 2026-12-09 04:33:49 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-09 12:33:49
+- tokens：输入 4300（缓存命中 4096）/ 输出 975
+- 费用：¥0.004186（标准时段）
+- 关联：raw_id=15
+- 备注：event 15 / 3 篇
+- 提示词：【报道 1】 来源：backfill 站点：hub.baai.ac.cn 时间：2026-12-05T15:30:00 链接：https://hub.baai.ac.cn/view/60370 标题：自己找Bug/改代码,强化学习LoRA让Qwen3.8-27B化身编程智能体;Google DeepMind发布多模态知识智能体评测数据集 正文： 写代码只是编程 Agent 工作的一部分。真正的考验在于：当测试报错时，它能不能读懂项目结构、找到问题所在，调用终端执行命令，再根据反馈一步步修复？Qwen3.8-27B-pi-adapted 就是为这类任务专门训练的模型适配器。它通过强化学习优化模型 …
+- 回答：{"title":"Hugging Face 开源 Harness 适配器训练配方","summary":"Hugging Face 发布可复现的 Harness 适配器训练方案：在 Pi、OpenCode、Hermes Agent 等代理框架内用强化学习训练 rank-32 LoRA，基座模型冻结；据其报告，Qwen3.8-27B 在 Pi 下 Terminal-Bench 2.1 通过率从 39% 升至 55%，SWE-bench Pro hard-51 从 39.2% 升至 64.7%。","why_it_matters":"适配器、训练数据、交互记录与配置全部开源在 Hugging F …
+
+### 2026-12-09 04:33:52 UTC · card · deepseek-flash
+- 时间（本地）：2026-12-09 12:33:52
+- tokens：输入 2348（缓存命中 2176）/ 输出 599
+- 费用：¥0.002612（标准时段）
+- 关联：raw_id=16
+- 备注：event 16 / 2 篇
+- 提示词：【报道 1】 来源：arxiv 站点：arxiv.org 时间：2026-12-05T22:58:43+00:00 链接：https://arxiv.org/abs/2612.09231v1 标题：OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling 正文： The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, …
+- 回答：{"title":"EPFL与苹果发布OmniDiMM任意模态基础模型","summary":"洛桑联邦理工学院、苹果与Lambda AI提出OmniDiMM，用统一tokenizer将文本、图像及mesh、NeRF、3DGS、体素等3D表示转为离散token做多模态掩码建模，训练规模为100万物体、1T token、1B参数模型。","why_it_matters":"模型权重、训练代码与数据集均已在项目页开源，可直接接入；能力覆盖图像到3D生成、3D表示间互转（如NeRF权重与UDF），并在抓取、分类、位姿预测等下游任务上报告了联合训练带来的迁移提升。","importance":4,"t …
