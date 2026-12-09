@@ -10,6 +10,9 @@ Group=gch
 WorkingDirectory=/opt/radar
 Environment=PYTHONUNBUFFERED=1
 Environment=PYTHONUTF8=1
+# 双保险：应用自身会读 .env，但让 systemd 也注入一份，
+# 便于用 `systemctl show -p Environment` 排查"到底有没有读到 token"
+EnvironmentFile=-/opt/radar/.env
 
 # 只监听 127.0.0.1:8757，公网入口只有 Caddy（/mcp 反代到这里）
 ExecStart=/opt/radar/.venv/bin/python -m mcp_server.http
