@@ -40,6 +40,27 @@ cd "$APP_DIR"
 if [ ! -d .venv ]; then
   $PY -m venv .venv
 fi
+
+# Ubuntu 把 venv 的 pip 引导拆在 python3.12-venv 包里，
+# 没装的话新建的 venv 里没有 pip，而系统 pip 在 /usr/lib/python3/dist-packages
+# 是带不进 venv 的。这里先试 ensurepip，仍失败就给出明确修法。
+if ! ./.venv/bin/python -m pip --version >/dev/null 2>&1; then
+  ./.venv/bin/python -m ensurepip --upgrade >/dev/null 2>&1 || true
+fi
+if ! ./.venv/bin/python -m pip --version >/dev/null 2>&1; then
+  red "venv 里没有 pip，通常是缺 python3.12-venv"
+  cat <<'HINT'
+修法：
+  sudo apt update && sudo apt install -y python3.12-venv python3.12-dev
+  rm -rf /opt/radar/.venv && python3.12 -m venv /opt/radar/.venv
+  /opt/radar/.venv/bin/python -m pip --version
+若仍然失败，用官方引导脚本：
+  curl -fsSL https://bootstrap.pypa.io/get-pip.py -o /tmp/get-pip.py
+  /opt/radar/.venv/bin/python /tmp/get-pip.py
+HINT
+  exit 1
+fi
+
 ./.venv/bin/python -m pip install --quiet --upgrade pip
 ./.venv/bin/pip install --quiet -r requirements-api.txt
 green "依赖安装完成"
