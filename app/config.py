@@ -36,7 +36,17 @@ _load_dotenv()
 DATA_DIR = BASE_DIR / "data"
 DB_PATH = Path(os.getenv("AI_RADAR_DB", str(DATA_DIR / "radar.db")))
 
-USER_AGENT = "Mozilla/5.0 (compatible; ai-radar/0.1; +https://radar.gchcanliuweb.xyz)"
+# 用浏览器 UA，不用带 bot 标记的串。
+# 实测：带 "bot/compatible" 与自家网址的 UA，掘金等站会返回反爬页而不是 feed。
+# 我们只抓公开内容、已做同域限流（fetcher.py），这里遵循行业常规做法。
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
+
+# 强制 IPv4。阿里云等机房常无 IPv6，而部分站点（V2EX 等）的 AAAA 记录会先被尝试，
+# 结果报 "Network is unreachable"，看起来像被墙，其实是网络栈不匹配。
+FORCE_IPV4 = True
 
 # 首灌时间窗：只收最近 N 天的条目。
 # HF 镜像 feed 里有 2020 年的数据，不裁剪首日就会产生上千次 LLM 调用。

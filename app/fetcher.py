@@ -20,7 +20,14 @@ from . import config
 
 class Fetcher:
     def __init__(self) -> None:
+        # local_address="0.0.0.0" 会把底层 socket 绑到 IPv4，
+        # 从而跳过 AAAA 记录——机房没有 IPv6 时这是必要的（见 config.FORCE_IPV4）
+        transport = (
+            httpx.AsyncHTTPTransport(local_address="0.0.0.0")
+            if config.FORCE_IPV4 else None
+        )
         self._client = httpx.AsyncClient(
+            transport=transport,
             headers={
                 "User-Agent": config.USER_AGENT,
                 "Accept": "*/*",
