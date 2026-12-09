@@ -28,6 +28,24 @@ def _cutoff(window: str) -> str:
     return (datetime.now(UTC) - timedelta(days=days)).isoformat(timespec="seconds")
 
 
+def _dt(value: str | None) -> datetime:
+    """把混杂的时间格式统一成带时区的 datetime。
+
+    库里 last_updated 一半带 +00:00 一半不带（不同写入点用了不同格式）。
+    直接按字符串比大小，遇到"时间相同但一个带时区"就会判错——
+    带时区的更长，字典序更大，等于被当成"更新时间更晚"。
+    这里统一解析，无时区的按 UTC 处理。
+    """
+    if not value:
+        return datetime(1970, 1, 1, tzinfo=UTC)
+    s = str(value).strip().replace("Z", "+00:00")
+    try:
+        dt = datetime.fromisoformat(s)
+    except ValueError:
+        return datetime(1970, 1, 1, tzinfo=UTC)
+    return dt if dt.tzinfo else dt.replace(tzinfo=UTC)
+
+
 def _types_map(conn: sqlite3.Connection) -> dict[int, str]:
     """每个事件的主要类型：取成员里出现最多的 event_type。"""
     best: dict[int, tuple[str, int]] = {}
@@ -120,13 +138,15 @@ def list_events(
     domains = _official_domains()
     cutoff = _cutoff(window)
 
-    rows = conn.execute(
-        # event 表没有 thread_key 列，它挂在 extracted 上，所以这里不查，
-        # 由 _thread_key() 单独取（事件量级是几十到几百，N+1 可接受）
-        "SELECT id, title, summary, importance, source_count, first_seen, "
-        "last_updated, disagreements FROM event WHERE last_updated >= ?",
-        (cutoff,),
-    ).fetchall()
+    # 时间窗在 Python 里比，不在 SQL 里比字符串——见 _dt() 的说明
+    cutoff_dt = _dt(cutoff)
+    rows = [
+        r for r in conn.execute(
+            "SELECT id, title, summary, importance, source_count, first_seen, "
+            "last_updated, disagreements FROM event"
+        ).fetchall()
+        if _dt(r["last_updated"]) >= cutoff_dt
+    ]
 
     items = [_row_to_item(r, types, domains, conn) for r in rows]
 

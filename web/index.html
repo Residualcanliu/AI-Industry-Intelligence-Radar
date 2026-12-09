@@ -26,7 +26,7 @@
   header h1 { font-size: 20px; margin: 0 0 6px; letter-spacing: -0.01em; }
   header p { margin: 0; color: var(--muted); font-size: 13px; }
 
-  .bar { display: flex; gap: 8px; margin: 22px 0 18px; flex-wrap: wrap; }
+  .bar { display: flex; gap: 8px; margin: 22px 0 14px; flex-wrap: wrap; }
   input[type=search] {
     flex: 1 1 200px; padding: 8px 11px; border: 1px solid var(--line);
     border-radius: 7px; background: var(--card); color: var(--fg); font-size: 14px;
@@ -36,14 +36,20 @@
     padding: 8px 12px; border: 0; background: var(--card); color: var(--muted);
     font-size: 13px; cursor: pointer; font-family: inherit;
   }
+  .seg button + button { border-left: 1px solid var(--line); }
   .seg button[aria-pressed=true] { background: var(--accent); color: #fff; }
+
+  .count { font-size: 12.5px; color: var(--muted); margin: 0 0 10px; min-height: 18px; }
 
   .ev {
     background: var(--card); border: 1px solid var(--line); border-radius: 10px;
     padding: 16px 18px; margin-bottom: 12px;
   }
   .ev-head { display: flex; gap: 10px; align-items: baseline; }
-  .ev-title { font-size: 16px; font-weight: 600; margin: 0; letter-spacing: -0.01em; cursor: pointer; }
+  .ev-title {
+    font-size: 16px; font-weight: 600; margin: 0; letter-spacing: -0.01em;
+    cursor: pointer; flex: 1 1 auto;
+  }
   .ev-title:hover { color: var(--accent); }
   .heat {
     flex: 0 0 auto; font-size: 11.5px; font-weight: 600; padding: 1px 7px;
@@ -51,7 +57,13 @@
     font-variant-numeric: tabular-nums;
   }
   .heat.h5 { background: var(--imp5); } .heat.h3 { background: var(--imp3); }
-  .ev-sum { margin: 9px 0 0; color: var(--fg); }
+  .toggle {
+    flex: 0 0 auto; font: inherit; font-size: 12.5px; color: var(--muted);
+    background: transparent; border: 1px solid var(--line); border-radius: 6px;
+    padding: 2px 9px; cursor: pointer;
+  }
+  .toggle:hover { color: var(--accent); border-color: var(--accent); }
+  .ev-sum { margin: 9px 0 0; }
   .ev-meta {
     margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap;
     font-size: 12.5px; color: var(--muted); align-items: center;
@@ -68,7 +80,7 @@
     text-transform: uppercase; margin: 16px 0 7px;
   }
   .lbl:first-child { margin-top: 0; }
-  .tl-item { padding: 5px 0 5px 13px; border-left: 2px solid var(--line); position: relative; }
+  .tl-item { padding: 5px 0 5px 13px; border-left: 2px solid var(--line); }
   .tl-item:first-child { border-left-color: var(--accent); }
   .tl-ts { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 12.5px; margin-right: 8px; }
   .dis-box {
@@ -79,24 +91,41 @@
   .side { margin: 7px 0; font-size: 13.5px; }
   .side b { color: var(--muted); font-weight: 500; font-size: 12.5px; }
   .side q { quotes: "「" "」"; }
-  .dis-note { font-size: 12.5px; color: var(--muted); margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .dis-note {
+    font-size: 12.5px; color: var(--muted); margin-top: 8px; padding-top: 8px;
+    border-top: 1px solid var(--line);
+  }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
   .src { font-size: 13px; padding: 5px 0; border-bottom: 1px solid var(--line); }
   .src:last-child { border-bottom: 0; }
+
+  .pager {
+    display: flex; align-items: center; justify-content: center; gap: 14px;
+    margin: 22px 0 8px; font-size: 13px; color: var(--muted);
+  }
+  .pager button {
+    font: inherit; font-size: 13px; padding: 6px 14px; border-radius: 7px;
+    border: 1px solid var(--line); background: var(--card); color: var(--fg);
+    cursor: pointer;
+  }
+  .pager button:disabled { opacity: .4; cursor: default; }
   footer {
     margin-top: 34px; padding-top: 14px; border-top: 1px solid var(--line);
     font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 12px;
   }
   .empty { color: var(--muted); text-align: center; padding: 40px 0; }
-  .skel { height: 92px; border-radius: 10px; background: var(--card); border: 1px solid var(--line); margin-bottom: 12px; opacity: .6; }
+  .skel {
+    height: 92px; border-radius: 10px; background: var(--card);
+    border: 1px solid var(--line); margin-bottom: 12px; opacity: .6;
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
     <h1>AI Industry Intelligence Radar</h1>
-    <p>同一件事的多家报道合成一张卡，标出各家说法不一致的地方</p>
+    <p>主要功能：多源报道按事件聚合成卡片，并对比不同来源的差异。</p>
   </header>
 
   <div class="bar">
@@ -105,10 +134,17 @@
       <button data-w="24h">24 小时</button>
       <button data-w="7d" aria-pressed="true">7 天</button>
       <button data-w="30d">30 天</button>
+      <button data-w="all">全部</button>
     </div>
   </div>
 
+  <p class="count" id="count"></p>
   <div id="list"><div class="skel"></div><div class="skel"></div></div>
+  <nav class="pager" id="pager" hidden>
+    <button id="prev">上一页</button>
+    <span id="pageinfo"></span>
+    <button id="next">下一页</button>
+  </nav>
   <footer id="foot"></footer>
 </div>
 
@@ -117,15 +153,21 @@ const listEl = document.getElementById('list');
 const footEl = document.getElementById('foot');
 const qEl = document.getElementById('q');
 const winEl = document.getElementById('win');
+const countEl = document.getElementById('count');
+const pagerEl = document.getElementById('pager');
+const pageInfoEl = document.getElementById('pageinfo');
+const prevBtn = document.getElementById('prev');
+const nextBtn = document.getElementById('next');
 
-let state = { window: '7d', q: '' };
+const PAGE_SIZE = 10;
+const state = { window: '7d', q: '', page: 1 };
 const cache = new Map();
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => (
   { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
 ));
-const fmtDate = s => (s || '').slice(0, 10);
-const fmtTime = s => (s || '').slice(0, 16).replace('T', ' ');
+const fmtDate = s => String(s || '').slice(0, 10);
+const fmtTime = s => String(s || '').slice(0, 16).replace('T', ' ');
 
 function heatClass(h) {
   if (h >= 20) return 'h5';
@@ -149,19 +191,20 @@ async function loadStats() {
 
 function renderList(items) {
   if (!items.length) {
-    listEl.innerHTML = '<div class="empty">这个时间窗内没有事件。换个窗口试试。</div>';
+    listEl.innerHTML = '<div class="empty">这个范围内没有事件，换个时间窗或清空关键词试试。</div>';
     return;
   }
   listEl.innerHTML = items.map(it => `
     <article class="ev" data-id="${it.id}">
       <div class="ev-head">
         <h2 class="ev-title" data-toggle="${it.id}">${esc(it.title)}</h2>
-        <span class="heat ${heatClass(it.heat)}" title="热度：来源数与分歧数的合成">${it.heat}</span>
+        <span class="heat ${heatClass(it.heat)}" title="热度 = 来源数×2 + 官方源×2 + 分歧数">${it.heat}</span>
+        <button class="toggle" data-toggle="${it.id}" aria-expanded="false">展开</button>
       </div>
       <p class="ev-sum">${esc(it.summary)}</p>
       <div class="ev-meta">
         ${it.event_type ? `<span class="tag">${esc(it.event_type)}</span>` : ''}
-        <span>${it.source_count} 家来源${it.official_source_count ? `（含 ${it.official_source_count} 个官方）` : ''}</span>
+        <span>${it.source_count} 家来源${it.official_source_count ? `（含 ${it.official_source_count} 官方）` : ''}</span>
         ${it.disagreement_count ? `<span class="tag dis">${it.disagreement_count} 处分歧</span>` : ''}
         <span>${esc(fmtDate(it.last_updated))}</span>
       </div>
@@ -204,28 +247,56 @@ function renderDetail(d) {
 
 async function loadList() {
   listEl.innerHTML = '<div class="skel"></div><div class="skel"></div>';
-  const p = new URLSearchParams({ window: state.window, sort: 'heat', page_size: 50 });
+  countEl.textContent = '';
+
+  const p = new URLSearchParams({
+    window: state.window, sort: 'heat',
+    page: state.page, page_size: PAGE_SIZE,
+  });
   if (state.q) p.set('q', state.q);
+
   try {
     const data = await fetch('/api/events?' + p).then(r => r.json());
     renderList(data.items || []);
-    if (state.q) listEl.insertAdjacentHTML('beforeend',
-      `<div class="empty">找到 ${data.count} 个事件</div>`);
+
+    const total = data.count || 0;
+    const pages = data.total_pages || 1;
+    countEl.textContent = total
+      ? `命中 ${total} 个事件${state.q ? `（关键词：${state.q}）` : ''}`
+      : '';
+
+    pagerEl.hidden = pages <= 1;
+    pageInfoEl.textContent = `第 ${data.page} / ${pages} 页`;
+    prevBtn.disabled = data.page <= 1;
+    nextBtn.disabled = data.page >= pages;
   } catch (e) {
     listEl.innerHTML = '<div class="empty">接口请求失败，稍后重试</div>';
   }
 }
 
+// 展开 / 收起：标题和右侧按钮都能触发，按钮文字要跟着变。
+// 详情请求加了缓存，来回展开不会重复打接口。
 listEl.addEventListener('click', async (e) => {
   const t = e.target.closest('[data-toggle]');
   if (!t) return;
-  const id = t.dataset.toggle;
-  const box = t.closest('.ev').querySelector('.detail');
+  const card = t.closest('.ev');
+  const box = card.querySelector('.detail');
+  const btn = card.querySelector('.toggle');
 
-  if (!box.hidden) { box.hidden = true; return; }
+  if (!box.hidden) {
+    box.hidden = true;
+    btn.textContent = '展开';
+    btn.setAttribute('aria-expanded', 'false');
+    return;
+  }
+
   box.hidden = false;
+  btn.textContent = '收起';
+  btn.setAttribute('aria-expanded', 'true');
 
+  const id = t.dataset.toggle;
   if (cache.has(id)) { box.innerHTML = cache.get(id); return; }
+
   box.innerHTML = '<div class="lbl">加载中…</div>';
   try {
     const d = await fetch('/api/events/' + id).then(r => r.json());
@@ -240,7 +311,11 @@ listEl.addEventListener('click', async (e) => {
 let timer;
 qEl.addEventListener('input', () => {
   clearTimeout(timer);
-  timer = setTimeout(() => { state.q = qEl.value.trim(); loadList(); }, 300);
+  timer = setTimeout(() => {
+    state.q = qEl.value.trim();
+    state.page = 1;          // 换了关键词回第一页，否则可能落在空页上
+    loadList();
+  }, 300);
 });
 
 winEl.addEventListener('click', (e) => {
@@ -248,7 +323,21 @@ winEl.addEventListener('click', (e) => {
   if (!b) return;
   [...winEl.children].forEach(x => x.setAttribute('aria-pressed', String(x === b)));
   state.window = b.dataset.w;
+  state.page = 1;
   loadList();
+});
+
+prevBtn.addEventListener('click', () => {
+  if (state.page <= 1) return;
+  state.page -= 1;
+  loadList();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+nextBtn.addEventListener('click', () => {
+  state.page += 1;
+  loadList();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 });
 
 loadStats();
