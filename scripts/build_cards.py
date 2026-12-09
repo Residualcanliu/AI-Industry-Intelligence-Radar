@@ -96,7 +96,14 @@ def main() -> None:
                         print(f"      说明：{g['note']}")
 
         if args.export:
-            payload = [cards.card_to_dict(conn, eid) for eid in ids]
+            # 导出必须覆盖**全部事件**，不能只导本次生成的。
+            # 否则 --missing 跑一次，前端拿到的就只有那几张卡。
+            # heat 是读取时算的，库里没有这一列，所以按它的两个主要成分排
+            all_ids = [
+                r["id"] for r in conn.execute(
+                    "SELECT id FROM event ORDER BY importance DESC, source_count DESC, id")
+            ]
+            payload = [cards.card_to_dict(conn, eid) for eid in all_ids]
             payload = [p for p in payload if p]
             path = Path(args.export)
             path.parent.mkdir(parents=True, exist_ok=True)

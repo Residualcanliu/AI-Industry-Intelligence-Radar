@@ -150,6 +150,18 @@ def run_checks(conn: sqlite3.Connection, verbose: bool = False) -> list[Check]:
                      "官方缺席时分歧只能靠二手交叉比对"))
 
     # ---- S8 成卡 ----
+    # 单看 importance 不够：每张卡独立打分，看不到全局，全落一档是常态。
+    # 真正要保证的是"前端有可用的排序键"，所以看 (重要度, 来源数) 的组合是否分散。
+    combos = conn.execute(
+        "SELECT COUNT(*) c FROM (SELECT importance, source_count FROM event "
+        "GROUP BY importance, source_count)").fetchone()["c"]
+    dist = conn.execute(
+        "SELECT COUNT(DISTINCT importance) c FROM event").fetchone()["c"]
+    out.append(Check("S8 成卡", "排序区分度",
+                     f"{combos} 种组合 / 重要度 {dist} 档", ">= 3 种组合",
+                     PASS if combos >= 3 else WARN,
+                     "重要度趋同时靠来源数与 heat 区分"))
+
     no_card = conn.execute("SELECT COUNT(*) c FROM event WHERE timeline IS NULL").fetchone()["c"]
     dirty = conn.execute("SELECT COUNT(*) c FROM event WHERE dirty=1").fetchone()["c"]
     out.append(Check("S8 成卡", "缺卡事件", f"{no_card}", "= 0",

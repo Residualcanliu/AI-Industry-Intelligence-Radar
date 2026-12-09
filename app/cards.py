@@ -16,7 +16,7 @@ import re
 import sqlite3
 from datetime import UTC, datetime
 
-from . import llm, prompts, sites
+from . import llm, official, prompts, sites
 
 
 def load_items(conn: sqlite3.Connection, event_id: int) -> list[dict]:
@@ -204,9 +204,24 @@ def card_to_dict(conn: sqlite3.Connection, event_id: int) -> dict | None:
         except (TypeError, ValueError):
             return nodes
 
+    # 排序键。
+    # 为什么需要它：importance 由每张卡独立打分，生成时看不到其他卡，
+    # 天然没有"相对高低"——11 个事件全落在 4 分是常态，不是打分坏了。
+    # 所以再给一个可解释的合成热度，让前端在 importance 相同时仍有区分度。
+    disagreements = _json(row["disagreements"])
+    official_domains = [d for ds in official.OFFICIAL.values() for d in ds]
+
+    def _is_official(url: str) -> bool:
+        host = sites.host_of(url)
+        return any(host == d or host.endswith("." + d) for d in official_domains)
+
+    official_count = sum(1 for it in items if _is_official(it["url"]))
+    heat = (row["source_count"] or 0) * 2 + min(official_count, 2) * 2 + min(len(disagreements), 3)
+
     return {
         "id": row["id"],
         "title": row["title"],
+        "heat": heat,
         "summary": row["summary"],
         "why_it_matters": row["why_it_matters"],
         "importance": row["importance"],
@@ -215,7 +230,8 @@ def card_to_dict(conn: sqlite3.Connection, event_id: int) -> dict | None:
         "source_count": row["source_count"],
         "thread_key": thread_key,
         "timeline": _recent_first(_json(row["timeline"])),
-        "disagreements": _json(row["disagreements"]),
+        "disagreements": disagreements,
+        "official_source_count": official_count,
         "sources": [
             {
                 "site": it["site"],

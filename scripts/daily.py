@@ -63,7 +63,8 @@ def main() -> None:
     run("3/7 向量化", "embed_all.py")
     run("4/7 事件归并", "merge_events.py", "--apply", "--limit", str(args.merge_limit))
     run("5/7 补源建事件", "backfill.py", "--seeds", str(args.seeds))
-    run("6/7 生成事件卡", "build_cards.py", "--missing")
+    run("6/7 生成事件卡", "build_cards.py", "--missing",
+        "--export", "data/sample_events.json")
     # 最后一步体检：链路"没报错"不等于"数据对"，这一轮已经吃过两次静默失效的亏
     run("7/7 链路体检", "health.py")
 
