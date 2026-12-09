@@ -14,6 +14,7 @@ from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Query, Response
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
 
 from . import config, queries
 
@@ -46,13 +47,24 @@ def _cache(seconds: int = 300) -> dict[str, str]:
     return {"Cache-Control": f"public, max-age={seconds}"}
 
 
-@app.get("/")
-def index():
-    """根路径给一份自述。
+WEB_INDEX = Path(__file__).resolve().parent.parent / "web" / "index.html"
 
-    没有它的话，浏览器打开域名会看到 404——虽然服务是正常的，
-    但任何人第一眼都会以为挂了。
+
+@app.get("/", include_in_schema=False)
+def index():
+    """根路径返回临时前端页面。
+
+    web/index.html 是自己用的极简页面，等正式前端上线后整体替换。
+    文件不在时退回 JSON 自述，不至于 404。
     """
+    if WEB_INDEX.exists():
+        return FileResponse(WEB_INDEX, media_type="text/html; charset=utf-8")
+    return api_info()
+
+
+@app.get("/api/info")
+def api_info():
+    """接口自述，给机读用的。"""
     return {
         "service": "AI Industry Intelligence Radar",
         "version": app.version,

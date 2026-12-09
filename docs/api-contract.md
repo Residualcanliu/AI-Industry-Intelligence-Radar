@@ -29,9 +29,12 @@ const events = await fetch('/api/events').then(r => r.json())
 
 ---
 
-## 0.5 GET /
+## 0.5 GET / 与 GET /api/info
 
-自述，直接浏览器打开域名能看到，不用记路径。
+`GET /` 现在返回一个**临时前端页面**（`web/index.html`，单文件、零依赖，读同源 `/api`）。
+正式前端上线后整体替换这个文件即可。
+
+`GET /api/info` 返回接口自述（机读）：
 
 ```json
 {

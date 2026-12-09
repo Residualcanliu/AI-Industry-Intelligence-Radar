@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Industry Intelligence Radar</title>
+<style>
+  :root {
+    --bg: #fbfbfc; --fg: #1a1a1a; --muted: #6b7280; --line: #e5e7eb;
+    --card: #ffffff; --accent: #2a5596; --amber: #b45309; --amber-bg: #fffbeb;
+    --imp5: #16336e; --imp4: #2a5596; --imp3: #557fbe;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1115; --fg: #e8e8ea; --muted: #9aa1ac; --line: #262b33;
+      --card: #161a20; --accent: #7ba4d9; --amber: #d99b52; --amber-bg: #241c10;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 15px/1.65 -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 28px 18px 80px; }
+  header h1 { font-size: 20px; margin: 0 0 6px; letter-spacing: -0.01em; }
+  header p { margin: 0; color: var(--muted); font-size: 13px; }
+
+  .bar { display: flex; gap: 8px; margin: 22px 0 18px; flex-wrap: wrap; }
+  input[type=search] {
+    flex: 1 1 200px; padding: 8px 11px; border: 1px solid var(--line);
+    border-radius: 7px; background: var(--card); color: var(--fg); font-size: 14px;
+  }
+  .seg { display: flex; border: 1px solid var(--line); border-radius: 7px; overflow: hidden; }
+  .seg button {
+    padding: 8px 12px; border: 0; background: var(--card); color: var(--muted);
+    font-size: 13px; cursor: pointer; font-family: inherit;
+  }
+  .seg button[aria-pressed=true] { background: var(--accent); color: #fff; }
+
+  .ev {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px 18px; margin-bottom: 12px;
+  }
+  .ev-head { display: flex; gap: 10px; align-items: baseline; }
+  .ev-title { font-size: 16px; font-weight: 600; margin: 0; letter-spacing: -0.01em; cursor: pointer; }
+  .ev-title:hover { color: var(--accent); }
+  .heat {
+    flex: 0 0 auto; font-size: 11.5px; font-weight: 600; padding: 1px 7px;
+    border-radius: 4px; color: #fff; background: var(--imp4);
+    font-variant-numeric: tabular-nums;
+  }
+  .heat.h5 { background: var(--imp5); } .heat.h3 { background: var(--imp3); }
+  .ev-sum { margin: 9px 0 0; color: var(--fg); }
+  .ev-meta {
+    margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap;
+    font-size: 12.5px; color: var(--muted); align-items: center;
+  }
+  .tag {
+    font-size: 11.5px; padding: 1px 6px; border-radius: 4px;
+    border: 1px solid var(--line); color: var(--muted);
+  }
+  .tag.dis { border-color: var(--amber); color: var(--amber); }
+
+  .detail { margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--line); }
+  .lbl {
+    font-size: 11.5px; letter-spacing: .06em; color: var(--muted);
+    text-transform: uppercase; margin: 16px 0 7px;
+  }
+  .lbl:first-child { margin-top: 0; }
+  .tl-item { padding: 5px 0 5px 13px; border-left: 2px solid var(--line); position: relative; }
+  .tl-item:first-child { border-left-color: var(--accent); }
+  .tl-ts { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 12.5px; margin-right: 8px; }
+  .dis-box {
+    background: var(--amber-bg); border-left: 3px solid var(--amber);
+    border-radius: 0 6px 6px 0; padding: 11px 13px; margin-bottom: 10px;
+  }
+  .dis-claim { font-weight: 600; font-size: 14px; margin-bottom: 8px; }
+  .side { margin: 7px 0; font-size: 13.5px; }
+  .side b { color: var(--muted); font-weight: 500; font-size: 12.5px; }
+  .side q { quotes: "「" "」"; }
+  .dis-note { font-size: 12.5px; color: var(--muted); margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .src { font-size: 13px; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .src:last-child { border-bottom: 0; }
+  footer {
+    margin-top: 34px; padding-top: 14px; border-top: 1px solid var(--line);
+    font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 12px;
+  }
+  .empty { color: var(--muted); text-align: center; padding: 40px 0; }
+  .skel { height: 92px; border-radius: 10px; background: var(--card); border: 1px solid var(--line); margin-bottom: 12px; opacity: .6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>AI Industry Intelligence Radar</h1>
+    <p>同一件事的多家报道合成一张卡，标出各家说法不一致的地方</p>
+  </header>
+
+  <div class="bar">
+    <input type="search" id="q" placeholder="搜索：模型名、公司、关键词" autocomplete="off">
+    <div class="seg" id="win">
+      <button data-w="24h">24 小时</button>
+      <button data-w="7d" aria-pressed="true">7 天</button>
+      <button data-w="30d">30 天</button>
+    </div>
+  </div>
+
+  <div id="list"><div class="skel"></div><div class="skel"></div></div>
+  <footer id="foot"></footer>
+</div>
+
+<script>
+const listEl = document.getElementById('list');
+const footEl = document.getElementById('foot');
+const qEl = document.getElementById('q');
+const winEl = document.getElementById('win');
+
+let state = { window: '7d', q: '' };
+const cache = new Map();
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => (
+  { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
+));
+const fmtDate = s => (s || '').slice(0, 10);
+const fmtTime = s => (s || '').slice(0, 16).replace('T', ' ');
+
+function heatClass(h) {
+  if (h >= 20) return 'h5';
+  if (h >= 12) return '';
+  return 'h3';
+}
+
+async function loadStats() {
+  try {
+    const s = await fetch('/api/stats').then(r => r.json());
+    footEl.innerHTML = `
+      <span>${s.items} 条原始资讯</span>
+      <span>${s.events} 个事件</span>
+      <span>${s.sites} 个站点</span>
+      <span>${s.disagreements} 处分歧</span>
+      <span>更新于 ${esc(fmtTime(s.data_updated_at))}</span>`;
+  } catch (e) {
+    footEl.textContent = '统计加载失败';
+  }
+}
+
+function renderList(items) {
+  if (!items.length) {
+    listEl.innerHTML = '<div class="empty">这个时间窗内没有事件。换个窗口试试。</div>';
+    return;
+  }
+  listEl.innerHTML = items.map(it => `
+    <article class="ev" data-id="${it.id}">
+      <div class="ev-head">
+        <h2 class="ev-title" data-toggle="${it.id}">${esc(it.title)}</h2>
+        <span class="heat ${heatClass(it.heat)}" title="热度：来源数与分歧数的合成">${it.heat}</span>
+      </div>
+      <p class="ev-sum">${esc(it.summary)}</p>
+      <div class="ev-meta">
+        ${it.event_type ? `<span class="tag">${esc(it.event_type)}</span>` : ''}
+        <span>${it.source_count} 家来源${it.official_source_count ? `（含 ${it.official_source_count} 个官方）` : ''}</span>
+        ${it.disagreement_count ? `<span class="tag dis">${it.disagreement_count} 处分歧</span>` : ''}
+        <span>${esc(fmtDate(it.last_updated))}</span>
+      </div>
+      <div class="detail" hidden></div>
+    </article>`).join('');
+}
+
+function renderDetail(d) {
+  const tl = (d.timeline || []).map(n => `
+    <div class="tl-item">
+      <span class="tl-ts">${esc(fmtDate(n.ts))}</span>${esc(n.text)}
+      ${n.source ? `<span style="color:var(--muted);font-size:12.5px"> · ${esc(n.source)}</span>` : ''}
+    </div>`).join('') || '<div class="empty">无</div>';
+
+  const dis = (d.disagreements || []).map(g => `
+    <div class="dis-box">
+      <div class="dis-claim">${esc(g.claim)}</div>
+      ${(g.sides || []).map(s => `
+        <div class="side">
+          <b>${esc(s.source)}</b><br>
+          ${s.quote ? `<q>${esc(s.quote)}</q>` : '<span style="color:var(--muted)">未说明</span>'}
+          ${s.url ? `<br><a href="${esc(s.url)}" target="_blank" rel="noopener">原文</a>` : ''}
+        </div>`).join('')}
+      ${g.note ? `<div class="dis-note">${esc(g.note)}</div>` : ''}
+    </div>`).join('');
+
+  const src = (d.sources || []).map(s => `
+    <div class="src">
+      <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>
+      <span style="color:var(--muted);font-size:12.5px"> · ${esc(s.site)} ${esc(fmtDate(s.published_at))}</span>
+    </div>`).join('');
+
+  return `
+    <div class="lbl">重要性</div>
+    <p style="margin:0">${esc(d.why_it_matters || '')}</p>
+    <div class="lbl">时间线（最近在前）</div>${tl}
+    ${dis ? `<div class="lbl">分歧</div>${dis}` : ''}
+    <div class="lbl">来源 · ${d.source_count} 家</div>${src}`;
+}
+
+async function loadList() {
+  listEl.innerHTML = '<div class="skel"></div><div class="skel"></div>';
+  const p = new URLSearchParams({ window: state.window, sort: 'heat', page_size: 50 });
+  if (state.q) p.set('q', state.q);
+  try {
+    const data = await fetch('/api/events?' + p).then(r => r.json());
+    renderList(data.items || []);
+    if (state.q) listEl.insertAdjacentHTML('beforeend',
+      `<div class="empty">找到 ${data.count} 个事件</div>`);
+  } catch (e) {
+    listEl.innerHTML = '<div class="empty">接口请求失败，稍后重试</div>';
+  }
+}
+
+listEl.addEventListener('click', async (e) => {
+  const t = e.target.closest('[data-toggle]');
+  if (!t) return;
+  const id = t.dataset.toggle;
+  const box = t.closest('.ev').querySelector('.detail');
+
+  if (!box.hidden) { box.hidden = true; return; }
+  box.hidden = false;
+
+  if (cache.has(id)) { box.innerHTML = cache.get(id); return; }
+  box.innerHTML = '<div class="lbl">加载中…</div>';
+  try {
+    const d = await fetch('/api/events/' + id).then(r => r.json());
+    const html = renderDetail(d);
+    cache.set(id, html);
+    box.innerHTML = html;
+  } catch (err) {
+    box.innerHTML = '<div class="lbl">详情加载失败</div>';
+  }
+});
+
+let timer;
+qEl.addEventListener('input', () => {
+  clearTimeout(timer);
+  timer = setTimeout(() => { state.q = qEl.value.trim(); loadList(); }, 300);
+});
+
+winEl.addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-w]');
+  if (!b) return;
+  [...winEl.children].forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  state.window = b.dataset.w;
+  loadList();
+});
+
+loadStats();
+loadList();
+</script>
+</body>
+</html>
