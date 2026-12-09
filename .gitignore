@@ -24,3 +24,6 @@ data/
 
 # 测试与构建产物
 .pytest_cache/
+
+# 测试覆盖率缓存
+.coverage
