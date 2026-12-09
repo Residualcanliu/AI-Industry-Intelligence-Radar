@@ -17,8 +17,18 @@ sys.path.insert(0, str(BASE))
 import feedparser  # noqa: E402
 import httpx  # noqa: E402
 
-UA = "Mozilla/5.0 (compatible; ai-radar/0.1)"
-JSON_UA = "ai-radar/0.1 (by /u/ai_radar_bot)"
+from app import config  # noqa: E402
+
+# 走和管线一致的客户端设置：浏览器 UA + 强制 IPv4。
+# 之前这个脚本自带 bot UA、也没绑 IPv4，测出来的结果和生产链路不是一回事，
+# 差点据此误判"掘金在机房不可用"。
+TRANSPORT = httpx.HTTPTransport(local_address="0.0.0.0") if config.FORCE_IPV4 else None
+
+
+def _get(url: str, headers: dict) -> httpx.Response:
+    """顶层 httpx.get() 不接受 transport，必须用 Client 才能绑定 IPv4。"""
+    with httpx.Client(transport=TRANSPORT, follow_redirects=True, timeout=15) as client:
+        return client.get(url, headers=headers)
 
 CANDIDATES = [
     # (名称, url, 类型)
@@ -35,10 +45,13 @@ CANDIDATES = [
 ]
 
 for name, url, kind in CANDIDATES:
-    headers = {"User-Agent": JSON_UA if kind == "json" else UA,
-               "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8"}
+    headers = {
+        "User-Agent": config.USER_AGENT,
+        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+        "Accept": "application/rss+xml,application/xml,text/xml,text/html,*/*;q=0.8",
+    }
     try:
-        r = httpx.get(url, timeout=15, follow_redirects=True, headers=headers)
+        r = _get(url, headers)
     except Exception as e:
         print(f"{name:<24} 失败  {type(e).__name__}: {str(e)[:34]}")
         continue

@@ -70,6 +70,19 @@ def run_checks(conn: sqlite3.Connection, verbose: bool = False) -> list[Check]:
                      PASS if len(real) >= 8 else WARN,
                      "、".join(s["source"] for s in real)))
 
+    # 单个源静默失效是最难发现的问题：总数还在涨（别的源在干活），
+    # 但某个源已经几天没进新条目。掘金在机房能否拿到 feed，就属于这类。
+    stale = []
+    for s in real:
+        if not s["last"]:
+            continue
+        age_d = (_dt_now() - _dt_of(s["last"])).days
+        if age_d >= 7:
+            stale.append(f"{s['source']}({age_d}天)")
+    out.append(Check("S1 采集", "7 天无新增的源", ", ".join(stale) or "无", "尽量为空",
+                     PASS if not stale else WARN,
+                     "可能是源失效，也可能是该站更新慢"))
+
     newest = max((s["last"] or "" for s in srcs), default="")
     if newest:
         try:
