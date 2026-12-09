@@ -10,6 +10,10 @@ trafilatura>=1.8,<2
 pydantic>=2.5,<3
 openai>=1.40,<3
 
+# MCP 服务（stdio 与远程 HTTP 共用）
+# 2.x 把 FastMCP 改名为 MCPServer，代码依赖该接口，不要降到 1.x
+mcp>=2.3,<3
+
 # 向量与数值计算（bge-m3 走 Cloudflare API，不需要本地推理库）
 numpy>=1.26,<3
 
