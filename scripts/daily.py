@@ -63,10 +63,10 @@ def main() -> None:
     run("3/7 向量化", "embed_all.py")
     run("4/7 事件归并", "merge_events.py", "--apply", "--limit", str(args.merge_limit))
     run("5/7 补源建事件", "backfill.py", "--seeds", str(args.seeds))
-    # 导出到 docs/ 而不是 data/：data/ 被 gitignore，协作方 clone 下来拿不到样例。
-    # 这份文件会随每日跑批变化，提交时当作"前端契约样本"一起入库。
+    # 导出到 data/（被 gitignore）。docs/ 下那份是"发布快照"，由维护者确认后再复制过去——
+    # 若让跑批直接写 docs/，服务器每天都会改脏一个被 git 跟踪的文件，git pull 必冲突。
     run("6/7 生成事件卡", "build_cards.py", "--missing",
-        "--export", "docs/sample_events.json")
+        "--export", "data/sample_events.json")
     # 最后一步体检：链路"没报错"不等于"数据对"，这一轮已经吃过两次静默失效的亏
     run("7/7 链路体检", "health.py")
 

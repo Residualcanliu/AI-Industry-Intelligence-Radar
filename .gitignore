@@ -3,6 +3,9 @@
 __pycache__/
 *.py[cod]
 
+# 运行时产物（跑批会改写，进仓库会导致 git pull 冲突）
+AI_log.md
+
 # 数据与密钥（绝不能进仓库）
 data/
 .env
