@@ -12,7 +12,7 @@
 from __future__ import annotations
 
 from .base import SourceAdapter
-from .feed import FeedAdapter, ai_keyword_ok, arxiv_acceptable
+from .feed import FeedAdapter, ai_keyword_ok, arxiv_acceptable  # noqa: F401
 from .hn import HNAdapter
 
 ARXIV_QUERY = (
@@ -87,14 +87,16 @@ def build_adapters() -> list[SourceAdapter]:
             max_items=40,
             note="硬件与推理栈的一手信息",
         ),
-        FeedAdapter(
-            "juejin",
-            "https://juejin.cn/rss",
-            needs_body=True,
-            post_filter=ai_keyword_ok,
-            max_items=30,
-            note="国内工程社区，全站推荐流，只留 AI 相关（关键词前置过滤）",
-        ),
+        # 掘金：本地可用（20 条），但生产机房返回 200 + 2397 字节反爬页、0 条目。
+        # 换浏览器 UA、强制 IPv4 都无效 —— 是 IP 级拦截，不是请求头问题。
+        # 保留代码注释说明，需要时在本地或换出口 IP 的环境启用。
+        # FeedAdapter(
+        #     "juejin",
+        #     "https://juejin.cn/rss",
+        #     needs_body=True,
+        #     post_filter=ai_keyword_ok,
+        #     max_items=30,
+        # ),
         FeedAdapter(
             "lobsters",
             "https://lobste.rs/rss",
