@@ -1,0 +1,4 @@
+# HTTP 接口依赖（只起 API 时需要；纯跑管线不需要）
+-r requirements.txt
+fastapi>=0.110,<1
+uvicorn[standard]>=0.30,<1
