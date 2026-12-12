@@ -72,6 +72,45 @@ def event_subject(conn: sqlite3.Connection, event_id: int) -> str:
     return max(counts, key=lambda k: counts[k])
 
 
+def is_official_url(url: str) -> bool:
+    """这个链接是否来自官方站点。"""
+    from . import sites
+
+    host = sites.host_of(url)
+    return any(host == d or host.endswith("." + d)
+               for ds in OFFICIAL.values() for d in ds)
+
+
+# 官方源通道：这些源抓的是厂商自己发的东西
+OFFICIAL_SOURCES = {"openai", "gblog_ai", "msr", "nvidia", "hf_mirror"}
+
+
+def prefer_new(
+    new_url: str, new_len: int, old_url: str, old_len: int,
+    new_source: str = "", old_source: str = "",
+) -> bool:
+    """同一 URL 出现两条时，新来的该不该顶替旧的做主条目。
+
+    为什么需要：HN 这类社区帖的链接直接指向原文，谁先入库谁就成了主条目。
+    实测 GPT-6.3 Astra 的官方原文被 HN 抢先 12 秒，结果官方条目被标成 dup、
+    不进抽取，库里只剩下 HN 那条 192 字的短帖，重要度判成 2 分，过不了准入线。
+
+    判据按优先级：
+      1. 官方源 > 社区源。必须按来源通道判断，不能按 URL——
+         HN 帖的链接本身就是原文地址（指向 openai.com），按 URL 判两边都"官方"。
+      2. 同级别比正文长度，多出 300 字以上才换（避免摘要长短的抖动）。
+    """
+    # 只看来源通道，不看 URL：社区帖的链接往往就是原文地址，
+    # 用 URL 判会让"转载"和"原文"同时算作官方，判据失效。
+    new_off = new_source in OFFICIAL_SOURCES
+    old_off = old_source in OFFICIAL_SOURCES
+    if new_off and not old_off:
+        return True
+    if old_off and not new_off:
+        return False
+    return new_len > old_len + 300
+
+
 def has_official(conn: sqlite3.Connection, event_id: int) -> bool:
     rows = conn.execute(
         """SELECT r.url FROM event_item ei JOIN raw_item r ON r.id = ei.raw_id

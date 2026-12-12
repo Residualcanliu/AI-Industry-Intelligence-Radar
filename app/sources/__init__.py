@@ -61,7 +61,7 @@ def build_adapters() -> list[SourceAdapter]:
         FeedAdapter(
             "openai",
             "https://openai.com/blog/rss.xml",
-            needs_body=False,
+            needs_body=True,
             max_items=50,
             note="官方一手口径",
         ),
@@ -69,21 +69,21 @@ def build_adapters() -> list[SourceAdapter]:
         FeedAdapter(
             "gblog_ai",
             "https://blog.google/technology/ai/rss/",
-            needs_body=False,
+            needs_body=True,
             max_items=40,
             note="谷歌 AI 官方，含 DeepMind 动态（deepmind.google 直连被 TLS 阻断）",
         ),
         FeedAdapter(
             "msr",
             "https://www.microsoft.com/en-us/research/feed/",
-            needs_body=False,
+            needs_body=True,
             max_items=30,
             note="微软研究院，研究到工程的桥，更新慢但质量高",
         ),
         FeedAdapter(
             "nvidia",
             "https://blogs.nvidia.com/feed/",
-            needs_body=False,
+            needs_body=True,
             max_items=40,
             note="硬件与推理栈的一手信息",
         ),

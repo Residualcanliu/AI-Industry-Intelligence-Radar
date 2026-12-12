@@ -21,7 +21,7 @@ sys.path.insert(0, str(BASE))
 
 from pydantic import ValidationError  # noqa: E402
 
-from app import db, extract  # noqa: E402
+from app import db, extract, official  # noqa: E402
 from app.fetcher import Fetcher  # noqa: E402
 from app.models import FetchedItem, RawItemIn  # noqa: E402
 from app.normalize import (  # noqa: E402
@@ -33,7 +33,7 @@ from app.normalize import (  # noqa: E402
 from app.sources import SourceAdapter, build_adapters  # noqa: E402
 
 STAT_KEYS = [
-    "fetched", "skip_same", "cross_dup", "inserted",
+    "fetched", "skip_same", "cross_dup", "takeover", "inserted",
     "body_ok", "body_fail", "ts_fixed", "rejected_old", "invalid",
 ]
 
@@ -92,19 +92,35 @@ def _insert(conn, item: FetchedItem, stats: dict[str, int]) -> None:
     # 第一层：URL 完全相同；第二层：内容指纹相近
     dup = db.find_duplicate(conn, url_norm, fingerprint)
     dup_of: int | None = None
+    demote_id: int | None = None
     status = "new"
     if dup:
         dup_id, _how = dup
         row = conn.execute(
-            "SELECT source FROM raw_item WHERE id = ?", (dup_id,)
+            "SELECT source, url, content_len, status FROM raw_item WHERE id = ?",
+            (dup_id,),
         ).fetchone()
         if row and row["source"] == v.source:
             stats["skip_same"] += 1
             return
-        # 跨源重复仍有价值：它说明"同一件事被多家报道"，事件聚类要用这个信号
-        dup_of = dup_id
-        status = "dup"
-        stats["cross_dup"] += 1
+
+        # 跨源同 URL：谁做主条目不能看谁先到。
+        # HN 的帖子链接直指原文，社区帖常常比官方 feed 早十几秒，
+        # 按"先到者胜"会把官方原文降级成 dup，库里只剩短帖。
+        if row and official.prefer_new(
+            v.url, len(v.content or ""), row["url"], row["content_len"] or 0,
+            v.source, row["source"],
+        ):
+            status = "new"
+            stats["takeover"] += 1
+            # 旧条目若还没被抽取，就把关系反过来；已抽取的不动，避免影响已有事件
+            if row["status"] == "new":
+                demote_id = dup_id
+        else:
+            # 跨源重复仍有价值：它说明"同一件事被多家报道"，事件聚类要用这个信号
+            dup_of = dup_id
+            status = "dup"
+            stats["cross_dup"] += 1
 
     try:
         conn.execute(
@@ -131,6 +147,13 @@ def _insert(conn, item: FetchedItem, stats: dict[str, int]) -> None:
             stats["skip_same"] += 1
             return
         raise
+
+    if demote_id is not None:
+        new_id = conn.execute("SELECT last_insert_rowid()").fetchone()[0]
+        conn.execute(
+            "UPDATE raw_item SET status = 'dup', dup_of = ? WHERE id = ?",
+            (new_id, demote_id),
+        )
 
     stats["inserted"] += 1
     if fixed:
@@ -227,7 +250,8 @@ async def main() -> None:
                 rows.append((adapter.name, stats))
 
         header = ["源", "抓取", "同源重复", "跨源重复", "入库", "正文成功", "正文失败", "时区校正", "过旧丢弃"]
-        keys = ["fetched", "skip_same", "cross_dup", "inserted", "body_ok", "body_fail", "ts_fixed", "rejected_old"]
+        keys = ["fetched", "skip_same", "cross_dup", "takeover", "inserted",
+                "body_ok", "body_fail", "ts_fixed", "rejected_old"]
         print("\n" + "  ".join(f"{h:<8}" for h in header))
         print("-" * 88)
         totals = _new_stats()
@@ -250,7 +274,8 @@ async def main() -> None:
 
         print("-" * 88)
         print(f"本轮合计: 抓取 {totals['fetched']} / 入库 {totals['inserted']} "
-              f"/ 同源重复 {totals['skip_same']} / 跨源重复 {totals['cross_dup']}")
+              f"/ 同源重复 {totals['skip_same']} / 跨源重复 {totals['cross_dup']}"
+              f" / 官方顶替 {totals.get('takeover', 0)}")
         print(f"HTTP 请求 {fetcher.stats['requests']} 次, 重试 {fetcher.stats['retries']} 次, 失败 {fetcher.stats['failed']} 次")
         print(f"\n库存总量: {total} 条")
         print("  按源: " + ", ".join(f"{r['source']}={r['c']}" for r in by_src))
