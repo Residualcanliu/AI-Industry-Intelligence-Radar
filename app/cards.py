@@ -16,7 +16,7 @@ import re
 import sqlite3
 from datetime import UTC, datetime
 
-from . import llm, official, prompts, sites
+from . import llm, official, prompts, sites, timeutil
 
 
 def load_items(conn: sqlite3.Connection, event_id: int) -> list[dict]:
@@ -149,8 +149,11 @@ def _save(conn: sqlite3.Connection, event_id: int, card, items: list[dict]) -> N
     # 来源数按域名去重：一个站点发了三篇，仍然是一家
     hosts = {it["host"] for it in items if it["host"]}
     source_count = len(hosts) if hosts else len({it["site"] for it in items})
-    first_seen = min((it["published_at"] for it in items if it["published_at"]), default=None)
-    last_seen = max((it["published_at"] for it in items if it["published_at"]), default=None)
+    # 统一成带偏移的 UTC：来源时间有的带时区有的不带，直接入库会让排序在边界上出错
+    stamps = [timeutil.to_utc_iso(it["published_at"]) for it in items if it["published_at"]]
+    stamps = [s for s in stamps if s]
+    first_seen = min(stamps) if stamps else None
+    last_seen = max(stamps) if stamps else None
     conn.execute(
         """UPDATE event SET title=?, summary=?, why_it_matters=?, importance=?,
                first_seen=?, last_updated=?, source_count=?, timeline=?, disagreements=?

@@ -26,7 +26,7 @@ from datetime import UTC, datetime
 
 import httpx
 
-from . import config, embed, ledger, llm, prompts, sites, threads
+from . import config, embed, ledger, llm, prompts, sites, threads, timeutil
 from . import deepseek_tools as tools
 from .normalize import normalize_url, simhash64, to_signed64
 
@@ -223,7 +223,7 @@ def _store(conn, hit, body: str, relation: str, now: str, event_id: int | None) 
                VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)""",
             (
                 "backfill", url_norm, hit.url, url_norm, hit.title, body, len(body),
-                "full", hit.published, now,
+                "full", timeutil.to_utc_iso(hit.published), now,
                 to_signed64(simhash64(hit.title + body)),
                 json.dumps({"site": hit.site_name, "authority": hit.authority,
                             "relation": relation}, ensure_ascii=False),
@@ -347,7 +347,7 @@ def backfill_one(conn: sqlite3.Connection, seed, stats: BackfillStats, max_candi
             """INSERT INTO event (title, summary, importance, first_seen, last_updated, source_count)
                VALUES (?,?,?,?,?,?)""",
             (seed["topic"], seed["key_claim"], seed["importance"],
-             seed["published_at"], now, len(sites)),
+             timeutil.to_utc_iso(seed["published_at"]), now, len(sites)),
         )
         event_id = int(cur.lastrowid)
         conn.execute(
